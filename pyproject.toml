@@ -1,0 +1,34 @@
+[project]
+name = "arctic"
+version = "0.1.0"
+description = "ARCTIC codon language models"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate",
+    "biopython",
+    "datasets>=3.1.0",
+    "nltk",
+    "numpy>=1.24",
+    "pandas",
+    "peft>=0.18",
+    "pyyaml",
+    "scikit-learn",
+    "scipy",
+    "torch==2.7.1",
+    "torch-optimi",
+    "tqdm",
+    "transformers==4.51.3",
+]
+
+[tool.setuptools]
+packages = ["arctic"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.11.4",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401", "F403"] 

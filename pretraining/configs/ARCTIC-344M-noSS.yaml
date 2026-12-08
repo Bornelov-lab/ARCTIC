@@ -1,0 +1,30 @@
+# ARCTIC-344M-noSS: splice-site ablation, same as ARCTIC-344M without SSS tokens.
+name: ARCTIC-344M-noSS
+tokenizer: tokenizer/codon_tokenizer       # 69 tokens
+data_dir: data/eukaryotes/no_splice        # tokenized_{train,eval}.dataset
+
+model:
+  hidden_size: 1024
+  num_hidden_layers: 28
+  num_attention_heads: 16
+  intermediate_size: 2624
+  max_position_embeddings: 2048   # codons
+  attention_dropout: 0.1
+
+training:
+  mlm_probability: 0.3
+  num_train_epochs: 20
+  per_device_batch_size: 32
+  global_batch_size: 2048         # reached with gradient accumulation
+  learning_rate: 5.0e-4
+  weight_decay: 1.0e-4
+  adam_betas: [0.9, 0.98]         # StableAdamW
+  adam_eps: 1.0e-6
+  warmup_steps: 10000
+  stable_fraction: 0.9            # warmup-stable-decay schedule
+  min_lr_ratio: 0.05
+  eval_steps: 5000
+  save_steps: 5000
+  logging_steps: 200
+  early_stopping_patience: 20     # evaluations
+  seed: 42

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use ARCTIC, please cite this repository as below. A paper is in preparation."
+type: software
+title: "ARCTIC: A codon language model to study codon usage in eukaryotes"
+# TODO: add `doi:` and `version:` once the first GitHub release is archived on Zenodo
+authors:
+  - given-names: Tirtharaj
+    family-names: Dash
+  - given-names: Toby
+    family-names: Clark
+  - given-names: Gautam
+  - given-names: Susanne
+    family-names: Bornelöv
+repository-code: "https://github.com/Bornelov-lab/ARCTIC"
+url: "https://huggingface.co/collections/Bornelov-lab/arctic-6b16d4980feb5fc6c6e09228"
+keywords:
+  - codon language model
+  - codon usage
+  - coding sequence
+  - eukaryotes

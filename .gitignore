@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Large local outputs (written by the pretraining / embedding scripts)
+assets/
+outputs/
+logs/
+wandb/
+embs/
+*.dataset/
+ncbi_dataset/
+eukaryote_cds.zip
+md5sum.txt
+data/eukaryotes/orthologue_labels.csv
+
+# Secrets
+.env

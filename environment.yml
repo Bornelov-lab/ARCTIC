@@ -1,0 +1,33 @@
+# ARCTIC environment (Linux, NVIDIA GPU). See "Installation" in README.md.
+# All packages come from conda-forge, so PyTorch, numpy, scipy and scikit-learn share one BLAS
+# library (mixing them with pip wheels can hang scikit-learn after a model has run).
+name: arctic
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pytorch=2.7.1          # CUDA build matching your driver
+  - flash-attn=2.7.4       # used by the released models
+  - cuda-nvcc              # provides ptxas for the Triton kernels
+  - transformers=4.51.3
+  - peft=0.18.1            # LoRA finetuning and predictors
+  - accelerate
+  - datasets
+  - scikit-learn
+  - scipy
+  - pandas
+  - biopython
+  - nltk
+  - pyyaml
+  - tqdm
+  - wandb                  # optional: --wandb logging
+  - jupyterlab             # notebooks in examples/
+  - ipywidgets             # progress bars in the notebooks
+  - matplotlib-base        # plots in the notebooks and figures (without the Qt GUI)
+  - mmseqs2                # data_processing/ only
+  - ncbi-datasets-cli      # data_processing/ only
+  - pip
+  - pip:
+      - torch-optimi       # pretraining optimiser (StableAdamW), not on conda-forge
+      - -e .               # this repository (the arctic package)

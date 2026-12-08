@@ -1,0 +1,2066 @@
+,accession,species,common_name,taxId,assembly_category,clade
+0,GCF_022201045.2,Citrus sinensis,sweet orange,2711,reference genome,plant
+1,GCF_000350225.1,Chondrus crispus,carragheen,2769,reference genome,protist
+2,GCF_000194455.1,Cryptomonas paramecium,,2898,not reference,protist
+3,GCF_000002595.2,Chlamydomonas reinhardtii,,3055,reference genome,protist
+4,GCF_000733215.1,Auxenochlorella protothecoides,,3075,reference genome,protist
+5,GCF_000002425.4,Physcomitrium patens,,3218,not reference,plant
+6,GCF_030272615.1,Cryptomeria japonica,Japanese cedar,3369,reference genome,plant
+7,GCF_003573695.1,Papaver somniferum,opium poppy,3469,reference genome,plant
+8,GCF_029168945.1,Cannabis sativa,,3483,reference genome,plant
+9,GCF_963169125.1,Humulus lupulus,European hop,3486,reference genome,plant
+10,GCF_958979055.1,Alnus glutinosa,,3517,reference genome,plant
+11,GCF_020520425.1,Spinacia oleracea,spinach,3562,reference genome,plant
+12,GCF_007990345.1,Gossypium hirsutum,cotton,3635,reference genome,plant
+13,GCF_000208745.1,Theobroma cacao,cacao,3641,reference genome,plant
+14,GCF_000150535.2,Carica papaya,papaya,3649,reference genome,plant
+15,GCF_025177605.1,Cucumis melo,muskmelon,3656,reference genome,plant
+16,GCF_000004075.3,Cucumis sativus,cucumber,3659,reference genome,plant
+17,GCF_002738345.1,Cucurbita maxima,winter squash,3661,reference genome,plant
+18,GCF_002738365.1,Cucurbita moschata,crookneck pumpkin,3662,reference genome,plant
+19,GCF_001995035.1,Momordica charantia,bitter melon,3673,reference genome,plant
+20,GCF_951802175.1,Populus nigra,,3691,reference genome,plant
+21,GCF_000002775.5,Populus trichocarpa,black cottonwood,3694,reference genome,plant
+22,GCF_000001735.4,Arabidopsis thaliana,thale cress,3702,reference genome,plant
+23,GCF_020379485.1,Brassica napus,rape,3708,reference genome,plant
+24,GCF_000309985.2,Brassica rapa,field mustard,3711,reference genome,plant
+25,GCF_000801105.2,Raphanus sativus,radish,3726,reference genome,plant
+26,GCF_042453785.1,Malus domestica,apple,3750,reference genome,plant
+27,GCF_916048215.2,Malus sylvestris,European crab apple,3752,reference genome,plant
+28,GCF_902201215.1,Prunus dulcis,almond,3755,reference genome,plant
+29,GCF_000346465.2,Prunus persica,peach,3760,reference genome,plant
+30,GCF_003935025.1,Abrus precatorius,Indian licorice,3816,reference genome,plant
+31,GCF_003086295.3,Arachis hypogaea,peanut,3818,reference genome,plant
+32,GCF_000340665.2,Cajanus cajan,pigeon pea,3821,reference genome,plant
+33,GCF_000331145.2,Cicer arietinum,chickpea,3827,reference genome,plant
+34,GCF_000004515.6,Glycine max,soybean,3847,reference genome,plant
+35,GCF_004193775.1,Glycine soja,wild soybean,3848,reference genome,plant
+36,GCF_001865875.1,Lupinus angustifolius,narrow-leaved blue lupine,3871,reference genome,plant
+37,GCF_003473485.1,Medicago truncatula,barrel medic,3880,reference genome,plant
+38,GCF_000499845.2,Phaseolus vulgaris,common bean,3885,reference genome,plant
+39,GCF_024323335.1,Pisum sativum,garden pea,3888,reference genome,plant
+40,GCF_029867415.1,Vicia villosa,hairy vetch,3911,reference genome,plant
+41,GCF_016808095.1,Vigna angularis,adzuki bean,3914,reference genome,plant
+42,GCF_004118075.2,Vigna unguiculata,cowpea,3917,reference genome,plant
+43,GCF_030052815.1,Hevea brasiliensis,rubber tree,3981,reference genome,plant
+44,GCF_001659605.2,Manihot esculenta,cassava,3983,reference genome,plant
+45,GCF_937616625.2,Mercurialis annua,annual mercury,3986,reference genome,plant
+46,GCF_019578655.1,Ricinus communis,castor bean,3988,reference genome,plant
+47,GCF_002878395.1,Capsicum annuum,sweet pepper,4072,reference genome,plant
+48,GCF_036512215.1,Solanum lycopersicum,tomato,4081,reference genome,plant
+49,GCF_000393655.2,Nicotiana sylvestris,wood tobacco,4096,reference genome,plant
+50,GCF_000715135.1,Nicotiana tabacum,common tobacco,4097,reference genome,plant
+51,GCF_000390325.3,Nicotiana tomentosiformis,,4098,reference genome,plant
+52,GCF_000226075.1,Solanum tuberosum,potato,4113,reference genome,plant
+53,GCF_000504015.1,Erythranthe guttata,spotted monkey flower,4155,reference genome,plant
+54,GCF_000512975.1,Sesamum indicum,sesame,4182,reference genome,plant
+55,GCF_002127325.2,Helianthus annuus,common sunflower,4232,reference genome,plant
+56,GCF_002870075.4,Lactuca sativa,garden lettuce,4236,reference genome,plant
+57,GCF_030987335.1,Cornus florida,flowering dogwood,4283,reference genome,plant
+58,GCF_000365185.1,Nelumbo nucifera,sacred lotus,4432,reference genome,plant
+59,GCF_004153795.1,Camellia sinensis,tea plant,4442,reference genome,plant
+60,GCF_019359855.2,Lolium perenne,perennial ryegrass,4522,reference genome,plant
+61,GCF_000231095.2,Oryza brachyantha,malo sina,4533,reference genome,plant
+62,GCF_000147395.1,Oryza glaberrima,African rice,4538,reference genome,plant
+63,GCF_000263155.2,Setaria italica,foxtail millet,4555,reference genome,plant
+64,GCF_005286985.2,Setaria viridis,green foxtail,4556,reference genome,plant
+65,GCF_000003195.3,Sorghum bicolor,sorghum,4558,reference genome,plant
+66,GCF_018294505.1,Triticum aestivum,bread wheat,4565,reference genome,plant
+67,GCF_003073215.2,Triticum urartu,red wild einkorn wheat,4572,reference genome,plant
+68,GCF_902167145.1,Zea mays,maize,4577,reference genome,plant
+69,GCF_001540865.1,Ananas comosus,pineapple,4615,reference genome,plant
+70,GCF_001876935.1,Asparagus officinalis,garden asparagus,4686,reference genome,plant
+71,GCF_019914945.1,Typha latifolia,bulrush,4733,reference genome,plant
+72,GCF_004359215.1,Bremia lactucae,lettuce downy mildew,4779,reference genome,protist
+73,GCF_900000015.1,Plasmopara halstedii,,4781,reference genome,protist
+74,GCF_018691715.1,Phytophthora cinnamomi,cinnamon fungus,4785,reference genome,protist
+75,GCF_041956525.1,Rhizomucor pusillus,,4840,reference genome,fungus
+76,GCF_000002945.2,Schizosaccharomyces pombe,fission yeast,4896,reference genome,fungus
+77,GCF_003054445.1,Pichia kudriavzevii,,4909,reference genome,fungus
+78,GCF_000243375.1,Torulaspora delbrueckii,,4950,reference genome,fungus
+79,GCF_001761485.1,Yarrowia lipolytica,,4952,reference genome,fungus
+80,GCF_000026365.1,Zygosaccharomyces rouxii,,4956,reference genome,fungus
+81,GCF_025882075.1,Dioszegia hungarica,,4972,reference genome,fungus
+82,GCF_002102565.1,Kockovaella imperatae,,4999,reference genome,fungus
+83,GCF_011074885.1,Brettanomyces bruxellensis,,5007,reference genome,fungus
+84,GCF_028858645.1,Bipolaris maydis,southern corn leaf blight pathogen,5016,reference genome,fungus
+85,GCF_022343315.1,Plenodomus lingam,blackleg of rapeseed fungus,5022,reference genome,fungus
+86,GCF_009017415.1,Aspergillus flavus,,5059,reference genome,fungus
+87,GCF_000002855.4,Aspergillus niger,,5061,reference genome,fungus
+88,GCF_013340325.1,Aspergillus tubingensis,,5068,reference genome,fungus
+89,GCF_028827555.1,Penicillium brevicompactum,,5074,reference genome,fungus
+90,GCF_028827035.1,Penicillium chrysogenum,,5076,reference genome,fungus
+91,GCF_028827155.1,Penicillium citrinum,,5077,reference genome,fungus
+92,GCF_001561935.1,Penicillium griseofulvum,,5078,reference genome,fungus
+93,GCF_015533775.1,Penicillium roqueforti,,5082,reference genome,fungus
+94,GCF_028828765.1,Penicillium canescens,,5083,reference genome,fungus
+95,GCF_041956765.1,Thermoascus crustaceus,,5088,reference genome,fungus
+96,GCF_033870435.1,Sordaria macrospora,,5147,reference genome,fungus
+97,GCF_021052385.1,Filobasidium floriforme,,5210,reference genome,fungus
+98,GCF_000328475.2,Mycosarcoma maydis,corn smut,5270,reference genome,fungus
+99,GCF_014466165.1,Pleurotus ostreatus,oyster mushroom,5322,reference genome,fungus
+100,GCF_021015755.1,Lentinula edodes,shiitake mushroom,5353,reference genome,fungus
+101,GCF_004011695.2,Ascochyta rabiei,,5454,reference genome,fungus
+102,GCF_014235925.2,Colletotrichum truncatum,,5467,reference genome,fungus
+103,GCF_010111755.1,Nakaseomyces glabratus,,5478,reference genome,fungus
+104,GCF_000182765.1,Candida parapsilosis,,5480,reference genome,fungus
+105,GCF_008704595.1,Diutina rugosa,,5481,reference genome,fungus
+106,GCF_003327735.1,Candida viswanathii,,5486,not reference,fungus
+107,GCF_020509005.1,Fulvia fulva,,5499,reference genome,fungus
+108,GCF_039654215.1,Metarhizium anisopliae,,5530,not reference,fungus
+109,GCF_041956635.1,Thermomyces lanuginosus,,5541,reference genome,fungus
+110,GCF_001642055.1,Alternaria alternata,,5599,reference genome,fungus
+111,GCF_000227135.1,Leishmania donovani,,5661,reference genome,protist
+112,GCF_017916305.1,Leishmania enriettii,,5663,reference genome,protist
+113,GCF_000755165.1,Leishmania panamensis,,5679,reference genome,protist
+114,GCF_000209065.1,Trypanosoma cruzi,,5693,reference genome,protist
+115,GCF_001457755.1,Trypanosoma equiperdum,,5694,reference genome,protist
+116,GCF_003719475.1,Trypanosoma rangeli,,5698,reference genome,protist
+117,GCF_000002435.2,Giardia intestinalis,,5741,reference genome,protist
+118,GCF_000004985.1,Naegleria gruberi,,5762,reference genome,protist
+119,GCF_008403515.1,Naegleria fowleri,,5763,reference genome,protist
+120,GCF_000190715.1,Dictyostelium purpureum,,5786,reference genome,protist
+121,GCF_000499425.1,Eimeria acervulina,,5801,reference genome,protist
+122,GCF_000499545.2,Eimeria tenella,,5802,reference genome,protist
+123,GCF_000499605.1,Eimeria maxima,,5804,reference genome,protist
+124,GCF_900002375.2,Plasmodium berghei ANKA,,5823,reference genome,protist
+125,GCF_023973825.1,Plasmodium brasilianum,,5824,reference genome,protist
+126,GCF_900005855.1,Plasmodium gallinaceum,,5849,reference genome,protist
+127,GCF_000006355.2,Plasmodium knowlesi strain H,,5851,reference genome,protist
+128,GCF_001601855.1,Plasmodium reichenowi,,5854,reference genome,protist
+129,GCF_000002415.2,Plasmodium vivax,malaria parasite P. vivax,5855,reference genome,protist
+130,GCF_000956335.1,Plasmodium fragile,,5857,reference genome,protist
+131,GCF_900090045.1,Plasmodium malariae,,5858,reference genome,protist
+132,GCF_900002385.2,Plasmodium yoelii,,5861,reference genome,protist
+133,GCF_000981445.1,Babesia bigemina,,5866,reference genome,protist
+134,GCF_024862765.1,Babesia caballi,,5871,reference genome,protist
+135,GCF_000003225.4,Theileria annulata,,5874,reference genome,protist
+136,GCF_000165425.1,Paramecium tetraurelia,,5888,reference genome,protist
+137,GCF_000220395.1,Ichthyophthirius multifiliis,,5932,reference genome,protist
+138,GCF_036630325.1,Vairimorpha necatrix,,6039,reference genome,fungus
+139,GCF_963675165.1,Halichondria panicea,,6063,reference genome,invertebrate
+140,GCF_038396675.1,Hydra vulgaris,swiftwater hydra,6087,reference genome,invertebrate
+141,GCF_009602425.1,Actinia tenebrosa,Australian red waratah sea anemone,6105,reference genome,invertebrate
+142,GCF_000237925.1,Schistosoma mansoni,,6183,reference genome,invertebrate
+143,GCF_000699445.3,Schistosoma haematobium,,6185,reference genome,invertebrate
+144,GCF_000715545.1,Opisthorchis viverrini,,6198,reference genome,invertebrate
+145,GCF_000524195.1,Echinococcus granulosus,,6210,reference genome,invertebrate
+146,GCF_000004555.2,Caenorhabditis briggsae,,6238,reference genome,invertebrate
+147,GCF_000002985.6,Caenorhabditis elegans,,6239,reference genome,invertebrate
+148,GCF_000002995.4,Brugia malayi,,6279,reference genome,invertebrate
+149,GCF_000181795.1,Trichinella spiralis,,6334,reference genome,invertebrate
+150,GCF_000326865.2,Helobdella robusta,,6412,reference genome,invertebrate
+151,GCF_023055435.1,Haliotis rufescens,red abalone,6454,reference genome,invertebrate
+152,GCF_022045235.1,Haliotis cracherodii,black abalone,6455,reference genome,invertebrate
+153,GCF_932274485.2,Patella vulgata,common limpet,6465,reference genome,invertebrate
+154,GCF_000002075.1,Aplysia californica,California sea hare,6500,reference genome,invertebrate
+155,GCF_947242115.1,Biomphalaria glabrata,,6526,reference genome,invertebrate
+156,GCF_021869535.1,Mytilus californianus,California mussel,6549,reference genome,invertebrate
+157,GCF_963676685.1,Mytilus edulis,,6550,reference genome,invertebrate
+158,GCF_036588685.1,Mytilus trossulus,common blue mussel,6551,reference genome,invertebrate
+159,GCF_002022765.2,Crassostrea virginica,eastern oyster,6565,reference genome,invertebrate
+160,GCF_002113885.1,Mizuhopecten yessoensis,Yesso scallop,6573,reference genome,invertebrate
+161,GCF_902652985.1,Pecten maximus,,6579,reference genome,invertebrate
+162,GCF_021730395.1,Mercenaria mercenaria,,6596,reference genome,invertebrate
+163,GCF_026914265.1,Mya arenaria,,6604,reference genome,invertebrate
+164,GCF_032884065.1,Artemia franciscana,,6661,reference genome,invertebrate
+165,GCF_021134715.1,Daphnia pulex,common water flea,6669,reference genome,invertebrate
+166,GCF_015228065.2,Penaeus monodon,black tiger shrimp,6687,reference genome,invertebrate
+167,GCF_042767895.1,Penaeus vannamei,Pacific white shrimp,6689,reference genome,invertebrate
+168,GCF_018991925.1,Homarus americanus,American lobster,6706,reference genome,invertebrate
+169,GCF_040958095.1,Procambarus clarkii,red swamp crayfish,6728,reference genome,invertebrate
+170,GCF_007210705.1,Tigriopus californicus,,6832,reference genome,invertebrate
+171,GCF_000517525.1,Limulus polyphemus,Atlantic horseshoe crab,6850,reference genome,invertebrate
+172,GCF_013339725.1,Rhipicephalus microplus,southern cattle tick,6941,reference genome,invertebrate
+173,GCF_016920785.2,Ixodes scapularis,black-legged tick,6945,reference genome,invertebrate
+174,GCF_020809275.1,Dermatophagoides farinae,American house dust mite,6954,reference genome,invertebrate
+175,GCF_001901225.1,Dermatophagoides pteronyssinus,European house dust mite,6956,reference genome,invertebrate
+176,GCF_040183065.1,Periplaneta americana,American cockroach,6978,reference genome,invertebrate
+177,GCF_021461395.2,Schistocerca americana,American grasshopper,7009,reference genome,invertebrate
+178,GCF_023897955.1,Schistocerca gregaria,,7010,reference genome,invertebrate
+179,GCF_023898315.1,Schistocerca nitens,vagrant locust,7011,reference genome,invertebrate
+180,GCF_005508785.2,Acyrthosiphon pisum,pea aphid,7029,reference genome,invertebrate
+181,GCF_918797505.1,Bemisia tabaci,,7038,reference genome,invertebrate
+182,GCF_002938485.1,Sitophilus oryzae,rice weevil,7048,reference genome,invertebrate
+183,GCF_008802855.1,Photinus pyralis,common eastern firefly,7054,reference genome,invertebrate
+184,GCF_963966145.1,Tenebrio molitor,yellow mealworm,7067,reference genome,invertebrate
+185,GCF_031307605.1,Tribolium castaneum,red flour beetle,7070,reference genome,invertebrate
+186,GCF_030269925.1,Bombyx mori,domestic silkworm,7091,reference genome,invertebrate
+187,GCF_003987935.1,Bombyx mandarina,wild silkworm,7092,reference genome,invertebrate
+188,GCF_023101765.2,Spodoptera frugiperda,fall armyworm,7108,reference genome,invertebrate
+189,GCF_003590095.1,Trichoplusia ni,cabbage looper,7111,reference genome,invertebrate
+190,GCF_022581195.2,Helicoverpa zea,corn earworm,7113,reference genome,invertebrate
+191,GCF_905147105.1,Pieris brassicae,large cabbage white,7116,reference genome,invertebrate
+192,GCF_014839805.1,Manduca sexta,tobacco hornworm,7130,reference genome,invertebrate
+193,GCF_026898425.1,Galleria mellonella,greater wax moth,7137,reference genome,invertebrate
+194,GCF_002204515.2,Aedes aegypti,yellow fever mosquito,7159,reference genome,invertebrate
+195,GCF_035046485.1,Aedes albopictus,Asian tiger mosquito,7160,reference genome,invertebrate
+196,GCF_943734735.2,Anopheles gambiae,African malaria mosquito,7165,reference genome,invertebrate
+197,GCF_013758885.1,Anopheles albimanus,,7167,reference genome,invertebrate
+198,GCF_016920715.1,Anopheles arabiensis,,7173,reference genome,invertebrate
+199,GCF_015732765.1,Culex quinquefasciatus,southern house mosquito,7176,reference genome,invertebrate
+200,GCF_024334085.1,Lutzomyia longipalpis,,7200,reference genome,invertebrate
+201,GCF_000183805.2,Loa loa,African eye worm,7209,reference genome,invertebrate
+202,GCF_000347755.3,Ceratitis capitata,Mediterranean fruit fly,7213,reference genome,invertebrate
+203,GCF_017639315.1,Drosophila ananassae,,7217,reference genome,invertebrate
+204,GCF_003286155.1,Drosophila erecta,,7220,reference genome,invertebrate
+205,GCF_018153295.1,Drosophila grimshawi,,7222,reference genome,invertebrate
+206,GCF_003285905.1,Drosophila hydei,,7224,reference genome,invertebrate
+207,GCF_003285725.1,Scaptodrosophila lebanonensis,,7225,reference genome,invertebrate
+208,GCF_004382145.1,Drosophila mauritiana,,7226,reference genome,invertebrate
+209,GCF_000001215.4,Drosophila melanogaster,fruit fly,7227,reference genome,invertebrate
+210,GCF_003369915.1,Drosophila miranda,,7229,reference genome,invertebrate
+211,GCF_018153725.1,Drosophila mojavensis,,7230,reference genome,invertebrate
+212,GCF_001654015.2,Drosophila navojoa,,7232,reference genome,invertebrate
+213,GCF_003286085.1,Drosophila persimilis,,7234,reference genome,invertebrate
+214,GCF_009870125.1,Drosophila pseudoobscura,,7237,reference genome,invertebrate
+215,GCF_004382195.2,Drosophila sechellia,,7238,reference genome,invertebrate
+216,GCF_016746395.2,Drosophila simulans,,7240,reference genome,invertebrate
+217,GCF_008121235.1,Drosophila subobscura,,7241,reference genome,invertebrate
+218,GCF_016746235.2,Drosophila teissieri,,7243,reference genome,invertebrate
+219,GCF_030788295.1,Drosophila virilis,,7244,reference genome,invertebrate
+220,GCF_016746365.2,Drosophila yakuba,,7245,reference genome,invertebrate
+221,GCF_018902025.1,Drosophila willistoni,,7260,reference genome,invertebrate
+222,GCF_001654025.1,Drosophila arizonae,,7263,reference genome,invertebrate
+223,GCF_900245975.1,Drosophila guanche,,7266,reference genome,invertebrate
+224,GCF_002093755.2,Drosophila serrata,,7274,reference genome,invertebrate
+225,GCF_018151105.1,Drosophila obscura,,7282,reference genome,invertebrate
+226,GCF_009650485.2,Drosophila albomicans,,7291,reference genome,invertebrate
+227,GCF_030504385.1,Musca domestica,house fly,7370,reference genome,invertebrate
+228,GCF_958450345.1,Calliphora vicina,urban bluebottle blowfly,7373,reference genome,invertebrate
+229,GCF_022045245.1,Lucilia cuprina,Australian sheep blowfly,7375,reference genome,invertebrate
+230,GCF_014805625.2,Glossina fuscipes,,7396,reference genome,invertebrate
+231,GCF_009193385.2,Nasonia vitripennis,jewel wasp,7425,reference genome,invertebrate
+232,GCF_910589235.1,Vespa crabro,European hornet,7445,reference genome,invertebrate
+233,GCF_014083535.2,Vespa mandarinia,Asian giant hornet,7446,reference genome,invertebrate
+234,GCF_905475345.1,Vespula vulgaris,,7454,reference genome,invertebrate
+235,GCF_003254395.2,Apis mellifera,honey bee,7460,reference genome,invertebrate
+236,GCF_029169275.1,Apis cerana,Asiatic honeybee,7461,reference genome,invertebrate
+237,GCF_000469605.1,Apis dorsata,giant honeybee,7462,reference genome,invertebrate
+238,GCF_000184785.3,Apis florea,little honeybee,7463,reference genome,invertebrate
+239,GCF_000599845.2,Trichogramma pretiosum,,7493,reference genome,invertebrate
+240,GCF_003426905.1,Ctenocephalides felis,cat flea,7515,reference genome,invertebrate
+241,GCF_000500325.1,Leptinotarsa decemlineata,Colorado potato beetle,7539,reference genome,invertebrate
+242,GCF_001039355.2,Lingula anatina,,7574,reference genome,invertebrate
+243,GCF_032118995.1,Asterias amurensis,Northern Pacific seastar,7602,reference genome,invertebrate
+244,GCF_902459465.1,Asterias rubens,European starfish,7604,reference genome,invertebrate
+245,GCF_037042905.1,Lytechinus pictus,painted urchin,7653,reference genome,invertebrate
+246,GCF_018143015.1,Lytechinus variegatus,green sea urchin,7654,reference genome,invertebrate
+247,GCF_000002235.5,Strongylocentrotus purpuratus,purple sea urchin,7668,reference genome,invertebrate
+248,GCF_000224145.3,Ciona intestinalis,vase tunicate,7719,reference genome,invertebrate
+249,GCF_013122585.1,Styela clava,,7725,reference genome,invertebrate
+250,GCF_000003815.2,Branchiostoma floridae,Florida lancelet,7739,reference genome,invertebrate
+251,GCF_035083965.1,Branchiostoma lanceolatum,amphioxus,7740,reference genome,invertebrate
+252,GCF_001625305.1,Branchiostoma belcheri,Belcher's lancelet,7741,reference genome,invertebrate
+253,GCF_015708825.1,Lethenteron reissneri,Far Eastern brook lamprey,7753,reference genome,other vertebrate
+254,GCF_010993605.1,Petromyzon marinus,sea lamprey,7757,reference genome,other vertebrate
+255,GCF_040869285.1,Myxine glutinosa,Atlantic hagfish,7769,reference genome,other vertebrate
+256,GCF_028641065.1,Leucoraja erinaceus,little skate,7782,reference genome,other vertebrate
+257,GCF_036365525.1,Heterodontus francisci,horn shark,7792,reference genome,other vertebrate
+258,GCF_902713615.1,Scyliorhinus canicula,smaller spotted catshark,7830,reference genome,other vertebrate
+259,GCF_018977255.1,Callorhinchus milii,elephant shark,7868,reference genome,other vertebrate
+260,GCF_019279795.1,Protopterus annectens,West African lungfish,7888,reference genome,other vertebrate
+261,GCF_037176945.1,Latimeria chalumnae,coelacanth,7897,reference genome,other vertebrate
+262,GCF_902713425.1,Acipenser ruthenus,sterlet,7906,reference genome,other vertebrate
+263,GCF_017654505.1,Polyodon spathula,Mississippi paddlefish,7913,reference genome,other vertebrate
+264,GCF_040954835.1,Lepisosteus oculatus,spotted gar,7918,reference genome,other vertebrate
+265,GCF_036373705.1,Amia calva,bowfin,7924,reference genome,other vertebrate
+266,GCF_013347855.1,Anguilla anguilla,European eel,7936,reference genome,other vertebrate
+267,GCF_018555375.3,Anguilla rostrata,American eel,7938,reference genome,other vertebrate
+268,GCF_900700415.2,Clupea harengus,Atlantic herring,7950,reference genome,other vertebrate
+269,GCF_000002035.6,Danio rerio,zebrafish,7955,reference genome,other vertebrate
+270,GCF_003368295.1,Carassius auratus,goldfish,7957,reference genome,other vertebrate
+271,GCF_019924925.1,Ctenopharyngodon idella,grass carp,7959,reference genome,other vertebrate
+272,GCF_018340385.1,Cyprinus carpio,common carp,7962,reference genome,other vertebrate
+273,GCF_023375975.1,Astyanax mexicanus,Mexican tetra,7994,reference genome,other vertebrate
+274,GCF_001660625.3,Ictalurus punctatus,channel catfish,7998,reference genome,other vertebrate
+275,GCF_013358815.1,Electrophorus electricus,electric eel,8005,reference genome,other vertebrate
+276,GCF_011004845.1,Esox lucius,northern pike,8010,reference genome,other vertebrate
+277,GCF_038355195.1,Osmerus mordax,rainbow smelt,8014,reference genome,other vertebrate
+278,GCF_021184085.1,Oncorhynchus gorbuscha,pink salmon,8017,reference genome,other vertebrate
+279,GCF_023373465.1,Oncorhynchus keta,chum salmon,8018,reference genome,other vertebrate
+280,GCF_002021735.2,Oncorhynchus kisutch,coho salmon,8019,reference genome,other vertebrate
+281,GCF_013265735.2,Oncorhynchus mykiss,rainbow trout,8022,reference genome,other vertebrate
+282,GCF_034236695.1,Oncorhynchus nerka,sockeye salmon,8023,reference genome,other vertebrate
+283,GCF_905237065.1,Salmo salar,Atlantic salmon,8030,reference genome,other vertebrate
+284,GCF_901001165.1,Salmo trutta,river trout,8032,reference genome,other vertebrate
+285,GCF_045679555.1,Salvelinus alpinus,Arctic char,8036,reference genome,other vertebrate
+286,GCF_029448725.1,Salvelinus fontinalis,brook trout,8038,reference genome,other vertebrate
+287,GCF_016432855.1,Salvelinus namaycush,lake trout,8040,reference genome,other vertebrate
+288,GCF_902167405.1,Gadus morhua,Atlantic cod,8049,reference genome,other vertebrate
+289,GCF_011125445.2,Fundulus heteroclitus,mummichog,8078,reference genome,other vertebrate
+290,GCF_000633615.1,Poecilia reticulata,guppy,8081,reference genome,other vertebrate
+291,GCF_002775205.1,Xiphophorus maculatus,southern platyfish,8083,reference genome,other vertebrate
+292,GCF_003331165.1,Xiphophorus hellerii,green swordtail,8084,reference genome,other vertebrate
+293,GCF_002234675.1,Oryzias latipes,Japanese medaka,8090,reference genome,other vertebrate
+294,GCF_009769545.1,Cyclopterus lumpus,lumpfish,8103,reference genome,other vertebrate
+295,GCF_001858045.2,Oreochromis niloticus,Nile tilapia,8128,reference genome,other vertebrate
+296,GCF_018398535.1,Haplochromis burtoni,Burton's mouthbrooder,8153,reference genome,other vertebrate
+297,GCF_900246225.1,Astatotilapia calliptera,eastern happy,8154,reference genome,other vertebrate
+298,GCF_004354835.1,Perca flavescens,yellow perch,8167,reference genome,other vertebrate
+299,GCF_010015445.1,Perca fluviatilis,European perch,8168,reference genome,other vertebrate
+300,GCF_900880675.1,Sparus aurata,gilthead seabream,8175,reference genome,other vertebrate
+301,GCF_904848185.1,Acanthopagrus latus,yellowfin seabream,8177,reference genome,other vertebrate
+302,GCF_001640805.2,Lates calcarifer,barramundi perch,8187,reference genome,other vertebrate
+303,GCF_000735185.1,Notothenia coriiceps,black rockcod,8208,reference genome,other vertebrate
+304,GCF_902827175.1,Gymnodraco acuticeps,,8218,reference genome,other vertebrate
+305,GCF_914725855.1,Thunnus albacares,yellowfin tuna,8236,reference genome,other vertebrate
+306,GCF_963924715.1,Thunnus thynnus,Atlantic bluefin tuna,8237,reference genome,other vertebrate
+307,GCF_910596095.1,Thunnus maccoyii,southern bluefin tuna,8240,reference genome,other vertebrate
+308,GCF_016859285.1,Xiphias gladius,swordfish,8245,reference genome,other vertebrate
+309,GCF_024713975.1,Paralichthys olivaceus,Japanese flounder,8255,reference genome,other vertebrate
+310,GCF_949316205.1,Platichthys flesus,European flounder,8260,reference genome,other vertebrate
+311,GCF_947347685.1,Pleuronectes platessa,European plaice,8262,reference genome,other vertebrate
+312,GCF_009819705.1,Hippoglossus hippoglossus,Atlantic halibut,8267,reference genome,other vertebrate
+313,GCF_040938575.1,Ambystoma mexicanum,axolotl,8296,reference genome,other vertebrate
+314,GCF_031143425.1,Pleurodeles waltl,Iberian ribbed newt,8319,reference genome,other vertebrate
+315,GCF_027579735.1,Bombina bombina,fire-bellied toad,8345,reference genome,other vertebrate
+316,GCF_017654675.1,Xenopus laevis,African clawed frog,8355,reference genome,other vertebrate
+317,GCF_000004195.4,Xenopus tropicalis,tropical clawed frog,8364,reference genome,other vertebrate
+318,GCF_905171765.1,Bufo bufo,common toad,8384,reference genome,other vertebrate
+319,GCF_905171775.1,Rana temporaria,common frog,8407,reference genome,other vertebrate
+320,GCF_023653815.2,Caretta caretta,Loggerhead turtle,8467,reference genome,other vertebrate
+321,GCF_015237465.2,Chelonia mydas,Green sea turtle,8469,reference genome,other vertebrate
+322,GCF_965140265.1,Lepidochelys kempii,Atlantic ridley,8472,reference genome,other vertebrate
+323,GCF_011386835.1,Chrysemys picta bellii,western painted turtle,8478,reference genome,other vertebrate
+324,GCF_030867095.1,Alligator mississippiensis,American alligator,8496,reference genome,other vertebrate
+325,GCF_001723895.1,Crocodylus porosus,Australian saltwater crocodile,8502,reference genome,other vertebrate
+326,GCF_019175285.1,Sceloporus undulatus,fence lizard,8520,reference genome,other vertebrate
+327,GCF_963506605.1,Zootoca vivipara,common lizard,8524,reference genome,other vertebrate
+328,GCF_900518725.1,Notechis scutatus,mainland tiger snake,8663,reference genome,other vertebrate
+329,GCF_900518735.1,Pseudonaja textilis,Eastern brown snake,8673,reference genome,other vertebrate
+330,GCF_036370855.1,Dromaius novaehollandiae,emu,8790,reference genome,other vertebrate
+331,GCF_028389875.1,Rhea pennata,Darwin's rhea,8795,reference genome,other vertebrate
+332,GCF_040807025.1,Struthio camelus,African ostrich,8801,reference genome,other vertebrate
+333,GCF_047663525.1,Anas platyrhynchos,mallard,8839,reference genome,other vertebrate
+334,GCF_040182565.1,Anser cygnoides,Swan goose,8845,reference genome,other vertebrate
+335,GCF_013377495.2,Cygnus atratus,black swan,8868,reference genome,other vertebrate
+336,GCF_009769625.2,Cygnus olor,mute swan,8869,reference genome,other vertebrate
+337,GCF_011077185.1,Oxyura jamaicensis,ruddy duck,8884,reference genome,other vertebrate
+338,GCF_020740795.1,Apus apus,common swift,8895,reference genome,other vertebrate
+339,GCF_000747805.2,Chaetura pelagica,chimney swift,8897,reference genome,other vertebrate
+340,GCF_036013475.1,Columba livia,rock pigeon,8932,reference genome,other vertebrate
+341,GCF_023634155.1,Falco peregrinus,peregrine falcon,8954,reference genome,other vertebrate
+342,GCF_929443795.1,Astur gentilis,Northern goshawk,8957,reference genome,other vertebrate
+343,GCF_947461875.1,Haliaeetus albicilla,white-tailed eagle,8969,reference genome,other vertebrate
+344,GCF_002078875.1,Numida meleagris,helmeted guineafowl,8996,reference genome,other vertebrate
+345,GCF_019232065.1,Centrocercus urophasianus,Greater sage-grouse,9002,reference genome,other vertebrate
+346,GCF_038088225.1,Cyrtonyx montezumae,Montezuma quail,9017,reference genome,other vertebrate
+347,GCF_016699485.2,Gallus gallus,chicken,9031,reference genome,other vertebrate
+348,GCF_004143745.1,Phasianus colchicus,ring-necked pheasant,9054,reference genome,other vertebrate
+349,GCF_000146605.3,Meleagris gallopavo,turkey,9103,reference genome,other vertebrate
+350,GCF_028858705.1,Grus americana,Whooping crane,9117,reference genome,other vertebrate
+351,GCF_022539315.1,Serinus canaria,Common canary,9135,reference genome,other vertebrate
+352,GCF_001522545.3,Parus major,Great Tit,9157,reference genome,other vertebrate
+353,GCF_014805655.1,Passer montanus,Eurasian tree sparrow,9160,reference genome,other vertebrate
+354,GCF_001447265.1,Sturnus vulgaris,Common starling,9172,reference genome,other vertebrate
+355,GCF_023055355.1,Agelaius tricolor,tricolored blackbird,9191,reference genome,other vertebrate
+356,GCF_963921805.1,Phalacrocorax carbo,great cormorant,9209,reference genome,other vertebrate
+357,GCF_000699145.1,Aptenodytes forsteri,emperor penguin,9233,reference genome,other vertebrate
+358,GCF_000699105.1,Pygoscelis adeliae,Adelie penguin,9238,reference genome,other vertebrate
+359,GCF_003957555.1,Calypte anna,Anna's hummingbird,9244,reference genome,other vertebrate
+360,GCF_004115215.2,Ornithorhynchus anatinus,platypus,9258,reference genome,mammal
+361,GCF_015852505.1,Tachyglossus aculeatus,Australian echidna,9261,reference genome,mammal
+362,GCF_902635505.1,Sarcophilus harrisii,Tasmanian devil,9305,reference genome,mammal
+363,GCF_028372415.1,Notamacropus eugenii,tammar wallaby,9315,reference genome,mammal
+364,GCF_011100635.1,Trichosurus vulpecula,common brushtail,9337,reference genome,mammal
+365,GCF_030445035.2,Dasypus novemcinctus,nine-banded armadillo,9361,reference genome,mammal
+366,GCF_950295315.1,Erinaceus europaeus,western European hedgehog,9365,reference genome,mammal
+367,GCF_000313985.2,Echinops telfairi,small Madagascar hedgehog,9371,reference genome,mammal
+368,GCF_000325575.1,Pteropus alecto,black flying fox,9402,reference genome,mammal
+369,GCF_014176215.1,Rousettus aegyptiacus,Egyptian rousette,9407,reference genome,mammal
+370,GCF_021234435.1,Artibeus jamaicensis,Jamaican fruit-eating bat,9417,reference genome,mammal
+371,GCF_019186645.2,Phyllostomus hastatus,greater spear-nosed bat,9423,reference genome,mammal
+372,GCF_022682495.2,Desmodus rotundus,common vampire bat,9430,reference genome,mammal
+373,GCF_020740605.2,Lemur catta,Ring-tailed lemur,9447,reference genome,mammal
+374,GCF_027406575.1,Nycticebus coucang,slow loris,9470,reference genome,mammal
+375,GCF_011100555.1,Callithrix jacchus,white-tufted-ear marmoset,9483,reference genome,mammal
+376,GCF_009761245.1,Sapajus apella,tufted capuchin,9515,reference genome,mammal
+377,GCF_000955945.1,Cercocebus atys,sooty mangabey,9531,reference genome,mammal
+378,GCF_037993035.1,Macaca fascicularis,crab-eating macaque,9541,reference genome,mammal
+379,GCF_003339765.1,Macaca mulatta,Rhesus monkey,9544,reference genome,mammal
+380,GCF_043159975.1,Macaca nemestrina,pig-tailed macaque,9545,reference genome,mammal
+381,GCF_008728515.1,Papio anubis,olive baboon,9555,reference genome,mammal
+382,GCF_003255815.1,Theropithecus gelada,gelada,9565,reference genome,mammal
+383,GCF_000951045.1,Mandrillus leucophaeus,drill,9568,reference genome,mammal
+384,GCF_028878055.3,Symphalangus syndactylus,siamang,9590,reference genome,mammal
+385,GCF_029281585.2,Gorilla gorilla gorilla,western lowland gorilla,9595,reference genome,mammal
+386,GCF_029289425.2,Pan paniscus,pygmy chimpanzee,9597,reference genome,mammal
+387,GCF_028858775.2,Pan troglodytes,chimpanzee,9598,reference genome,mammal
+388,GCF_028885625.2,Pongo pygmaeus,Bornean orangutan,9600,reference genome,mammal
+389,GCF_028885655.2,Pongo abelii,Sumatran orangutan,9601,reference genome,mammal
+390,GCF_000001405.40,Homo sapiens,human,9606,reference genome,mammal
+391,GCF_011100685.1,Canis lupus familiaris,dog,9615,reference genome,mammal
+392,GCF_048418805.1,Vulpes vulpes,red fox,9627,reference genome,mammal
+393,GCF_020975775.1,Ursus americanus,American black bear,9643,reference genome,mammal
+394,GCF_023065955.2,Ursus arctos,brown bear,9644,reference genome,mammal
+395,GCF_002007445.2,Ailuropoda melanoleuca,giant panda,9646,reference genome,mammal
+396,GCF_902655055.1,Lutra lutra,Eurasian river otter,9657,reference genome,mammal
+397,GCF_922984935.1,Meles meles,Eurasian badger,9662,reference genome,mammal
+398,GCF_030435805.1,Mustela lutreola,European mink,9666,reference genome,mammal
+399,GCF_011764305.1,Mustela putorius furo,domestic ferret,9669,reference genome,mammal
+400,GCF_018350175.1,Felis catus,domestic cat,9685,reference genome,mammal
+401,GCF_018350215.1,Panthera leo,lion,9689,reference genome,mammal
+402,GCF_028533385.1,Panthera onca,jaguar,9690,reference genome,mammal
+403,GCF_024362965.1,Panthera pardus,leopard,9691,reference genome,mammal
+404,GCF_018350195.1,Panthera tigris,tiger,9694,reference genome,mammal
+405,GCF_003327715.1,Puma concolor,puma,9696,reference genome,mammal
+406,GCF_009762305.2,Zalophus californianus,California sea lion,9704,reference genome,mammal
+407,GCF_000321225.1,Odobenus rosmarus divergens,Pacific walrus,9708,reference genome,mammal
+408,GCF_012393455.1,Halichoerus grypus,gray seal,9711,reference genome,mammal
+409,GCF_000349705.1,Leptonychotes weddellii,Weddell seal,9713,reference genome,mammal
+410,GCF_011800145.1,Mirounga leonina,Southern elephant seal,9715,reference genome,mammal
+411,GCF_029215605.1,Mirounga angustirostris,Northern elephant seal,9716,reference genome,mammal
+412,GCF_004348235.1,Phoca vitulina,harbor seal,9720,reference genome,mammal
+413,GCF_949987515.2,Delphinus delphis,saddleback dolphin,9728,reference genome,mammal
+414,GCF_963455315.2,Globicephala melas,long-finned pilot whale,9731,reference genome,mammal
+415,GCF_937001465.1,Orcinus orca,killer whale,9733,reference genome,mammal
+416,GCF_011762595.1,Tursiops truncatus,common bottlenose dolphin,9739,reference genome,mammal
+417,GCF_963924675.1,Phocoena phocoena,harbor porpoise,9742,reference genome,mammal
+418,GCF_002288925.2,Delphinapterus leucas,beluga whale,9749,reference genome,mammal
+419,GCF_002837175.3,Physeter macrocephalus,sperm whale,9755,reference genome,mammal
+420,GCF_028021215.1,Eschrichtius robustus,grey whale,9764,reference genome,mammal
+421,GCF_949987535.1,Balaenoptera acutorostrata,minke whale,9767,reference genome,mammal
+422,GCF_009873245.2,Balaenoptera musculus,blue whale,9771,reference genome,mammal
+423,GCF_030014295.1,Loxodonta africana,African savanna elephant,9785,reference genome,mammal
+424,GCF_041296235.1,Equus asinus,ass,9793,reference genome,mammal
+425,GCF_041296265.1,Equus caballus,horse,9796,reference genome,mammal
+426,GCF_037783145.1,Equus przewalskii,Przewalski's horse,9798,reference genome,mammal
+427,GCF_000003025.6,Sus scrofa,pig,9823,reference genome,mammal
+428,GCF_000767855.1,Camelus bactrianus,Bactrian camel,9837,reference genome,mammal
+429,GCF_036321535.1,Camelus dromedarius,Arabian camel,9838,reference genome,mammal
+430,GCF_910594005.1,Cervus elaphus,red deer,9860,reference genome,mammal
+431,GCF_023699985.2,Odocoileus virginianus,white-tailed deer,9874,reference genome,mammal
+432,GCF_002102435.1,Odocoileus virginianus texanus,Texas white-tailed deer,9880,not reference,mammal
+433,GCF_963930625.1,Muntiacus reevesi,Reeves' muntjac,9886,reference genome,mammal
+434,GCF_032452875.1,Bos javanicus,banteng,9906,reference genome,mammal
+435,GCF_002263795.3,Bos taurus,domestic cattle,9913,reference genome,mammal
+436,GCF_029378745.1,Bos indicus,zebu cattle,9915,reference genome,mammal
+437,GCF_001704415.2,Capra hircus,goat,9925,reference genome,mammal
+438,GCF_016772045.2,Ovis aries,sheep,9940,reference genome,mammal
+439,GCF_040802235.1,Manis javanica,Malayan pangolin,9974,reference genome,mammal
+440,GCF_030435755.1,Ochotona princeps,American pika,9978,reference genome,mammal
+441,GCF_033115175.1,Lepus europaeus,European hare,9983,reference genome,mammal
+442,GCF_964237555.1,Oryctolagus cuniculus,rabbit,9986,reference genome,mammal
+443,GCF_001458135.2,Marmota marmota marmota,Alpine marmot,9994,reference genome,mammal
+444,GCF_021218885.2,Marmota monax,woodchuck,9995,reference genome,mammal
+445,GCF_003426925.1,Urocitellus parryii,Arctic ground squirrel,9999,reference genome,mammal
+446,GCF_000151885.1,Dipodomys ordii,Ord's kangaroo rat,10020,reference genome,mammal
+447,GCF_003668045.3,Cricetulus griseus,Chinese hamster,10029,reference genome,mammal
+448,GCF_017639785.1,Mesocricetus auratus,golden hamster,10036,reference genome,mammal
+449,GCF_004664715.2,Peromyscus leucopus,white-footed mouse,10041,reference genome,mammal
+450,GCF_030254825.1,Meriones unguiculatus,Mongolian gerbil,10047,reference genome,mammal
+451,GCF_900094665.2,Mus caroli,Ryukyu mouse,10089,reference genome,mammal
+452,GCF_000001635.27,Mus musculus,house mouse,10090,reference genome,mammal
+453,GCF_900095145.1,Mus pahari,shrew mouse,10093,reference genome,mammal
+454,GCF_036323735.1,Rattus norvegicus,Norway rat,10116,reference genome,mammal
+455,GCF_011064425.1,Rattus rattus,black rat,10117,reference genome,mammal
+456,GCF_947179515.1,Apodemus sylvaticus,European woodmouse,10129,reference genome,mammal
+457,GCF_034190915.1,Cavia porcellus,domestic guinea pig,10141,reference genome,mammal
+458,GCF_000260255.1,Octodon degus,degu,10160,reference genome,mammal
+459,GCF_000247695.1,Heterocephalus glaber,naked mole-rat,10181,reference genome,mammal
+460,GCF_000150275.1,Trichoplax adhaerens,,10228,reference genome,invertebrate
+461,GCF_000143395.1,Atta cephalotes,,12957,reference genome,invertebrate
+462,GCF_000151665.1,Blastocystis hominis,,12968,reference genome,protist
+463,GCF_024256425.1,Clarias gariepinus,North African catfish,13013,reference genome,other vertebrate
+464,GCF_018135715.1,Danaus plexippus,monarch butterfly,13037,reference genome,invertebrate
+465,GCF_032191835.1,Heteronotia binoei,prickly gecko,13085,reference genome,other vertebrate
+466,GCF_029227915.1,Hydractinia symbiolongicarpus,,13093,reference genome,invertebrate
+467,GCF_012275295.1,Melopsittacus undulatus,budgerigar,13146,reference genome,other vertebrate
+468,GCF_001856785.1,Myzus persicae,green peach aphid,13164,reference genome,invertebrate
+469,GCF_024362695.1,Pectinophora gossypiella,pink bollworm,13191,reference genome,invertebrate
+470,GCF_000471905.2,Amborella trichopoda,,13333,reference genome,plant
+471,GCF_017639515.1,Carcharodon carcharias,great white shark,13397,reference genome,other vertebrate
+472,GCF_036785885.1,Coffea arabica,coffee,13443,reference genome,plant
+473,GCF_901000735.1,Corylus avellana,,13451,reference genome,plant
+474,GCF_905237075.1,Dicentrarchus labrax,European seabass,13489,reference genome,other vertebrate
+475,GCF_011074865.1,Brettanomyces nanus,,13502,reference genome,fungus
+476,GCF_032854445.1,Liolophura japonica,,13599,reference genome,invertebrate
+477,GCF_027887165.1,Monodelphis domestica,gray short-tailed opossum,13616,reference genome,mammal
+478,GCF_015586225.1,Lucilia sericata,common green bottle fly,13632,reference genome,invertebrate
+479,GCF_027409825.1,Scomber japonicus,chub mackerel,13676,reference genome,other vertebrate
+480,GCF_963691925.1,Scomber scombrus,Atlantic mackerel,13677,reference genome,other vertebrate
+481,GCF_016802725.1,Solenopsis invicta,red fire ant,13686,reference genome,invertebrate
+482,GCF_000230535.1,Pelodiscus sinensis,Chinese soft-shelled turtle,13735,reference genome,other vertebrate
+483,GCF_000005505.3,Brachypodium distachyon,stiff brome,15368,reference genome,plant
+484,GCF_007655135.1,Punica granatum,pomegranate,22663,reference genome,plant
+485,GCF_963583255.1,Pyrus communis,pear,23211,reference genome,plant
+486,GCF_000237345.1,Naumovozyma castellii,,27288,reference genome,fungus
+487,GCF_002079055.1,Saccharomyces paradoxus,,27291,reference genome,fungus
+488,GCF_000769745.1,Penicillium expansum,,27334,reference genome,fungus
+489,GCF_030867785.1,Colletotrichum acutatum,,27357,reference genome,fungus
+490,GCF_017312705.1,Penaeus japonicus,Japanese tiger prawn,27405,reference genome,invertebrate
+491,GCF_038502225.1,Cherax quadricarinatus,Australian red claw crayfish,27406,reference genome,invertebrate
+492,GCF_032173495.1,Musca vetustissima,Australian bush fly,27455,reference genome,invertebrate
+493,GCF_023373825.1,Bactrocera dorsalis,oriental fruit fly,27457,reference genome,invertebrate
+494,GCF_028564815.1,Eubalaena glacialis,North Atlantic right whale,27606,reference genome,mammal
+495,GCF_949774975.1,Lagenorhynchus albirostris,white-beaked dolphin,27610,reference genome,mammal
+496,GCF_026419965.1,Kogia breviceps,pygmy sperm whale,27615,reference genome,mammal
+497,GCF_014108415.1,Molossus molossus,Pallas's mastiff bat,27622,reference genome,mammal
+498,GCF_015220235.1,Choloepus didactylus,southern two-toed sloth,27675,reference genome,mammal
+499,GCF_900747795.2,Erpetoichthys calabaricus,reedfish,27687,reference genome,other vertebrate
+500,GCF_963854185.1,Sardina pilchardus,sardine,27697,reference genome,other vertebrate
+501,GCF_014851395.1,Micropterus salmoides,largemouth bass,27706,reference genome,other vertebrate
+502,GCF_029633855.1,Hoplias malabaricus,trahira,27720,reference genome,other vertebrate
+503,GCF_963576545.1,Limanda limanda,common dab,27771,reference genome,other vertebrate
+504,GCF_009764565.3,Dermochelys coriacea,leatherback sea turtle,27794,reference genome,other vertebrate
+505,GCF_964019385.1,Sycon ciliatum,,27933,reference genome,invertebrate
+506,GCF_035594765.1,Anolis carolinensis,green anole,28377,reference genome,other vertebrate
+507,GCF_001406875.1,Solanum pennellii,,28526,reference genome,plant
+508,GCF_000463585.1,Tarenaya hassleriana,spider flower,28532,reference genome,plant
+509,GCF_900007245.1,Priceomyces carsonii,,28549,reference genome,fungus
+510,GCF_041956625.1,Thermomyces dupontii,,28565,reference genome,fungus
+511,GCF_043229965.1,Drosophila suzukii,,28584,reference genome,invertebrate
+512,GCF_028408465.1,Anastrepha ludens,Mexican fruit fly,28586,reference genome,invertebrate
+513,GCF_028554725.1,Zeugodacus cucurbitae,melon fly,28588,reference genome,invertebrate
+514,GCF_013731165.1,Rhagoletis pomonella,apple maggot,28610,reference genome,invertebrate
+515,GCF_001687245.2,Rhagoletis zephyria,snowberry fruit fly,28612,reference genome,invertebrate
+516,GCF_963932015.1,Anas acuta,northern pintail,28680,reference genome,other vertebrate
+517,GCF_000299155.1,Elephantulus edwardii,Cape elephant shrew,28737,reference genome,mammal
+518,GCF_000732505.1,Cyprinodon variegatus,sheepshead minnow,28743,reference genome,other vertebrate
+519,GCF_019176455.1,Solea senegalensis,Senegalese sole,28829,reference genome,other vertebrate
+520,GCF_000002515.2,Kluyveromyces lactis,,28985,reference genome,fungus
+521,GCF_018153835.1,Drosophila eugracilis,,29029,reference genome,invertebrate
+522,GCF_030179915.1,Drosophila takahashii,,29030,reference genome,invertebrate
+523,GCF_024763615.1,Phlebotomus papatasi,,29031,reference genome,invertebrate
+524,GCF_000648655.2,Copidosoma floridanum,,29053,reference genome,invertebrate
+525,GCF_963855985.1,Ostrinia nubilalis,European corn borer,29057,reference genome,invertebrate
+526,GCF_030705265.1,Helicoverpa armigera,cotton bollworm,29058,reference genome,invertebrate
+527,GCF_023721935.1,Panthera uncia,snow leopard,29064,reference genome,mammal
+528,GCF_017311325.1,Ursus maritimus,polar bear,29073,reference genome,mammal
+529,GCF_027574615.1,Eptesicus fuscus,big brown bat,29078,reference genome,mammal
+530,GCF_002201575.2,Neomonachus schauinslandi,Hawaiian monk seal,29088,reference genome,mammal
+531,GCF_900497805.2,Vombatus ursinus,common wombat,29139,reference genome,mammal
+532,GCF_902362185.1,Chanos chanos,milkfish,29144,reference genome,other vertebrate
+533,GCF_963692335.1,Osmerus eperlanus,European smelt,29151,reference genome,other vertebrate
+534,GCF_963853765.1,Magallana gigas,Pacific oyster,29159,reference genome,invertebrate
+535,GCF_958298935.1,Phragmites australis,common reed,29695,reference genome,plant
+536,GCF_026212465.1,Amaranthus tricolor,edible amaranth,29722,reference genome,plant
+537,GCF_025698485.1,Gossypium arboreum,tree cotton,29729,reference genome,plant
+538,GCF_025698545.1,Gossypium raimondii,Peruvian cotton,29730,reference genome,plant
+539,GCF_030704535.1,Vitis vinifera,wine grape,29760,reference genome,plant
+540,GCF_011075055.1,Mangifera indica,mango,29780,reference genome,plant
+541,GCF_028829585.1,Penicillium vulpinum,,29845,reference genome,fungus
+542,GCF_025094135.1,Mucor mucedo,,29922,reference genome,fungus
+543,GCF_018983055.1,Penaeus indicus,Indian prawn,29960,reference genome,invertebrate
+544,GCF_011750605.1,Drosophila busckii,,30019,reference genome,invertebrate
+545,GCF_018152505.1,Drosophila elegans,,30023,reference genome,invertebrate
+546,GCF_018152265.1,Drosophila ficusphila,,30025,reference genome,invertebrate
+547,GCF_030179895.1,Drosophila kikkawai,,30033,reference genome,invertebrate
+548,GCF_017562075.2,Anopheles merus,,30066,reference genome,invertebrate
+549,GCF_013141755.1,Anopheles stephensi,Asian malaria mosquito,30069,reference genome,invertebrate
+550,GCF_910591885.1,Bombus terrestris,buff-tailed bumblebee,30195,reference genome,invertebrate
+551,GCF_010416935.1,Polistes fuscatus,common paper wasp,30207,reference genome,invertebrate
+552,GCF_014466175.1,Vespula pensylvanica,western yellowjacket,30213,reference genome,invertebrate
+553,GCF_014858855.1,Bufo gargarizans,Asiatic toad,30331,reference genome,other vertebrate
+554,GCF_032062135.1,Pyxicephalus adspersus,African bullfrog,30357,reference genome,other vertebrate
+555,GCF_019238085.1,Lagopus leucura,white-tailed ptarmigan,30410,reference genome,other vertebrate
+556,GCF_000692075.1,Opisthocomus hoazin,hoatzin,30419,reference genome,other vertebrate
+557,GCF_027477595.1,Haemorhous mexicanus,house finch,30427,reference genome,other vertebrate
+558,GCF_000690835.1,Fulmarus glacialis,Northern fulmar,30455,reference genome,other vertebrate
+559,GCF_003342845.1,Nothoprocta perdicaria,Chilean tinamou,30464,reference genome,other vertebrate
+560,GCF_003369695.1,Bos indicus x Bos taurus,hybrid cattle,30522,reference genome,mammal
+561,GCF_033118175.1,Dama dama,fallow deer,30532,reference genome,mammal
+562,GCF_048564905.1,Vicugna pacos,alpaca,30538,reference genome,mammal
+563,GCF_000165445.2,Microcebus murinus,gray mouse lemur,30608,reference genome,mammal
+564,GCF_000181295.1,Otolemur garnettii,small-eared galago,30611,reference genome,mammal
+565,GCF_902686445.1,Sciurus carolinensis,gray squirrel,30640,reference genome,mammal
+566,GCF_002922805.2,Oryzias melastigma,Indian medaka,30732,reference genome,other vertebrate
+567,GCF_901000725.2,Takifugu rubripes,torafugu,31033,reference genome,other vertebrate
+568,GCF_013100865.1,Trachemys scripta elegans,red-eared slider,31138,reference genome,other vertebrate
+569,GCF_964275005.1,Diadema setosum,,31175,reference genome,invertebrate
+570,GCF_041381155.1,Argopecten irradians,bay scallop,31199,reference genome,invertebrate
+571,GCF_037325665.1,Littorina saxatilis,rough periwinkle,31220,reference genome,invertebrate
+572,GCF_010183535.1,Caenorhabditis remanei,,31234,reference genome,invertebrate
+573,GCF_900002335.3,Plasmodium chabaudi chabaudi,,31271,reference genome,protist
+574,GCF_018687715.1,Carya illinoinensis,pecan,32201,reference genome,plant
+575,GCF_019457755.1,Venturia canescens,,32260,reference genome,invertebrate
+576,GCF_000239435.1,Tetranychus urticae,two-spotted spider mite,32264,reference genome,invertebrate
+577,GCF_020080835.1,Cotesia glomerata,white butterfly parasite,32391,reference genome,invertebrate
+578,GCF_001444195.1,Xiphophorus couchianus,Monterrey platyfish,32473,reference genome,other vertebrate
+579,GCF_000239395.1,Neolamprologus brichardi,,32507,reference genome,other vertebrate
+580,GCF_027475565.1,Acinonyx jubatus,cheetah,32536,reference genome,mammal
+581,GCF_023168085.1,Purpureocillium lilacinum,,33203,reference genome,fungus
+582,GCF_012273895.1,Zerene cesonia,dogface butterfly,33412,reference genome,invertebrate
+583,GCF_019740435.1,Gambusia affinis,western mosquitofish,33528,reference genome,other vertebrate
+584,GCF_019393635.1,Dromiciops gliroides,monito del monte,33562,reference genome,mammal
+585,GCF_032191515.1,Phaenicophaeus curvirostris,chestnut-breasted malkoha,33595,reference genome,other vertebrate
+586,GCF_018139145.2,Gymnogyps californianus,California condor,33616,reference genome,other vertebrate
+587,GCF_012489685.1,Lotus japonicus,,34305,reference genome,plant
+588,GCF_034447905.1,Colletotrichum destructivum,,34406,reference genome,fungus
+589,GCF_022264815.1,Rhodofomes roseus,,34475,reference genome,fungus
+590,GCF_001040885.1,Strongyloides ratti,,34506,reference genome,invertebrate
+591,GCF_037126465.1,Ornithodoros turicata,relapsing fever tick,34597,reference genome,invertebrate
+592,GCF_023375885.2,Dermacentor andersoni,,34620,reference genome,invertebrate
+593,GCF_013339695.2,Rhipicephalus sanguineus,brown dog tick,34632,reference genome,invertebrate
+594,GCF_000255335.2,Galendromus occidentalis,western predatory mite,34638,reference genome,invertebrate
+595,GCF_001594115.1,Trachymyrmex septentrionalis,,34720,reference genome,invertebrate
+596,GCF_018492685.1,Alosa sapidissima,American shad,34773,reference genome,other vertebrate
+597,GCF_004916995.1,Morone saxatilis,striped sea-bass,34816,reference genome,other vertebrate
+598,GCF_000276665.1,Chinchilla lanigera,long-tailed chinchilla,34839,reference genome,mammal
+599,GCF_032405125.1,Capricornis sumatraensis,Sumatran serow,34865,reference genome,mammal
+600,GCF_905146905.1,Nyctereutes procyonoides,raccoon dog,34880,reference genome,mammal
+601,GCF_003265705.1,Callorhinus ursinus,northern fur seal,34884,reference genome,mammal
+602,GCF_004028035.1,Eumetopias jubatus,Steller sea lion,34886,reference genome,mammal
+603,GCF_009769535.1,Thamnophis elegans,Western terrestrial garter snake,35005,reference genome,other vertebrate
+604,GCF_001077635.1,Thamnophis sirtalis,common garter snake,35019,reference genome,other vertebrate
+605,GCF_021234035.1,Daphnia pulicaria,,35523,reference genome,invertebrate
+606,GCF_020631705.1,Daphnia magna,,35525,reference genome,invertebrate
+607,GCF_028554395.1,Pezoporus wallicus,ground parrot,35540,reference genome,other vertebrate
+608,GCF_963082655.1,Stomoxys calcitrans,stable fly,35570,reference genome,invertebrate
+609,GCF_008632895.1,Mastomys coucha,southern multimammate mouse,35658,reference genome,mammal
+610,GCF_001879475.1,Ipomoea nil,Japanese morning glory,35883,reference genome,plant
+611,GCF_003576645.1,Ipomoea triloba,trilobed morning glory,35885,reference genome,plant
+612,GCF_020623625.1,Saccharomycodes ludwigii,,36035,reference genome,fungus
+613,GCF_019609905.1,Fusarium poae,,36050,reference genome,fungus
+614,GCF_003918875.1,Haliotis rubra,blacklip abalone,36100,reference genome,invertebrate
+615,GCF_004010195.1,Chiloscyllium plagiosum,whitespotted bambooshark,36176,reference genome,other vertebrate
+616,GCF_000687375.1,Pelecanus crispus,Dalmatian pelican,36300,reference genome,other vertebrate
+617,GCF_000002765.6,Plasmodium falciparum 3D7,,36329,reference genome,protist
+618,GCF_028826855.1,Penicillium coprophilum,,36646,reference genome,fungus
+619,GCF_016767815.1,Penicillium digitatum,,36651,reference genome,fungus
+620,GCF_028827405.1,Penicillium crustosum,,36656,reference genome,fungus
+621,GCF_009829155.1,Mustela erminea,ermine,36723,reference genome,mammal
+622,GCF_014636115.1,Clavispora lusitaniae,,36911,reference genome,fungus
+623,GCF_030384665.1,Lodderomyces elongisporus,,36914,reference genome,fungus
+624,GCF_032062105.1,Saccostrea cuccullata,small rock oyster,36930,reference genome,invertebrate
+625,GCF_001649575.2,Kryptolebias marmoratus,mangrove rivulus,37003,reference genome,other vertebrate
+626,GCF_016509475.1,Prionailurus bengalensis,leopard cat,37029,reference genome,mammal
+627,GCF_006229205.1,Suricata suricatta,meerkat,37032,reference genome,mammal
+628,GCF_030936135.1,Gavia stellata,red-throated loon,37040,reference genome,other vertebrate
+629,GCF_042477335.2,Ovis canadensis,bighorn sheep,37174,reference genome,mammal
+630,GCF_023091745.1,Budorcas taxicolor,takin,37181,reference genome,mammal
+631,GCF_030222135.1,Aotus nancymaae,Ma's night monkey,37293,reference genome,mammal
+632,GCF_917208135.1,Athalia rosae,coleseed sawfly,37344,reference genome,invertebrate
+633,GCF_000485595.1,Priapulus caudatus,cactus worm,37621,reference genome,invertebrate
+634,GCF_947568905.1,Ostrea edulis,European flat oyster,37623,reference genome,invertebrate
+635,GCF_001194135.2,Octopus bimaculoides,California two-spot octopus,37653,reference genome,invertebrate
+636,GCF_009556855.1,Talaromyces marneffei,,37727,reference genome,fungus
+637,GCF_014529535.1,Bradysia coprophila,darkwinged fungus gnat,38358,reference genome,invertebrate
+638,GCF_002099425.1,Phascolarctos cinereus,koala,38626,reference genome,mammal
+639,GCF_000455745.1,Alligator sinensis,Chinese alligator,38654,reference genome,other vertebrate
+640,GCF_903995425.1,Onychomys torridus,southern grasshopper mouse,38674,reference genome,mammal
+641,GCF_016808335.1,Panicum virgatum,switchgrass,38727,reference genome,plant
+642,GCF_016432865.1,Antechinus flavipes,yellow-footed antechinus,38775,reference genome,mammal
+643,GCF_037176765.1,Anolis sagrei,Brown anole,38937,reference genome,other vertebrate
+644,GCF_932294415.1,Quercus robur,English oak,38942,reference genome,plant
+645,GCF_000151645.1,Tuber melanosporum,Perigord truffle,39416,reference genome,fungus
+646,GCF_016699345.2,Saimiri boliviensis boliviensis,Bolivian squirrel monkey,39432,reference genome,mammal
+647,GCF_041296385.1,Aphelocoma coerulescens,scrub jay,39617,reference genome,other vertebrate
+648,GCF_020745825.1,Agelaius phoeniceus,red-winged blackbird,39638,reference genome,other vertebrate
+649,GCF_034140825.1,Oryza sativa Japonica Group,Japanese rice,39947,reference genome,plant
+650,GCF_005190385.1,Monodon monoceros,narwhal,40151,reference genome,mammal
+651,GCF_005870125.1,Lonchura striata,white-rumped munia,40157,reference genome,other vertebrate
+652,GCF_028551555.1,Melozone crissalis,California towhee,40204,reference genome,other vertebrate
+653,GCF_000988165.1,Vairimorpha ceranae,,40302,reference genome,fungus
+654,GCF_035044405.1,Drosophila montana,,40370,reference genome,invertebrate
+655,GCF_902827165.1,Trematomus bernacchii,emerald rockcod,40690,reference genome,other vertebrate
+656,GCF_020882245.1,Rhopalosiphum padi,bird cherry-oat aphid,40932,reference genome,invertebrate
+657,GCF_028827395.1,Penicillium hordei,,40994,reference genome,fungus
+658,GCF_002237265.1,Aspergillus thermomutatus,,41047,reference genome,fungus
+659,GCF_002847045.1,Aspergillus candidus,,41067,reference genome,fungus
+660,GCF_011947565.3,Pollicipes pollicipes,goose neck barnacle,41117,reference genome,invertebrate
+661,GCF_907165205.1,Coccinella septempunctata,seven-spotted ladybird,41139,reference genome,invertebrate
+662,GCF_016906955.1,Phacochoerus africanus,Common warthog,41426,reference genome,mammal
+663,GCF_002260705.1,Seriola dumerili,greater amberjack,41447,reference genome,other vertebrate
+664,GCF_002220235.1,Bathycoccus prasinos,,41875,reference genome,protist
+665,GCF_015345945.1,Tribolium madens,black flour beetle,41895,reference genome,invertebrate
+666,GCF_030179905.1,Drosophila bipectinata,,42026,reference genome,invertebrate
+667,GCF_023558535.2,Drosophila nasuta,,42062,reference genome,invertebrate
+668,GCF_008692025.1,Phocoena sinus,vaquita,42100,reference genome,mammal
+669,GCF_002207925.1,Prunus avium,sweet cherry,42229,reference genome,plant
+670,GCF_027595985.1,Sorex araneus,European shrew,42254,reference genome,mammal
+671,GCF_013402915.1,Zygotorulaspora mrakii,,42260,reference genome,fungus
+672,GCF_905147765.1,Vanessa atalanta,red admiral,42275,reference genome,invertebrate
+673,GCF_028537555.1,Battus philenor,pipe-vine swallowtail,42288,reference genome,invertebrate
+674,GCF_009389715.1,Phoenix dactylifera,date palm,42345,reference genome,plant
+675,GCF_949786415.1,Peromyscus eremicus,cactus mouse,42410,reference genome,mammal
+676,GCF_016801865.2,Culex pipiens pallens,northern house mosquito,42434,reference genome,invertebrate
+677,GCF_015220715.1,Pygocentrus nattereri,red-bellied piranha,42514,reference genome,other vertebrate
+678,GCF_904425465.1,Colossoma macropomum,tambaqui,42526,reference genome,other vertebrate
+679,GCF_023856365.1,Brienomyrus brachyistius,,42636,reference genome,other vertebrate
+680,GCF_013396075.1,Fusarium subglutinans,,42677,reference genome,fungus
+681,GCF_943734665.1,Anopheles aquasalis,,42839,reference genome,invertebrate
+682,GCF_003676215.2,Rhopalosiphum maidis,corn leaf aphid,43146,reference genome,invertebrate
+683,GCF_015227805.2,Hirundo rustica,Barn swallow,43150,reference genome,other vertebrate
+684,GCF_943734745.1,Anopheles darlingi,,43151,reference genome,invertebrate
+685,GCF_016881025.1,Ictidomys tridecemlineatus,thirteen-lined ground squirrel,43179,reference genome,mammal
+686,GCF_005239225.2,Populus alba,white poplar,43335,reference genome,plant
+687,GCF_000754665.1,Bison bison bison,American bison,43346,reference genome,mammal
+688,GCF_024521635.1,Tricharina praecox,,43433,reference genome,fungus
+689,GCF_900408965.1,Simochromis diagramma,,43689,reference genome,other vertebrate
+690,GCF_001952655.1,Monopterus albus,swamp eel,43700,reference genome,other vertebrate
+691,GCF_037102585.1,Saccharomycopsis crataegensis,,43959,reference genome,fungus
+692,GCF_000186865.1,Aureococcus anophagefferens,,44056,reference genome,protist
+693,GCF_038497935.1,Dipodascopsis tothii,,44089,reference genome,fungus
+694,GCF_000385455.1,Zonotrichia albicollis,white-throated sparrow,44394,reference genome,other vertebrate
+695,GCF_028018845.1,Melospiza georgiana,swamp sparrow,44398,reference genome,other vertebrate
+696,GCF_000499745.2,Eimeria mitis,,44415,reference genome,protist
+697,GCF_019925205.1,Metopolophium dirhodum,rose-grain aphid,44670,reference genome,invertebrate
+698,GCF_012971845.1,Lasiodiplodia theobromae,,45133,reference genome,fungus
+699,GCF_003171515.1,Pyrenophora tritici-repentis,,45151,reference genome,fungus
+700,GCF_013753865.1,Acropora millepora,,45264,reference genome,invertebrate
+701,GCF_001548555.1,Eremothecium sinecaudum,,45286,reference genome,fungus
+702,GCF_024043175.1,Alternaria infectoria,,45303,reference genome,fungus
+703,GCF_932526225.1,Nematostella vectensis,starlet sea anemone,45351,reference genome,invertebrate
+704,GCF_002926055.2,Candidozyma haemuli,,45357,reference genome,fungus
+705,GCF_019049425.1,Scheffersomyces spartinae,,45513,reference genome,fungus
+706,GCF_002251995.1,Wickerhamiella sorbophila,,45607,reference genome,fungus
+707,GCF_038497815.1,Lipomyces oligophaga,,45792,reference genome,fungus
+708,GCF_947179165.1,Solanum dulcamara,bittersweet,45834,reference genome,plant
+709,GCF_020536995.1,Dreissena polymorpha,zebra mussel,45954,reference genome,invertebrate
+710,GCF_039878825.1,Excalfactoria chinensis,king quail,46218,reference genome,other vertebrate
+711,GCF_015706575.1,Patiria miniata,bat star,46514,reference genome,invertebrate
+712,GCF_003704095.1,Pocillopora damicornis,,46731,reference genome,invertebrate
+713,GCF_018151085.1,Drosophila tropicalis,,46794,reference genome,invertebrate
+714,GCF_018350155.1,Leopardus geoffroyi,Geoffroy's cat,46844,reference genome,mammal
+715,GCF_003285875.2,Drosophila novamexicana,,47314,reference genome,invertebrate
+716,GCF_013358895.1,Oreochromis aureus,,47969,reference genome,other vertebrate
+717,GCF_042100115.1,Alternaria dauci,,48095,reference genome,fungus
+718,GCF_907164565.1,Psammomys obesus,fat sand rat,48139,reference genome,mammal
+719,GCF_009819655.1,Sylvia atricapilla,blackcap,48155,reference genome,other vertebrate
+720,GCF_022458985.1,Mugil cephalus,flathead mullet,48193,reference genome,other vertebrate
+721,GCF_014133895.1,Torulaspora globosa,,48254,reference genome,fungus
+722,GCF_013368605.1,Nyctibius grandis,great potoo,48427,reference genome,other vertebrate
+723,GCF_002042975.1,Orbicella faveolata,,48498,reference genome,invertebrate
+724,GCF_016758785.1,Suillus bovinus,Jersey cow mushroom,48563,reference genome,fungus
+725,GCF_016628075.1,Suillus paluster,,48578,reference genome,fungus
+726,GCF_016647625.1,Suillus subalutaceus,,48586,reference genome,fungus
+727,GCF_016647635.1,Suillus subaureus,,48587,reference genome,fungus
+728,GCF_000485575.1,Poecilia formosa,Amazon molly,48698,reference genome,other vertebrate
+729,GCF_001443285.1,Poecilia latipinna,sailfin molly,48699,reference genome,other vertebrate
+730,GCF_001443325.1,Poecilia mexicana,shortfin molly,48701,reference genome,other vertebrate
+731,GCF_025265405.1,Mesoplodon densirostris,Blainville's beaked whale,48708,reference genome,mammal
+732,GCF_036417665.1,Passer domesticus,house sparrow,48849,reference genome,other vertebrate
+733,GCF_020744475.1,Fusarium redolens,,48865,reference genome,fungus
+734,GCF_000277835.1,Geospiza fortis,medium ground-finch,48883,reference genome,other vertebrate
+735,GCF_030490865.1,Poecile atricapillus,Black-capped chickadee,48891,reference genome,other vertebrate
+736,GCF_023119035.1,Salvia hispanica,chia,49212,reference genome,plant
+737,GCF_003713205.1,Coffea eugenioides,Eugeniodes coffee,49369,reference genome,plant
+738,GCF_001879085.1,Nicotiana attenuata,,49451,reference genome,plant
+739,GCF_014898815.1,Panonychus citri,citrus red mite,50023,reference genome,invertebrate
+740,GCF_040954645.1,Diabrotica undecimpunctata,southern corn rootwoorm,50387,reference genome,invertebrate
+741,GCF_917563875.1,Diabrotica virgifera virgifera,western corn rootworm,50390,reference genome,invertebrate
+742,GCF_000708025.1,Charadrius vociferus,killdeer,50402,reference genome,other vertebrate
+743,GCF_002571385.2,Stylophora pistillata,hood coral,50429,reference genome,invertebrate
+744,GCF_014898055.3,Talpa occidentalis,Iberian mole,50954,reference genome,mammal
+745,GCF_031761385.1,Necator americanus,New World hookworm,51031,reference genome,invertebrate
+746,GCF_958299795.1,Porites lutea,,51062,reference genome,invertebrate
+747,GCF_030347475.1,Cadophora gregata,,51156,reference genome,fungus
+748,GCF_001411555.2,Juglans regia,Persian walnut,51240,reference genome,plant
+749,GCF_014108235.1,Myotis myotis,greater mouse-eared bat,51298,reference genome,mammal
+750,GCF_000499385.1,Eimeria necatrix,,51315,reference genome,protist
+751,GCF_020740685.1,Jaculus jaculus,lesser Egyptian jerboa,51337,reference genome,mammal
+752,GCF_001984765.1,Castor canadensis,American beaver,51338,reference genome,mammal
+753,GCF_024679245.1,Pseudorasbora parva,stone moroko,51549,reference genome,other vertebrate
+754,GCF_003324165.1,Naegleria lovaniensis,,51637,reference genome,protist
+755,GCF_932276165.1,Plutella xylostella,diamondback moth,51655,reference genome,invertebrate
+756,GCF_035149785.1,Candoia aspera,Papuan ground boa,51853,reference genome,other vertebrate
+757,GCF_000442705.2,Elaeis guineensis,African oil palm,51953,reference genome,plant
+758,GCF_902827115.2,Pseudochaenichthys georgianus,South Georgia icefish,52239,reference genome,other vertebrate
+759,GCF_000737465.1,Haliaeetus leucocephalus,bald eagle,52644,reference genome,other vertebrate
+760,GCF_001266775.1,Austrofundulus limnaeus,,52670,reference genome,other vertebrate
+761,GCF_034638445.1,Ciconia boyciana,Oriental stork,52775,reference genome,other vertebrate
+762,GCF_022379125.1,Scophthalmus maximus,turbot,52904,reference genome,other vertebrate
+763,GCF_943734655.1,Sabethes cyaneus,,53552,reference genome,invertebrate
+764,GCF_029532465.1,Lipomyces tetrasporus,,54092,reference genome,fungus
+765,GCF_009764315.1,Trachypithecus francoisi,Francois's langur,54180,reference genome,mammal
+766,GCF_008692095.1,Etheostoma spectabile,orangethroat darter,54343,reference genome,other vertebrate
+767,GCF_000695765.1,Mesitornis unicolor,brown roatelo,54374,reference genome,other vertebrate
+768,GCF_000690535.1,Cariama cristata,Red-legged seriema,54380,reference genome,other vertebrate
+769,GCF_000690775.1,Eurypyga helias,sunbittern,54383,reference genome,other vertebrate
+770,GCF_037950935.1,Myxozyma melibiosi,,54550,reference genome,fungus
+771,GCF_900681995.1,Plasmodium vinckei vinckei,,54757,reference genome,protist
+772,GCF_018873765.1,Telopea speciosissima,waratah,54955,reference genome,plant
+773,GCF_044704955.1,Pristiophorus japonicus,Japanese sawshark,55135,reference genome,other vertebrate
+774,GCF_016835505.1,Polypterus senegalus,gray bichir,55291,reference genome,other vertebrate
+775,GCF_014633365.1,Diospyros lotus,date-plum,55363,reference genome,plant
+776,GCF_008641045.1,Pistacia vera,pistachio,55513,reference genome,plant
+777,GCF_000002975.1,Guillardia theta,,55529,not reference,protist
+778,GCF_017976375.1,Cuculus canorus,common cuckoo,55661,reference genome,other vertebrate
+779,GCF_018691265.1,Tyto alba,common barn owl,56313,reference genome,other vertebrate
+780,GCF_038497795.1,Lipomyces arxii,,56418,reference genome,fungus
+781,GCF_020744135.1,Fusarium venenatum,,56646,reference genome,fungus
+782,GCF_900634415.1,Cottoperca gobio,channel bull blenny,56716,reference genome,other vertebrate
+783,GCF_963930695.1,Labrus bergylta,ballan wrasse,56723,reference genome,other vertebrate
+784,GCF_036324505.1,Eleginops maclovinus,Patagonian blennie,56733,reference genome,other vertebrate
+785,GCF_038497905.1,Lipomyces japonicus,,56871,reference genome,fungus
+786,GCF_035609145.1,Eleutherodactylus coqui,Puerto Rican coqui,57060,reference genome,other vertebrate
+787,GCF_000695815.1,Acanthisitta chloris,rifleman,57068,reference genome,other vertebrate
+788,GCF_000703405.1,Apaloderma vittatum,bar-tailed trogon,57397,reference genome,other vertebrate
+789,GCF_028858725.1,Colius striatus,speckled mousebird,57412,reference genome,other vertebrate
+790,GCF_000691845.1,Merops nubicus,carmine bee-eater,57421,reference genome,other vertebrate
+791,GCF_020283565.1,Trifolium pratense,red clover,57577,reference genome,plant
+792,GCF_933775445.1,Argentina anserina,silverweed cinquefoil,57926,reference genome,plant
+793,GCF_025091365.1,Daktulosphaira vitifoliae,grape phylloxera,58002,reference genome,invertebrate
+794,GCF_002906115.3,Quercus suber,cork oak,58331,reference genome,plant
+795,GCF_001447935.2,Debaryomyces fabryi,,58627,reference genome,fungus
+796,GCF_034640455.1,Diachasmimorpha longicaudata,,58733,reference genome,invertebrate
+797,GCF_027563975.2,Plodia interpunctella,Indianmeal moth,58824,reference genome,invertebrate
+798,GCF_003025115.1,Trichoderma citrinoviride,,58853,reference genome,fungus
+799,GCF_003144115.1,Tilletiopsis washingtonensis,,58919,reference genome,fungus
+800,GCF_048772165.1,Typha angustifolia,,59011,reference genome,plant
+801,GCF_000147115.1,Myotis lucifugus,little brown bat,59463,reference genome,mammal
+802,GCF_014108245.1,Pipistrellus kuhlii,Kuhl's pipistrelle,59472,reference genome,mammal
+803,GCF_004115265.2,Rhinolophus ferrumequinum,greater horseshoe bat,59479,reference genome,mammal
+804,GCF_036850765.1,Saccopteryx bilineata,greater sac-winged bat,59482,reference genome,mammal
+805,GCF_014754425.2,Oryx dammah,scimitar-horned oryx,59534,reference genome,mammal
+806,GCF_000400835.1,Pantholops hodgsonii,chiru,59538,not reference,mammal
+807,GCF_048771995.1,Taeniopygia guttata,zebra finch,59729,reference genome,other vertebrate
+808,GCF_020615455.1,Coregonus clupeaformis,lake whitefish,59861,reference genome,other vertebrate
+809,GCF_000247815.1,Ficedula albicollis,Collared flycatcher,59894,reference genome,other vertebrate
+810,GCF_016617805.1,Bactrocera tryoni,Queensland fruit fly,59916,reference genome,invertebrate
+811,GCF_028828655.1,Penicillium verrucosum,,60171,reference genome,fungus
+812,GCF_028829755.1,Penicillium solitum,,60172,reference genome,fungus
+813,GCF_038994185.2,Dermacentor albipictus,winter tick,60249,reference genome,invertebrate
+814,GCF_013358625.1,Macadamia integrifolia,macadamia,60698,reference genome,plant
+815,GCF_047675955.1,Chlorocebus sabaeus,green monkey,60711,reference genome,mammal
+816,GCF_903995435.1,Acomys russatus,golden spiny mouse,60746,reference genome,mammal
+817,GCF_011762505.1,Arvicanthis niloticus,Nile rat,61156,reference genome,mammal
+818,GCF_004798865.1,Varanus komodoensis,Komodo dragon,61221,reference genome,other vertebrate
+819,GCF_903064755.1,Maudiozyma barnettii,,61262,reference genome,fungus
+820,GCF_007474595.2,Lynx canadensis,Canada lynx,61383,reference genome,mammal
+821,GCF_022079265.1,Lynx rufus,bobcat,61384,reference genome,mammal
+822,GCF_022837055.1,Prionailurus viverrinus,fishing cat,61388,reference genome,mammal
+823,GCF_002104995.1,Linderina pennispora,,61395,reference genome,fungus
+824,GCF_025024165.1,Kickxella alabastrina,,61397,reference genome,fungus
+825,GCF_009193585.1,Aspergillus caelatus,,61420,reference genome,fungus
+826,GCF_028018385.1,Neofelis nebulosa,Clouded leopard,61452,reference genome,mammal
+827,GCF_001698545.2,Rhinopithecus bieti,black snub-nosed monkey,61621,reference genome,mammal
+828,GCF_007565055.1,Rhinopithecus roxellana,golden snub-nosed monkey,61622,reference genome,mammal
+829,GCF_006542625.1,Nomascus leucogenys,northern white-cheeked gibbon,61853,reference genome,mammal
+830,GCF_022747635.1,Hetaerina americana,American ruby spot damselfly,62018,reference genome,invertebrate
+831,GCF_029834395.1,Sorex fumeus,smoky shrew,62283,reference genome,mammal
+832,GCF_943734845.2,Anopheles funestus,African malaria mosquito,62324,reference genome,invertebrate
+833,GCF_002532875.2,Varroa jacobsoni,,62625,reference genome,invertebrate
+834,GCF_041260155.1,Ptychodera flava,,63121,reference genome,invertebrate
+835,GCF_007364275.1,Archocentrus centrarchus,flier cichlid,63155,reference genome,other vertebrate
+836,GCF_022984875.1,Hypoxylon fragiforme,,63214,reference genome,fungus
+837,GCF_019393585.1,Leptopilina boulardi,,63433,reference genome,invertebrate
+838,GCF_015476425.1,Leptopilina heterotoma,,63436,reference genome,invertebrate
+839,GCF_001683475.1,Chenopodium quinoa,quinoa,63459,reference genome,plant
+840,GCF_020647795.1,Trichoderma atroviride,,63577,reference genome,fungus
+841,GCF_028974085.1,Penicillium chermesinum,,63820,reference genome,fungus
+842,GCF_028827525.1,Penicillium daleae,,63821,reference genome,fungus
+843,GCF_900324465.2,Anabas testudineus,climbing perch,64144,reference genome,other vertebrate
+844,GCF_004329235.1,Podarcis muralis,Common wall lizard,64176,reference genome,other vertebrate
+845,GCF_905147795.1,Pieris rapae,cabbage white,64459,reference genome,invertebrate
+846,GCF_002105155.1,Lobosporangium transversale,,64571,reference genome,fungus
+847,GCF_025331425.1,Radiomyces spectabilis,,64574,reference genome,fungus
+848,GCF_025528875.1,Mycotypha africana,,64632,reference genome,fungus
+849,GCF_025766255.1,Zychaea mexicana,,64656,reference genome,fungus
+850,GCF_023343835.1,Lagopus muta,rock ptarmigan,64668,reference genome,other vertebrate
+851,GCF_001594055.1,Mycetomoellerius zeteki,,64791,reference genome,invertebrate
+852,GCF_000956235.1,Wasmannia auropunctata,little fire ant,64793,reference genome,invertebrate
+853,GCF_000806365.1,Fopius arisanus,,64838,reference genome,invertebrate
+854,GCF_027172205.1,Podarcis raffonei,Aeolian wall lizard,65483,reference genome,other vertebrate
+855,GCF_905332965.1,Bombus pascuorum,common carder bee,65598,reference genome,invertebrate
+856,GCF_000836235.2,Papilio xuthus,Asian swallowtail,66420,reference genome,invertebrate
+857,GCF_002303985.1,Durio zibethinus,durian,66656,reference genome,plant
+858,GCF_023375685.1,Ictalurus furcatus,blue catfish,66913,reference genome,other vertebrate
+859,GCF_002087225.1,Trypanosoma theileri,,67003,reference genome,protist
+860,GCF_000149755.1,Phytophthora sojae,,67593,reference genome,protist
+861,GCF_017639235.1,Corvus kubaryi,Mariana crow,68294,reference genome,other vertebrate
+862,GCF_022376915.1,Moschus berezovskii,Chinese forest musk deer,68408,reference genome,mammal
+863,GCF_943734635.1,Anopheles cruzii,mosquito,68878,reference genome,invertebrate
+864,GCF_026212275.2,Microplitis demolitor,,69319,reference genome,invertebrate
+865,GCF_001723175.1,Penicillium oxalicum,,69781,reference genome,fungus
+866,GCF_028829465.1,Penicillium soppii,,69789,reference genome,fungus
+867,GCF_028829765.1,Penicillium waksmanii,,69791,reference genome,fungus
+868,GCF_002706865.2,Spodoptera litura,tobacco cutworm,69820,reference genome,invertebrate
+869,GCF_028974065.1,Penicillium cinerascens,,70096,reference genome,fungus
+870,GCF_000214015.3,Ostreococcus tauri,,70448,reference genome,protist
+871,GCF_019703515.2,Myxocyprinus asiaticus,Chinese sucker,70543,reference genome,other vertebrate
+872,GCF_000222465.1,Acropora digitifera,,70779,reference genome,invertebrate
+873,GCF_035046505.1,Tiliqua scincoides,eastern blue-tongued lizard,71010,reference genome,other vertebrate
+874,GCF_016545825.1,Eucalyptus grandis,flooded gum,71139,reference genome,plant
+875,GCF_000691245.1,Trypanosoma grayi,,71804,reference genome,protist
+876,GCF_027580195.1,Bos mutus,wild yak,72004,reference genome,mammal
+877,GCF_016086655.4,Lepeophtheirus salmonis,salmon louse,72036,reference genome,invertebrate
+878,GCF_015220745.1,Sebastes umbrosus,honeycomb rockfish,72105,reference genome,other vertebrate
+879,GCF_042764415.1,Remersonia thermophila,,72144,reference genome,fungus
+880,GCF_905220415.1,Colias croceus,clouded yellow,72248,reference genome,invertebrate
+881,GCF_000478725.1,Eutrema salsugineum,saltwater cress,72664,reference genome,plant
+882,GCF_003651465.1,Formica exsecta,,72781,reference genome,invertebrate
+883,GCF_010389155.1,Erigeron canadensis,horseweed,72917,reference genome,plant
+884,GCF_000283155.1,Ceratotherium simum simum,southern white rhinoceros,73337,reference genome,mammal
+885,GCF_011692745.1,Arthroderma uncinatum,,74035,reference genome,fungus
+886,GCF_028750875.1,Macrosteles quadrilineatus,aster leafhopper,74068,reference genome,invertebrate
+887,GCF_000464555.1,Panthera tigris altaica,Amur tiger,74533,not reference,mammal
+888,GCF_958449725.1,Rosa rugosa,beach rose,74645,reference genome,plant
+889,GCF_002994745.2,Rosa chinensis,China rose,74649,reference genome,plant
+890,GCF_020497125.1,Mauremys mutica,yellowpond turtle,74926,reference genome,other vertebrate
+891,GCF_018296145.1,Oncorhynchus tshawytscha,Chinook salmon,74940,reference genome,other vertebrate
+892,GCF_020382885.2,Scatophagus argus,spotted scat,75038,reference genome,other vertebrate
+893,GCF_027580225.1,Misgurnus anguillicaudatus,oriental weatherfish,75329,reference genome,other vertebrate
+894,GCF_018812025.1,Megalobrama amblycephala,Wuchang bream,75352,reference genome,other vertebrate
+895,GCF_001515645.1,Sinocyclocheilus grahami,golden-line barbel,75366,reference genome,other vertebrate
+896,GCF_028500815.1,Rissa tridactyla,black-legged kittiwake,75485,reference genome,other vertebrate
+897,GCF_018404265.1,Aspergillus viridinutans,,75553,reference genome,fungus
+898,GCF_000495115.2,Populus euphratica,Euphrates poplar,75702,reference genome,plant
+899,GCF_047496885.1,Scyliorhinus torazame,cloudy catshark,75743,reference genome,other vertebrate
+900,GCF_040894005.1,Engystomops pustulosus,Tungara frog,76066,reference genome,other vertebrate
+901,GCF_912999745.1,Papilio machaon,common yellow swallowtail,76193,reference genome,invertebrate
+902,GCF_000836215.1,Papilio polytes,common Mormon,76194,reference genome,invertebrate
+903,GCF_010015895.1,Lontra canadensis,Northern American river otter,76717,reference genome,mammal
+904,GCF_003290485.1,Malassezia restricta,,76775,reference genome,fungus
+905,GCF_001278385.1,Malassezia pachydermatis,,77020,reference genome,fungus
+906,GCF_016077235.1,Cyprinodon tularosa,White Sands pupfish,77115,reference genome,other vertebrate
+907,GCF_022355385.1,Mustela nigripes,black-footed ferret,77151,reference genome,mammal
+908,GCF_020466585.1,Dendroctonus ponderosae,mountain pine beetle,77166,reference genome,invertebrate
+909,GCF_002157705.1,Plasmodium gonderi,,77519,reference genome,protist
+910,GCF_020826845.1,Diceros bicornis minor,South-central black rhinoceros,77932,reference genome,mammal
+911,GCF_905475465.1,Pieris napi,green-veined white,78633,reference genome,invertebrate
+912,GCF_001263595.1,Phalaenopsis equestris,,78828,reference genome,plant
+913,GCF_040412425.1,Macrobrachium rosenbergii,giant freshwater prawn,79674,reference genome,invertebrate
+914,GCF_000317375.1,Microtus ochrogaster,prairie vole,79684,reference genome,mammal
+915,GCF_030144855.1,Hypanus sabinus,Atlantic stingray,79690,reference genome,other vertebrate
+916,GCF_000648675.2,Cimex lectularius,bed bug,79782,reference genome,invertebrate
+917,GCF_009819535.1,Lacerta agilis,sand lizard,80427,reference genome,other vertebrate
+918,GCF_031168955.1,Gadus macrocephalus,Pacific cod,80720,reference genome,other vertebrate
+919,GCF_020184175.1,Aphis gossypii,cotton aphid,80765,reference genome,invertebrate
+920,GCF_021347895.1,Acanthochromis polyacanthus,spiny chromis,80966,reference genome,other vertebrate
+921,GCF_022539595.1,Amphiprion ocellaris,clown anemonefish,80972,reference genome,other vertebrate
+922,GCF_009828535.3,Hylobates moloch,silvery gibbon,81572,reference genome,mammal
+923,GCF_026979565.1,Vidua chalybeata,village indigobird,81927,reference genome,other vertebrate
+924,GCF_000375325.1,Capsella rubella,pink shepherd's-purse,81985,reference genome,plant
+925,GCF_028017835.1,Emys orbicularis,European pond turtle,82168,reference genome,other vertebrate
+926,GCF_039906515.1,Pseudorca crassidens,false killer whale,82174,reference genome,mammal
+927,GCF_039555335.1,Amphiura filiformis,,82378,reference genome,invertebrate
+928,GCF_033807575.1,Cydia pomonella,codling moth,82600,reference genome,invertebrate
+929,GCF_963514075.1,Conger conger,European conger,82655,reference genome,other vertebrate
+930,GCF_014595645.1,Diaporthe citri,,83186,reference genome,fungus
+931,GCF_040581485.1,Linepithema humile,Argentine ant,83485,reference genome,invertebrate
+932,GCF_003719485.1,Trypanosoma conorhini,,83891,reference genome,protist
+933,GCF_963678635.1,Symsagittifera roscoffensis,Roscoff worm,84072,reference genome,invertebrate
+934,GCF_019650295.1,Cercospora kikuchii,,84275,reference genome,fungus
+935,GCF_022985175.1,Labeo rohita,rohu,84645,reference genome,other vertebrate
+936,GCF_000747765.1,Moesziomyces antarcticus,,84753,reference genome,fungus
+937,GCF_037042795.1,Molothrus aeneus,bronzed cowbird,84833,reference genome,other vertebrate
+938,GCF_012460135.2,Molothrus ater,brown-headed cowbird,84834,reference genome,other vertebrate
+939,GCF_000691975.1,Corvus brachyrhynchos,American crow,85066,reference genome,other vertebrate
+940,GCF_900005765.1,Plasmodium relictum,,85471,reference genome,protist
+941,GCF_035594125.1,Scylla paramamosain,green mud crab,85552,reference genome,invertebrate
+942,GCF_024542735.1,Bombus huntii,Hunt bumblebee,85661,reference genome,invertebrate
+943,GCF_000493195.1,Citrus x clementina,clementine,85681,reference genome,plant
+944,GCF_002162155.2,Triticum dicoccoides,emmer,85692,reference genome,plant
+945,GCF_041956435.1,Mycothermus thermophilus,,85995,reference genome,fungus
+946,GCF_029962835.1,Magnolia sinica,,86752,reference genome,plant
+947,GCF_018835915.1,Vigna umbellata,ricebean,87088,reference genome,plant
+948,GCF_901933205.1,Camarhynchus parvulus,small tree finch,87175,reference genome,other vertebrate
+949,GCF_014898465.1,Botrytis porri,,87229,reference genome,fungus
+950,GCF_000143415.4,Selaginella moellendorffii,,88036,reference genome,plant
+951,GCF_016545835.1,Crotalus tigris,Tiger rattlesnake,88082,reference genome,other vertebrate
+952,GCF_002999335.1,Cyclospora cayetanensis,,88456,reference genome,protist
+953,GCF_910592395.1,Lineus longissimus,bootlace worm,88925,reference genome,invertebrate
+954,GCF_041956645.1,Rasamsonia byssochlamydoides,,89139,reference genome,fungus
+955,GCF_021613505.1,Equus quagga,plains zebra,89248,reference genome,mammal
+956,GCF_001888835.1,Rhinolophus sinicus,Chinese rufous horseshoe bat,89399,not reference,mammal
+957,GCF_019923935.1,Bubalus bubalis,water buffalo,89462,reference genome,mammal
+958,GCF_004126475.2,Phyllostomus discolor,pale spear-nosed bat,89673,reference genome,mammal
+959,GCF_022539505.1,Lolium rigidum,annual ryegrass,89674,reference genome,plant
+960,GCF_023558435.1,Drosophila sulfurigaster albostrigata,,89887,reference genome,invertebrate
+961,GCF_958295425.1,Solea solea,common sole,90069,reference genome,other vertebrate
+962,GCF_025118155.1,Cokeromyces recurvatus,,90255,reference genome,fungus
+963,GCF_036934945.1,Oncorhynchus masou masou,cherry salmon,90313,reference genome,other vertebrate
+964,GCF_000633955.1,Camelina sativa,false flax,90675,reference genome,plant
+965,GCF_030506205.1,Paramisgurnus dabryanus,large-scale loach,90735,reference genome,other vertebrate
+966,GCF_016745375.1,Pimephales promelas,fathead minnow,90988,reference genome,other vertebrate
+967,GCF_001313835.1,Polistes canadensis,,91411,reference genome,invertebrate
+968,GCF_001078395.1,Aspergillus udagawae,,91492,reference genome,fungus
+969,GCF_905147365.1,Aricia agestis,brown argus,91739,reference genome,invertebrate
+970,GCF_000836115.1,Exophiala spinifera,,91928,reference genome,fungus
+971,GCF_009819885.2,Catharus ustulatus,Swainson's thrush,91951,reference genome,other vertebrate
+972,GCF_019434415.1,Metarhizium acridum,,92637,reference genome,fungus
+973,GCF_047511675.1,Marmota flaviventris,yellow-bellied marmot,93162,reference genome,mammal
+974,GCF_032445375.1,Bacillus rossius redtenbacheri,European stick insect,93214,reference genome,invertebrate
+975,GCF_004193835.3,Ostrinia furnacalis,Asian corn borer,93504,reference genome,invertebrate
+976,GCF_001577835.2,Coturnix japonica,Japanese quail,93934,reference genome,other vertebrate
+977,GCF_947563725.1,Argiope bruennichi,wasp spider,94029,reference genome,invertebrate
+978,GCF_028827675.1,Penicillium lagena,,94218,reference genome,fungus
+979,GCF_024711535.1,Dipodomys merriami,Merriam's kangaroo rat,94247,reference genome,mammal
+980,GCF_018446385.1,Zingiber officinale,ginger,94328,reference genome,plant
+981,GCF_947086385.1,Phlebotomus argentipes,,94469,reference genome,invertebrate
+982,GCF_033439725.1,Neurospora tetraspora,,94610,reference genome,fungus
+983,GCF_002563875.1,Besnoitia besnoiti,,94643,reference genome,protist
+984,GCF_000705375.1,Tinamus guttatus,white-throated tinamou,94827,reference genome,other vertebrate
+985,GCF_001723915.1,Gavialis gangeticus,Gharial,94835,reference genome,other vertebrate
+986,GCF_029215685.1,Pituophis catenifer annectens,gopher snake,94852,reference genome,other vertebrate
+987,GCF_029531705.1,Pantherophis guttatus,corn snake,94885,reference genome,other vertebrate
+988,GCF_027943255.1,Anastrepha obliqua,,95512,reference genome,invertebrate
+989,GCF_024679095.1,Eriocheir sinensis,Chinese mitten crab,95602,reference genome,invertebrate
+990,GCF_003009895.1,Hyaena hyaena,striped hyena,95912,reference genome,mammal
+991,GCF_004353265.1,Vitis riparia,riverbank grape,96939,reference genome,plant
+992,GCF_000687285.1,Phaethon lepturus,White-tailed tropicbird,97097,reference genome,other vertebrate
+993,GCF_004000055.1,Arthrobotrys flagrans,,97331,reference genome,fungus
+994,GCF_001633185.2,Quercus lobata,valley oak,97700,reference genome,plant
+995,GCF_001625195.1,Drechmeria coniospora,,98403,reference genome,fungus
+996,GCF_024586455.1,Bactrocera neohumeralis,,98809,reference genome,invertebrate
+997,GCF_963259705.1,Myotis daubentonii,Daubenton's bat,98922,reference genome,mammal
+998,GCF_000258005.1,Hammondia hammondi,,99158,not reference,protist
+999,GCF_024166365.1,Elephas maximus indicus,Indian elephant,99487,reference genome,mammal
+1000,GCF_029030835.1,Brachyistius frenatus,kelp perch,100188,reference genome,other vertebrate
+1001,GCF_022577435.1,Embiotoca jacksoni,black perch,100190,reference genome,other vertebrate
+1002,GCF_000709895.1,Balearica regulorum gibbericeps,East African grey crowned-crane,100784,reference genome,other vertebrate
+1003,GCF_014885135.2,Alexandromys fortis,reed vole,100897,reference genome,mammal
+1004,GCF_025201335.1,Gilbertella persicaria,,101096,reference genome,fungus
+1005,GCF_025024155.1,Gamsiella multidivaricata,,101098,reference genome,fungus
+1006,GCF_025201355.1,Halteromyces radiatus,,101107,reference genome,fungus
+1007,GCF_020647865.1,Trichoderma asperellum,,101201,reference genome,fungus
+1008,GCF_023724105.1,Carassius gibelio,silver crucian carp,101364,reference genome,other vertebrate
+1009,GCF_000346735.1,Prunus mume,Japanese apricot,102107,reference genome,plant
+1010,GCF_009727055.1,Benincasa hispida,wax gourd,102211,reference genome,plant
+1011,GCF_030848795.1,Temnothorax nylanderi,,102681,reference genome,invertebrate
+1012,GCF_000204515.1,Acromyrmex echinatior,Panamanian leafcutter ant,103372,reference genome,invertebrate
+1013,GCF_022478755.1,Daldinia loculata,,103429,reference genome,fungus
+1014,GCF_047335585.1,Pogona vitticeps,central bearded dragon,103695,reference genome,other vertebrate
+1015,GCF_025200985.1,Drosophila gunungcola,fruit fly,103775,reference genome,invertebrate
+1016,GCF_011952205.1,Bombus bifarius,two-form bumblebee,103933,reference genome,invertebrate
+1017,GCF_040668555.1,Bombus flavifrons,yellow-fronted bumblebee,103934,reference genome,invertebrate
+1018,GCF_001527695.2,Protobothrops mucrosquamatus,Mangashan pit viper,103944,reference genome,other vertebrate
+1019,GCF_003227725.1,Camponotus floridanus,Florida carpenter ant,104421,reference genome,invertebrate
+1020,GCF_042242935.1,Bactrocera oleae,olive fruit fly,104688,reference genome,invertebrate
+1021,GCF_043380555.1,Nothobranchius furzeri,turquoise killifish,105023,reference genome,other vertebrate
+1022,GCF_019054845.1,Dipodomys spectabilis,banner-tailed kangaroo rat,105255,reference genome,mammal
+1023,GCF_040938485.1,Diadema antillarum,lime urchin,105358,reference genome,invertebrate
+1024,GCF_002891405.2,Cryptotermes secundus,,105785,reference genome,invertebrate
+1025,GCF_964355755.1,Antedon mediterranea,Mediterranean feather star,105859,reference genome,invertebrate
+1026,GCF_003942205.1,Apiotrichum porosum,,105984,reference genome,fungus
+1027,GCF_006381635.1,Hibiscus syriacus,common hibiscus,106335,reference genome,plant
+1028,GCF_000238955.4,Maylandia zebra,zebra mbuna,106582,reference genome,other vertebrate
+1029,GCF_003597395.1,Chelonoidis abingdonii,Abingdon island giant tortoise,106734,reference genome,other vertebrate
+1030,GCF_024137745.1,Phymastichus coffea,,108790,reference genome,invertebrate
+1031,GCF_002168275.1,Herrania umbratica,,108875,reference genome,plant
+1032,GCF_014356525.2,Nilaparvata lugens,brown planthopper,108931,reference genome,invertebrate
+1033,GCF_026119805.1,Tympanuchus pallidicinctus,lesser prairie-chicken,109042,reference genome,other vertebrate
+1034,GCF_037392515.1,Haliotis asinina,ass's-ear abalone,109174,reference genome,invertebrate
+1035,GCF_001792695.1,Aspergillus bombycis,,109264,reference genome,fungus
+1036,GCF_001891065.2,Hippocampus comes,tiger tail seahorse,109280,reference genome,other vertebrate
+1037,GCF_025434085.1,Hippocampus zosterae,dwarf seahorse,109293,reference genome,other vertebrate
+1038,GCF_002443255.2,Varroa destructor,honeybee mite,109461,reference genome,invertebrate
+1039,GCF_024139225.1,Suncus etruscus,white-toothed pygmy shrew,109475,reference genome,mammal
+1040,GCF_000412655.1,Myotis brandtii,Brandt's bat,109478,reference genome,mammal
+1041,GCF_028476545.2,Physella acuta,European physa,109671,reference genome,invertebrate
+1042,GCF_943737965.1,Phodopus roborovskii,desert hamster,109678,reference genome,mammal
+1043,GCF_039877785.1,Chaetodon trifascialis,chevron butterflyfish,109706,reference genome,other vertebrate
+1044,GCF_017976325.1,Chelmon rostratus,copperband butterflyfish,109905,reference genome,other vertebrate
+1045,GCF_025602895.1,Polychytrium aggregatum,,110093,reference genome,fungus
+1046,GCF_001412225.1,Nicrophorus vespilloides,,110193,reference genome,invertebrate
+1047,GCF_000223845.1,Gregarina niphandrodes,,110365,reference genome,protist
+1048,GCF_947172395.1,Bicyclus anynana,squinting bush brown,110368,reference genome,invertebrate
+1049,GCF_027409185.1,Cynocephalus volans,Philippine flying lemur,110931,reference genome,mammal
+1050,GCF_032444005.1,Ranitomeya imitator,mimic poison frog,111125,reference genome,other vertebrate
+1051,GCF_020360975.1,Hirsutella rhossiliensis,,111463,reference genome,fungus
+1052,GCF_018167655.1,Microtus oregoni,creeping vole,111838,reference genome,mammal
+1053,GCF_000520075.1,Aphanomyces astaci,crayfish plague,112090,reference genome,protist
+1054,GCF_014066305.1,Letharia columbiana,brown-eye wolf lichen,112416,reference genome,fungus
+1055,GCF_900074925.1,Ramularia collo-cygni,,112498,reference genome,fungus
+1056,GCF_019175385.1,Lycium barbarum,goji berry,112863,reference genome,plant
+1057,GCF_029784015.1,Lycium ferocissimum,African boxthorn,112874,reference genome,plant
+1058,GCF_905220565.1,Melitaea cinxia,Glanville fritillary,113334,reference genome,invertebrate
+1059,GCF_022539635.2,Chironomus tepperi,,113505,reference genome,invertebrate
+1060,GCF_900964775.1,Scleropages formosus,Asian bonytongue,113540,reference genome,other vertebrate
+1061,GCF_003984885.1,Neopelma chrysocephalum,saffron-crested tyrant-manakin,114329,reference genome,other vertebrate
+1062,GCF_043381705.1,Parasteatoda tepidariorum,common house spider,114398,reference genome,invertebrate
+1063,GCF_022497035.1,Daldinia vernicosa,,114800,reference genome,fungus
+1064,GCF_011865705.1,Megalopta genalis,,115081,reference genome,invertebrate
+1065,GCF_914767665.1,Harmonia axyridis,harlequin ladybird,115357,reference genome,invertebrate
+1066,GCF_905163445.1,Pararge aegeria,speckled wood butterfly,116150,reference genome,invertebrate
+1067,GCF_024364675.1,Aethina tumida,small hive beetle,116153,reference genome,invertebrate
+1068,GCF_016647745.1,Suillus plorans,,116603,reference genome,fungus
+1069,GCF_003584765.2,Ursus arctos horribilis,grizzly bear,116960,not reference,mammal
+1070,GCF_028827245.1,Penicillium angulare,,116970,reference genome,fungus
+1071,GCF_001865355.1,Cryptosporidium andersoni,,117008,reference genome,protist
+1072,GCF_013368585.1,Megalops cyprinoides,Indo-Pacific tarpon,118141,reference genome,other vertebrate
+1073,GCF_014839835.1,Dryobates pubescens,Downy woodpecker,118200,reference genome,other vertebrate
+1074,GCF_000442215.2,Lipotes vexillifer,Yangtze River dolphin,118797,reference genome,mammal
+1075,GCF_020085105.1,Siniperca chuatsi,mandarin fish,119488,reference genome,other vertebrate
+1076,GCF_907166805.1,Alternaria atra,,119953,reference genome,fungus
+1077,GCF_900519145.1,Ustilago hordei,,120017,reference genome,fungus
+1078,GCF_030686945.1,Centruroides vittatus,striped bark scorpion,120091,reference genome,invertebrate
+1079,GCF_022539665.2,Daphnia carinata,water flea,120202,reference genome,invertebrate
+1080,GCF_015220075.1,Falco rusticolus,gyrfalcon,120794,reference genome,other vertebrate
+1081,GCF_000006295.1,Pediculus humanus corporis,human body louse,121224,reference genome,invertebrate
+1082,GCF_031021105.1,Erythrolamprus reginae,royal ground snake,121349,reference genome,other vertebrate
+1083,GCF_963422355.1,Corticium candelabrum,,121492,reference genome,invertebrate
+1084,GCF_947507565.1,Oscarella lobularis,,121494,reference genome,invertebrate
+1085,GCF_000709365.1,Tauraco erythrolophus,red-crested turaco,121530,reference genome,other vertebrate
+1086,GCF_038381095.1,Phyllosticta capitalensis,,121624,reference genome,fungus
+1087,GCF_013368755.1,Talaromyces rugulosus,,121627,reference genome,fungus
+1088,GCF_000475195.1,Diaphorina citri,Asian citrus psyllid,121845,reference genome,invertebrate
+1089,GCF_033473495.1,Cercospora beticola,,122368,reference genome,fungus
+1090,GCF_024139115.2,Armigeres subalbatus,,124917,reference genome,invertebrate
+1091,GCF_046630445.1,Rutidosis leptorrhynchoides,button wrinklewort,125765,reference genome,plant
+1092,GCF_000935625.1,Nanorana parkeri,,125878,reference genome,other vertebrate
+1093,GCF_025231255.1,Drosophila biarmipes,,125945,reference genome,invertebrate
+1094,GCF_028826915.1,Penicillium bovifimosum,,126998,reference genome,fungus
+1095,GCF_000243295.1,Trichechus manatus latirostris,Florida manatee,127582,reference genome,mammal
+1096,GCF_963662255.1,Cinclus cinclus,white-throated dipper,127875,reference genome,other vertebrate
+1097,GCF_000708225.1,Nipponia nippon,crested ibis,128390,reference genome,other vertebrate
+1098,GCF_033807715.1,Cololabis saira,Pacific saury,129043,reference genome,other vertebrate
+1099,GCF_016746245.2,Drosophila santomea,,129105,reference genome,invertebrate
+1100,GCF_026571515.1,Ruditapes philippinarum,Manila clam,129788,reference genome,invertebrate
+1101,GCF_000341285.1,Galdieria sulphuraria,,130081,reference genome,protist
+1102,GCF_000817695.3,Arachis duranensis,,130453,reference genome,plant
+1103,GCF_000816755.2,Arachis ipaensis,,130454,reference genome,plant
+1104,GCF_017591425.1,Ochotona curzoniae,black-lipped pika,130825,reference genome,mammal
+1105,GCF_000188095.3,Bombus impatiens,common eastern bumble bee,132113,reference genome,invertebrate
+1106,GCF_009193445.1,Aspergillus pseudotamarii,,132259,reference genome,fungus
+1107,GCF_000151845.1,Pteropus vampyrus,large flying fox,132908,reference genome,mammal
+1108,GCF_023614345.1,Adelges cooleyi,spruce gall adelgid,133065,reference genome,invertebrate
+1109,GCF_001949145.1,Acanthaster planci,crown-of-thorns starfish,133434,reference genome,invertebrate
+1110,GCF_000697945.3,Frankliniella occidentalis,western flower thrips,133901,reference genome,invertebrate
+1111,GCF_020740725.1,Corvus hawaiiensis,hawaiian crow,134902,reference genome,other vertebrate
+1112,GCF_949316345.1,Pungitius pungitius,ninespine stickleback,134920,reference genome,other vertebrate
+1113,GCF_020186115.1,Histomonas meleagridis,,135588,reference genome,protist
+1114,GCF_000696155.1,Zootermopsis nevadensis,Nevada termite,136037,reference genome,invertebrate
+1115,GCF_047496795.1,Chiloscyllium punctatum,brownbanded bambooshark,137246,reference genome,other vertebrate
+1116,GCF_021917145.1,Hypomesus transpacificus,delta smelt,137520,reference genome,other vertebrate
+1117,GCF_016097325.1,Aspergillus melleus,,138277,reference genome,fungus
+1118,GCF_943734705.1,Anopheles coustani,,139045,reference genome,invertebrate
+1119,GCF_943735745.2,Anopheles bellator,,139047,reference genome,invertebrate
+1120,GCF_022376445.1,Fomitopsis serialis,,139415,reference genome,fungus
+1121,GCF_019202785.1,Penaeus chinensis,Chinese white shrimp,139456,reference genome,invertebrate
+1122,GCF_014898295.1,Botrytis byssoidea,,139641,reference genome,fungus
+1123,GCF_002237135.1,Teleopsis dalmanni,Malaysian stalk-eyed fly,139649,reference genome,invertebrate
+1124,GCF_003851025.1,Sparassis crispa,,139825,reference genome,fungus
+1125,GCF_020906515.1,Vanrija pseudolonga,,143232,reference genome,fungus
+1126,GCF_048164855.1,Canis lupus baileyi,Mexican gray wolf,143281,reference genome,mammal
+1127,GCF_030020395.1,Manis pentadactyla,Chinese pangolin,143292,reference genome,mammal
+1128,GCF_000260355.1,Condylura cristata,star-nosed mole,143302,reference genome,mammal
+1129,GCF_001186385.1,Diuraphis noxia,Russian wheat aphid,143948,reference genome,invertebrate
+1130,GCF_003268045.1,Sipha flava,yellow sugarcane aphid,143950,reference genome,invertebrate
+1131,GCF_000220905.1,Megachile rotundata,alfalfa leafcutting bee,143995,reference genome,invertebrate
+1132,GCF_000187915.1,Pogonomyrmex barbatus,red harvester ant,144034,reference genome,invertebrate
+1133,GCF_000690725.1,Stegastes partitus,bicolor damselfish,144197,reference genome,other vertebrate
+1134,GCF_000611645.1,Monoraphidium neglectum,,145388,reference genome,protist
+1135,GCF_023278565.1,Colletotrichum lupini,,145971,reference genome,fungus
+1136,GCF_001447785.1,Gekko japonicus,Schlegel's Japanese gecko,146911,reference genome,other vertebrate
+1137,GCF_021292245.1,Micropterus dolomieu,smallmouth bass,147949,reference genome,other vertebrate
+1138,GCF_004355905.1,Pyricularia grisea,,148305,reference genome,fungus
+1139,GCF_017639655.2,Falco naumanni,lesser kestrel,148594,reference genome,other vertebrate
+1140,GCF_001500285.1,Mollisia scopiformis,,149040,reference genome,fungus
+1141,GCF_026225935.1,Boleophthalmus pectinirostris,great blue-spotted mudskipper,150288,reference genome,other vertebrate
+1142,GCF_036320965.1,Panulirus ornatus,,150431,reference genome,invertebrate
+1143,GCF_033153095.1,Gastrolobium bilobum,heart-leaved poison,150636,reference genome,plant
+1144,GCF_027789765.1,Dendropsophus ebraccatus,hourglass treefrog,150705,reference genome,other vertebrate
+1145,GCF_004324835.1,Dendronephthya gigantea,,151771,reference genome,invertebrate
+1146,GCF_020726525.1,Truncatella angustata,,152316,reference genome,fungus
+1147,GCF_019320115.1,Miscanthus floridulus,Pacific Island silvergrass,154761,reference genome,plant
+1148,GCF_025860055.1,Xyrauchen texanus,razorback sucker,154827,reference genome,other vertebrate
+1149,GCF_001652005.2,Ceratina calcarata,spurred ceratina,156304,reference genome,invertebrate
+1150,GCF_002901205.1,Cyanistes caeruleus,blue tit,156563,reference genome,other vertebrate
+1151,GCF_004154835.1,Alternaria arborescens,,156630,reference genome,fungus
+1152,GCF_000520115.1,Aphanomyces invadans,,157072,reference genome,protist
+1153,GCF_001293395.1,Leptomonas pyrrhocoris,,157538,reference genome,protist
+1154,GCF_002217175.1,Folsomia candida,,158441,reference genome,invertebrate
+1155,GCF_900634795.4,Betta splendens,Siamese fighting fish,158456,reference genome,other vertebrate
+1156,GCF_036321145.2,Pelmatolapia mariae,spotted tilapia,158779,reference genome,other vertebrate
+1157,GCF_033978795.1,Nerophis ophidion,straightnose pipefish,159077,reference genome,other vertebrate
+1158,GCF_028538775.1,Myotis yumanensis,Yuma myotis,159337,reference genome,mammal
+1159,GCF_023053635.1,Elgaria multicarinata webbii,southern alligator lizard,159646,reference genome,other vertebrate
+1160,GCF_015104395.2,Macrobrachium nipponense,oriental river prawn,159736,reference genome,invertebrate
+1161,GCF_036669905.1,Acropora muricata,staghorn coral,159855,reference genome,invertebrate
+1162,GCF_008729295.1,Plectropomus leopardus,leopard coralgrouper,160734,reference genome,other vertebrate
+1163,GCF_012932325.1,Thrips palmi,melon thrips,161013,reference genome,invertebrate
+1164,GCF_030265065.1,Corythoichthys intestinalis,scribbled pipefish,161448,reference genome,other vertebrate
+1165,GCF_030265055.1,Doryrhamphus excisus,bluestripe pipefish,161450,reference genome,other vertebrate
+1166,GCF_027744805.1,Dunckerocampus dactyliophorus,ringed pipefish,161453,reference genome,other vertebrate
+1167,GCF_033978785.1,Entelurus aequoreus,snake pipefish,161455,reference genome,other vertebrate
+1168,GCF_024500385.1,Phyllopteryx taeniolatus,common seadragon,161469,reference genome,other vertebrate
+1169,GCF_901709675.1,Syngnathus acus,greater pipefish,161584,reference genome,other vertebrate
+1170,GCF_024217435.2,Syngnathus scovelli,Gulf pipefish,161590,reference genome,other vertebrate
+1171,GCF_033458585.1,Syngnathus typhle,broad-nosed pipefish,161592,reference genome,other vertebrate
+1172,GCF_020800215.1,Phytophthora ramorum,sudden oak death agent,164328,reference genome,protist
+1173,GCF_003031625.1,Empidonax traillii,willow flycatcher,164674,reference genome,other vertebrate
+1174,GCF_019202715.1,Actinidia eriantha,,165200,reference genome,plant
+1175,GCF_046629955.1,Centroberyx affinis,redfish,166261,reference genome,other vertebrate
+1176,GCF_026898505.1,Centroberyx gerrardi,bight redfish,166262,reference genome,other vertebrate
+1177,GCF_036711975.1,Onthophagus taurus,taurus scarab,166361,reference genome,invertebrate
+1178,GCF_026437365.1,Eucyclogobius newberryi,tidewater goby,166745,reference genome,other vertebrate
+1179,GCF_028828555.1,Penicillium taxi,,168475,reference genome,fungus
+1180,GCF_023522795.1,Fusarium solani,,169388,reference genome,fungus
+1181,GCF_020745735.1,Hemiscyllium ocellatum,epaulette shark,170820,reference genome,other vertebrate
+1182,GCF_950023065.1,Planococcus citri,citrus mealybug,170843,reference genome,invertebrate
+1183,GCF_905147045.1,Nymphalis io,European peacock,171585,reference genome,invertebrate
+1184,GCF_905220365.1,Vanessa cardui,painted lady,171605,reference genome,invertebrate
+1185,GCF_029961685.1,Aristolochia californica,California pipevine,171875,reference genome,plant
+1186,GCF_019186545.1,Solanum stenotomum,,172797,reference genome,plant
+1187,GCF_900963305.1,Echeneis naucrates,live sharksucker,173247,reference genome,other vertebrate
+1188,GCF_029784165.1,Wyeomyia smithii,pitcher-plant mosquito,174621,reference genome,invertebrate
+1189,GCF_001853355.1,Bactrocera latifrons,Malaysian fruit fly,174628,reference genome,invertebrate
+1190,GCF_030028575.1,Malurus melanocephalus,red-backed fairy wren,175006,reference genome,other vertebrate
+1191,GCF_009805555.1,Andrographis paniculata,Green chiretta,175694,reference genome,plant
+1192,GCF_030014155.1,Tachysurus vachellii,,175792,reference genome,other vertebrate
+1193,GCF_014805685.1,Silurus meridionalis,Yangtze catfish,175797,reference genome,other vertebrate
+1194,GCF_000710305.1,Buceros rhinoceros silvestris,Rhinoceros hornbill,175836,reference genome,other vertebrate
+1195,GCF_000696875.1,Nestor notabilis,Kea,176057,reference genome,other vertebrate
+1196,GCF_044049455.1,Aspergillus lucknowensis,,176173,reference genome,fungus
+1197,GCF_028828445.1,Penicillium paradoxum,,176176,reference genome,fungus
+1198,GCF_044049435.1,Aspergillus pseudodeflectus,,176178,reference genome,fungus
+1199,GCF_000186305.1,Python bivittatus,Burmese python,176946,reference genome,other vertebrate
+1200,GCF_001272555.1,Dufourea novaeangliae,Pickerel bee,178035,reference genome,invertebrate
+1201,GCF_020921035.1,Rhodamnia argentea,malletwood,178133,reference genome,plant
+1202,GCF_040869045.1,Eurosta solidaginis,goldenrod gall fly,178769,reference genome,invertebrate
+1203,GCF_014843425.1,Jatropha curcas,,180498,reference genome,plant
+1204,GCF_004379255.2,Salvia splendens,scarlet sage,180675,reference genome,plant
+1205,GCF_023757985.1,Alternaria ethzedia,,181014,reference genome,fungus
+1206,GCF_024043145.1,Alternaria conjuncta,,181017,reference genome,fungus
+1207,GCF_000331425.1,Pseudopodoces humilis,Tibetan ground-tit,181119,reference genome,other vertebrate
+1208,GCF_018924745.1,Marasmius oreades,fairy-ring Marasmius,181124,reference genome,fungus
+1209,GCF_041260175.1,Vanrija albida,,181172,reference genome,fungus
+1210,GCF_902148845.1,Salarias fasciatus,jewelled blenny,181472,reference genome,other vertebrate
+1211,GCF_017499595.1,Psilocybe cubensis,magic mushroom,181762,reference genome,fungus
+1212,GCF_016861735.1,Aspergillus chevalieri,,182096,reference genome,fungus
+1213,GCF_030253575.1,Rhododendron vialii,,182163,reference genome,plant
+1214,GCF_014066325.1,Apis laboriosa,Himalayan honeybee,183418,reference genome,invertebrate
+1215,GCF_030273125.1,Centropristis striata,black sea bass,184440,reference genome,other vertebrate
+1216,GCF_034702125.1,Engraulis encrasicolus,European anchovy,184585,reference genome,other vertebrate
+1217,GCF_000002445.2,Trypanosoma brucei brucei TREU927,,185431,reference genome,protist
+1218,GCF_000296735.1,Chrysochloris asiatica,Cape golden mole,185453,reference genome,mammal
+1219,GCF_943737925.1,Anopheles nili,,185578,reference genome,invertebrate
+1220,GCF_943734755.1,Anopheles moucheti,mosquito,186751,reference genome,invertebrate
+1221,GCF_001890085.2,Hipposideros armiger,great roundleaf bat,186990,reference genome,mammal
+1222,GCF_036013445.1,Caloenas nicobarica,Nicobar pigeon,187106,reference genome,other vertebrate
+1223,GCF_000695195.1,Chlamydotis macqueenii,Macqueen's bustard,187382,reference genome,other vertebrate
+1224,GCF_031753505.1,Anomalospiza imberbis,cuckoo-finch,187417,reference genome,other vertebrate
+1225,GCF_024509145.1,Vidua macroura,Pin-tailed whydah,187451,reference genome,other vertebrate
+1226,GCF_027474105.1,Poeciliopsis prolifica,blackstripe livebearer,188132,reference genome,other vertebrate
+1227,GCF_000691785.1,Leptosomus discolor,cuckoo roller,188344,reference genome,other vertebrate
+1228,GCF_000687185.1,Egretta garzetta,little egret,188379,reference genome,other vertebrate
+1229,GCF_028826845.1,Penicillium canariense,,189055,reference genome,fungus
+1230,GCF_905475395.1,Chrysoperla carnea,,189513,reference genome,invertebrate
+1231,GCF_002897235.1,Babesia ovata,,189622,reference genome,protist
+1232,GCF_905404315.1,Leptidea sinapis,wood white,189913,reference genome,invertebrate
+1233,GCF_029784155.1,Uranotaenia lowii,,190385,reference genome,invertebrate
+1234,GCF_029207755.1,Chamaea fasciata,wrentit,190680,reference genome,other vertebrate
+1235,GCF_033153115.1,Saccostrea echinata,tropical black-lip rock oyster,191078,reference genome,invertebrate
+1236,GCF_905333055.1,Maniola jurtina,meadow brown,191418,reference genome,invertebrate
+1237,GCF_036172605.1,Pelobates fuscus,common spadefoot toad,191477,reference genome,other vertebrate
+1238,GCF_016433145.1,Gracilinanus agilis,agile gracile opossum,191870,reference genome,mammal
+1239,GCF_900044065.1,Fusarium mangiferae,,192010,reference genome,fungus
+1240,GCF_014824575.3,Sturnira hondurensis,Honduran yellow-shouldered bat,192404,reference genome,mammal
+1241,GCF_003259725.1,Athene cunicularia,burrowing owl,194338,reference genome,other vertebrate
+1242,GCF_901001135.1,Rhinatrema bivittatum,two-lined caecilian,194408,reference genome,other vertebrate
+1243,GCF_026873545.1,Fusarium falciforme,,195108,reference genome,fungus
+1244,GCF_022539355.2,Hippoglossus stenolepis,Pacific halibut,195615,reference genome,other vertebrate
+1245,GCF_963678975.1,Dysidea avara,,196820,reference genome,invertebrate
+1246,GCF_021130785.1,Homalodisca vitripennis,glassy-winged sharpshooter,197043,reference genome,invertebrate
+1247,GCF_949628265.1,Cloeon dipterum,,197152,reference genome,invertebrate
+1248,GCF_921293095.1,Ischnura elegans,blue-tailed damselfly,197161,reference genome,invertebrate
+1249,GCF_029955315.1,Cylas formicarius,sweet potato weevil,197179,reference genome,invertebrate
+1250,GCF_004354385.1,Drosophila innubila,,198719,reference genome,invertebrate
+1251,GCF_001431845.1,Calidris pugnax,ruff,198806,reference genome,other vertebrate
+1252,GCF_026419915.1,Harpia harpyja,harpy eagle,202280,reference genome,other vertebrate
+1253,GCF_010614865.2,Stegodyphus dumicola,African social spider,202533,reference genome,invertebrate
+1254,GCF_912470025.1,Vespa velutina,Asian hornet,202808,reference genome,invertebrate
+1255,GCF_028828005.1,Penicillium manginii,,203109,reference genome,fungus
+1256,GCF_041682495.1,Bombus fervidus,Golden northern bumble bee,203811,reference genome,invertebrate
+1257,GCF_036669915.1,Pocillopora verrucosa,cauliflower coral,203993,reference genome,invertebrate
+1258,GCF_900324485.2,Mastacembelus armatus,zig-zag eel,205130,reference genome,other vertebrate
+1259,GCF_002211085.1,Panicum hallii,Hall's panicgrass,206008,reference genome,plant
+1260,GCF_011952255.1,Bombus vosnesenskii,yellow-faced bumblebee,207650,reference genome,invertebrate
+1261,GCF_004799145.2,Prosopis alba,white carob tree,207710,reference genome,plant
+1262,GCF_021018805.1,Prinia subflava,tawny-flanked prinia,208062,reference genome,other vertebrate
+1263,GCF_021462225.1,Girardinichthys multiradiatus,dark-edged splitfin,208333,reference genome,other vertebrate
+1264,GCF_026914185.1,Puccinia triticina,white leaf rust,208348,reference genome,fungus
+1265,GCF_001680005.1,Plasmodium coatneyi,,208452,reference genome,protist
+1266,GCF_009176365.1,Aspergillus alliaceus,,209559,reference genome,fungus
+1267,GCF_008831285.2,Nymphaea colorata,pocket water lily,210225,reference genome,plant
+1268,GCF_017591435.1,Portunus trituberculatus,swimming crab,210409,reference genome,invertebrate
+1269,GCF_900634625.1,Parambassis ranga,Indian glassy fish,210632,reference genome,other vertebrate
+1270,GCF_000341935.2,Cephus cinctus,wheat stem sawfly,211228,reference genome,invertebrate
+1271,GCF_026170545.1,Melanerpes formicivorus,acorn woodpecker,211600,reference genome,other vertebrate
+1272,GCF_035084215.1,Heptranchias perlo,sharpnose sevengill shark,212740,reference genome,other vertebrate
+1273,GCF_000836275.1,Exophiala mesophila,,212818,reference genome,fungus
+1274,GCF_963576675.1,Euphorbia lathyris,caper spurge,212925,reference genome,plant
+1275,GCF_023159225.1,Perognathus longimembris pacificus,Pacific pocket mouse,214514,reference genome,mammal
+1276,GCF_036884655.1,Musa acuminata AAA Group,dessert banana,214697,reference genome,plant
+1277,GCF_000835515.1,Exophiala oligosperma,,215243,reference genome,fungus
+1278,GCF_003144295.1,Acaromyces ingoldii,,215250,reference genome,fungus
+1279,GCF_000972845.2,Larimichthys crocea,large yellow croaker,215358,reference genome,other vertebrate
+1280,GCF_043641665.1,Enoplosus armatus,old wife,215367,reference genome,other vertebrate
+1281,GCF_033026475.1,Channa argus,northern snakehead,215402,reference genome,other vertebrate
+1282,GCF_000766835.1,Aquila chrysaetos canadensis,American golden eagle,216574,not reference,other vertebrate
+1283,GCF_014773155.1,Arachis stenosperma,,217475,reference genome,plant
+1284,GCF_963082965.1,Carassius carassius,crucian carp,217509,reference genome,other vertebrate
+1285,GCF_000390285.2,Anoplophora glabripennis,Asian longhorned beetle,217634,reference genome,invertebrate
+1286,GCF_000671375.1,Centruroides sculpturatus,bark scorpion,218467,reference genome,invertebrate
+1287,GCF_009819795.1,Aythya fuligula,tufted duck,219594,reference genome,other vertebrate
+1288,GCF_002006095.1,Pseudomyrmex gracilis,graceful twig ant,219809,reference genome,invertebrate
+1289,GCF_021117445.2,Syzygium oleosum,blue lilly pilly,219896,reference genome,plant
+1290,GCF_017590135.1,Pyrgilauda ruficollis,rufous-necked snowfinch,221976,reference genome,other vertebrate
+1291,GCF_000612105.2,Orussus abietinus,,222816,reference genome,invertebrate
+1292,GCF_000151335.2,Coccidioides posadasii C735 delta SOWgp,,222929,not reference,fungus
+1293,GCF_900496995.4,Aquila chrysaetos chrysaetos,golden eagle,223781,reference genome,other vertebrate
+1294,GCF_029542785.1,Malassezia japonica,,223818,reference genome,fungus
+1295,GCF_000699045.2,Agrilus planipennis,emerald ash borer,224129,reference genome,invertebrate
+1296,GCF_019419815.1,Pyrus x bretschneideri,Chinese white pear,225117,reference genome,plant
+1297,GCF_000327385.1,Lottia gigantea,owl limpet,225164,reference genome,invertebrate
+1298,GCF_000327345.1,Myotis davidii,David's myotis,225400,reference genome,mammal
+1299,GCF_947241705.1,Saccharomyces mikatae IFO 1815,,226126,reference genome,fungus
+1300,GCF_028751815.1,Salvia miltiorrhiza,red sage,226208,reference genome,plant
+1301,GCF_947243775.1,Saccharomyces kudriavzevii IFO 1802,,226230,reference genome,fungus
+1302,GCF_000002455.1,Bigelowiella natans,,227086,not reference,protist
+1303,GCF_000011425.1,Aspergillus nidulans FGSC A4,,227321,reference genome,fungus
+1304,GCF_027596085.1,Anoplopoma fimbria,sablefish,229290,reference genome,other vertebrate
+1305,GCF_000240135.3,Fusarium graminearum PH-1,,229533,reference genome,fungus
+1306,GCF_003704035.1,Peromyscus maniculatus bairdii,prairie deer mouse,230844,reference genome,mammal
+1307,GCF_003316985.1,Fusarium coffeatum,,231269,reference genome,fungus
+1308,GCF_024043155.1,Alternaria arbusti,,232088,reference genome,fungus
+1309,GCF_027358695.1,Spea bombifrons,plains spadefoot toad,233779,reference genome,other vertebrate
+1310,GCF_001883845.1,Diplodia corticola,,236234,reference genome,fungus
+1311,GCF_000182965.3,Candida albicans SC5314,,237561,reference genome,fungus
+1312,GCF_000182895.1,Coprinopsis cinerea okayama7#130,,240176,reference genome,fungus
+1313,GCF_000699245.1,Pterocles gutturalis,yellow-throated sandgrouse,240206,reference genome,other vertebrate
+1314,GCF_018320785.1,Cheilinus undulatus,humphead wrasse,241271,reference genome,other vertebrate
+1315,GCF_022749685.1,Semicossyphus pulcher,California sheephead,241346,reference genome,other vertebrate
+1316,GCF_040054535.1,Antennarius striatus,striated frogfish,241820,reference genome,other vertebrate
+1317,GCF_000002495.2,Pyricularia oryzae 70-15,,242507,reference genome,fungus
+1318,GCF_000523025.1,Cynoglossus semilaevis,tongue sole,244447,reference genome,other vertebrate
+1319,GCF_010093505.1,Neohortaea acidophila,,245834,reference genome,fungus
+1320,GCF_036669925.1,Montipora capricornis,leaf plate montipora,246305,reference genome,invertebrate
+1321,GCF_000149305.1,Rhizopus delemar RA 99-880,,246409,reference genome,fungus
+1322,GCF_000149335.2,Coccidioides immitis RS,,246410,reference genome,fungus
+1323,GCF_000334495.1,Tupaia chinensis,Chinese tree shrew,246437,reference genome,mammal
+1324,GCF_036850995.1,Saccopteryx leptura,lesser sac-winged bat,249018,reference genome,mammal
+1325,GCF_902728285.1,Clytia hemisphaerica,,252671,reference genome,invertebrate
+1326,GCF_907164915.1,Impatiens glandulifera,Himalayan balsam,253017,reference genome,plant
+1327,GCF_000836295.1,Verruconis gallopava,,253628,reference genome,fungus
+1328,GCF_001642475.1,Fonsecaea monophora,,254056,reference genome,fungus
+1329,GCF_028769735.1,Zonotrichia leucophrys gambelii,white-crowned sparrow,257770,reference genome,other vertebrate
+1330,GCF_024542745.1,Macaca thibetana thibetana,Tibetan macaque,257877,reference genome,mammal
+1331,GCF_021869965.1,Rhincodon typus,whale shark,259920,reference genome,other vertebrate
+1332,GCF_016161935.1,Mauremys reevesii,Reeves's turtle,260615,reference genome,other vertebrate
+1333,GCF_902459505.1,Geotrypetes seraphini,Gaboon caecilian,260995,reference genome,other vertebrate
+1334,GCF_030035675.1,Rhineura floridana,Florida worm lizard,261503,reference genome,other vertebrate
+1335,GCF_000203815.1,Cavenderia fasciculata,slime mold,261658,reference genome,protist
+1336,GCF_009176505.1,Sitodiplosis mosellana,orange wheat blossom midge,263140,reference genome,invertebrate
+1337,GCF_004022145.1,Paecilomyces variotii,,264951,reference genome,fungus
+1338,GCF_009176525.2,Contarinia nasturtii,swede midge,265458,reference genome,invertebrate
+1339,GCF_028829835.1,Penicillium mononematosum,,268346,reference genome,fungus
+1340,GCF_950005125.1,Chionomys nivalis,European snow vole,269649,reference genome,mammal
+1341,GCF_027744825.2,Synchiropus splendidus,mandarinfish,270530,reference genome,other vertebrate
+1342,GCF_023349555.1,Cebidichthys violaceus,monkeyface prickleback,271503,reference genome,other vertebrate
+1343,GCF_045282275.1,Nakaseomyces bracarensis,,273131,reference genome,fungus
+1344,GCF_017655625.1,Candida metapsilosis,,273372,reference genome,fungus
+1345,GCF_021461385.2,Schistocerca piceifrons,Central American locust,274613,reference genome,invertebrate
+1346,GCF_023864275.1,Schistocerca cancellata,South American locust,274614,reference genome,invertebrate
+1347,GCF_036370985.1,Arxiozyma heterogenica,,278026,reference genome,fungus
+1348,GCF_017589495.1,Alosa alosa,allis shad,278164,reference genome,other vertebrate
+1349,GCF_009731565.1,Danaus plexippus plexippus,monarch butterfly,278856,not reference,invertebrate
+1350,GCF_030864355.1,Cutaneotrichosporon cavernicola,,279322,reference genome,fungus
+1351,GCF_000700745.2,Antrostomus carolinensis,chuck-will's-widow,279965,reference genome,other vertebrate
+1352,GCF_005498985.1,Sporisorium graminicola,sugarcane smut,280036,reference genome,fungus
+1353,GCF_000372725.1,Emiliania huxleyi CCMP1516,,280463,reference genome,protist
+1354,GCF_000091205.1,Cyanidioschyzon merolae strain 10D,,280699,reference genome,protist
+1355,GCF_008315115.2,Sander lucioperca,pikeperch,283035,reference genome,other vertebrate
+1356,GCF_023757995.1,Alternaria metachromatica,,283354,reference genome,fungus
+1358,GCF_000006445.2,Debaryomyces hansenii CBS767,,284592,reference genome,fungus
+1359,GCF_000091025.4,Eremothecium gossypii ATCC 10895,,284811,reference genome,fungus
+1360,GCF_000091225.2,Encephalitozoon cuniculi GB-M1,,284813,reference genome,fungus
+1361,GCF_025201925.1,Gopherus flavomarginatus,Mexican gopher tortoise,286002,reference genome,other vertebrate
+1362,GCF_019399895.1,Cardiocondyla obscurior,,286306,reference genome,invertebrate
+1363,GCF_003254725.2,Canis lupus dingo,dingo,286419,reference genome,mammal
+1364,GCF_945859705.1,Episyrphus balteatus,marmalade hoverfly,286459,reference genome,invertebrate
+1365,GCF_000696795.3,Halyomorpha halys,brown marmorated stink bug,286706,reference genome,invertebrate
+1366,GCF_945859685.1,Eupeodes corollae,,290404,reference genome,invertebrate
+1367,GCF_035610405.1,Australozyma saopauloensis,,291208,reference genome,fungus
+1368,GCF_001595765.1,Miniopterus natalensis,common bent-wing bat,291302,reference genome,mammal
+1369,GCF_028827145.1,Penicillium concentricum,,293559,reference genome,fungus
+1370,GCF_011397635.1,Epinephelus fuscoguttatus,brown-marbled grouper,293821,reference genome,other vertebrate
+1371,GCF_010724455.1,Aspergillus lentulus,,293939,reference genome,fungus
+1372,GCF_000764305.2,Hyalella azteca,,294128,reference genome,invertebrate
+1373,GCF_000208925.1,Entamoeba histolytica HM-1:IMSS,,294381,reference genome,protist
+1374,GCF_000149425.1,Meyerozyma guilliermondii ATCC 6260,,294746,reference genome,fungus
+1375,GCF_000006335.3,Candida tropicalis MYA-3404,,294747,reference genome,fungus
+1376,GCF_002954075.1,Cryptococcus deuterogattii R265,,294750,reference genome,fungus
+1377,GCF_000149405.2,Thalassiosira pseudonana CCMP1335,,296543,reference genome,protist
+1378,GCF_000090985.2,Micromonas commoda,,296587,reference genome,protist
+1379,GCF_009829145.1,Chiroxiphia lanceolata,lance-tailed manakin,296741,reference genome,other vertebrate
+1380,GCF_023758025.1,Alternaria triticimaculans,,297637,reference genome,fungus
+1381,GCF_900700375.1,Denticeps clupeoides,denticle herring,299321,reference genome,other vertebrate
+1382,GCF_003070985.1,Temnothorax curvispinosus,acorn ant,300111,reference genome,invertebrate
+1383,GCF_030848805.1,Temnothorax longispinosus,,300112,reference genome,invertebrate
+1384,GCF_006386435.1,Epinephelus moara,kelp grouper,300413,reference genome,other vertebrate
+1385,GCF_019802595.1,Syngnathoides biaculeatus,alligator pipefish,300417,reference genome,other vertebrate
+1386,GCF_010093625.1,Macroventuria anomochaeta,,301207,reference genome,fungus
+1387,GCF_000239375.1,Pundamilia nyererei,,303518,reference genome,other vertebrate
+1388,GCF_028827735.1,Penicillium macrosclerotiorum,,303699,reference genome,fungus
+1389,GCF_023055335.1,Clinocottus analis,woolly sculpin,304258,reference genome,other vertebrate
+1391,GCF_013373865.1,Monomorium pharaonis,pharaoh ant,307658,reference genome,invertebrate
+1392,GCF_001515625.1,Sinocyclocheilus rhinocerous,,307959,reference genome,other vertebrate
+1393,GCF_037975245.1,Apostichopus japonicus,Japanese sea cucumber,307972,reference genome,invertebrate
+1394,GCF_003343035.1,Apteryx rowi,Okarito brown kiwi,308060,reference genome,other vertebrate
+1395,GCF_033783945.1,Neopsephotus bourkii,Bourke's parrot,309878,reference genome,other vertebrate
+1396,GCF_024516045.1,Bombus affinis,rusty patched bumble bee,309941,reference genome,invertebrate
+1397,GCF_009768925.1,Cryptosporidium bovis,,310047,reference genome,protist
+1398,GCF_027358585.1,Pangasianodon hypophthalmus,striped catfish,310915,reference genome,other vertebrate
+1399,GCF_000189635.1,Tetrahymena thermophila SB210,,312017,reference genome,protist
+1400,GCF_026225885.1,Hylaeus anthracinus,anthracinan yellow-faced bee,313031,reference genome,invertebrate
+1401,GCF_026283585.1,Hylaeus volcanicus,volcano masked bee,313075,reference genome,invertebrate
+1402,GCF_900185275.1,Solanum verrucosum,,315347,reference genome,plant
+1403,GCF_040414725.1,Anabrus simplex,Mormon cricket,316456,reference genome,invertebrate
+1404,GCF_010094085.1,Westerdykella ornata,,318751,reference genome,fungus
+1405,GCF_001604755.1,Lepidothrix coronata,blue-crowned manakin,321398,reference genome,other vertebrate
+1406,GCF_000146915.1,Parastagonospora nodorum SN15,,321614,reference genome,fungus
+1407,GCF_000209165.1,Scheffersomyces stipitis CBS 6054,,322104,reference genome,fungus
+1408,GCF_028658345.1,Babesia duncani,,323732,reference genome,protist
+1409,GCF_030247185.1,Malaya genurostris,,325434,reference genome,invertebrate
+1410,GCF_000503995.2,Ceratosolen solmsi marchali,,326594,reference genome,invertebrate
+1411,GCF_022478825.1,Daldinia caldariorum,,326644,reference genome,fungus
+1412,GCF_008694065.1,Daldinia childiae,,326645,reference genome,fungus
+1413,GCF_022478715.1,Daldinia decipiens,,326647,reference genome,fungus
+1414,GCF_022578975.1,Hypoxylon trugodes,,326681,reference genome,fungus
+1415,GCF_022495145.1,Xylaria bambusicola,,326684,reference genome,fungus
+1416,GCF_031755915.1,Ziziphus jujuba,common jujube,326968,reference genome,plant
+1417,GCF_022578515.1,Annulohypoxylon truncatum,,327061,reference genome,fungus
+1418,GCF_026930045.1,Uloborus diversus,,327109,reference genome,invertebrate
+1419,GCF_029499605.1,Hyla sarda,Sardinian tree frog,327740,reference genome,other vertebrate
+1420,GCF_001715985.3,Manacus vitellinus,golden-collared manakin,328815,reference genome,other vertebrate
+1421,GCF_029784135.1,Toxorhynchites rutilus septentrionalis,elephant mosquito,329112,reference genome,invertebrate
+1422,GCF_000002655.1,Aspergillus fumigatus Af293,,330879,reference genome,fungus
+1423,GCF_000149645.3,Aspergillus fischeri NRRL 181,,331117,reference genome,fungus
+1425,GCF_000165365.1,Theileria parva strain Muguga,,333668,reference genome,protist
+1426,GCF_037043105.1,Vanessa tameamea,Kamehameha butterfly,334116,reference genome,invertebrate
+1427,GCF_000149555.1,Fusarium verticillioides 7600,,334819,reference genome,fungus
+1428,GCF_038362705.1,Apiospora aurea,,335848,reference genome,fungus
+1429,GCF_038362585.1,Apiospora marii,,335849,reference genome,fungus
+1430,GCF_000219625.1,Zymoseptoria tritici IPO323,,336722,reference genome,fungus
+1431,GCF_000003515.1,Uncinocarpus reesii 1704,,336963,reference genome,fungus
+1432,GCF_000951035.1,Colobus angolensis palliatus,Angola colobus,336983,reference genome,mammal
+1433,GCF_019097595.1,Hemibagrus wyckioides,Asian redtail catfish,337641,reference genome,other vertebrate
+1434,GCF_000149615.1,Aspergillus terreus NIH2624,,341663,reference genome,fungus
+1435,GCF_001662655.1,Pseudogymnoascus verrucosus,,342668,reference genome,fungus
+1436,GCF_905115235.1,Hermetia illucens,black soldier fly,343691,reference genome,invertebrate
+1437,GCF_000002715.2,Aspergillus clavatus NRRL 1,,344612,reference genome,fungus
+1438,GCF_023638135.1,Falco biarmicus,lanner falcon,345155,reference genome,other vertebrate
+1439,GCF_023634085.1,Falco cherrug,Saker falcon,345164,reference genome,other vertebrate
+1440,GCF_943734765.1,Anopheles ziemanni,,345580,reference genome,invertebrate
+1441,GCF_000002725.2,Leishmania major strain Friedlin,,347515,reference genome,protist
+1442,GCF_000835505.1,Exophiala xenobiotica,,348802,reference genome,fungus
+1443,GCF_000497125.1,Spironucleus salmonicida,,348837,reference genome,protist
+1444,GCF_000004695.1,Dictyostelium discoideum AX4,,352472,reference genome,protist
+1446,GCF_000006425.1,Cryptosporidium hominis TU502,,353151,reference genome,protist
+1447,GCF_000165345.1,Cryptosporidium parvum Iowa II,,353152,reference genome,protist
+1448,GCF_047496725.1,Anoplolepis gracilipes,yellow crazy ant,354296,reference genome,invertebrate
+1449,GCF_036924035.1,Leuresthes tenuis,California grunion,355514,reference genome,other vertebrate
+1450,GCF_017590055.1,Onychostruthus taczanowskii,white-rumped snowfinch,356909,reference genome,other vertebrate
+1451,GCF_030913505.1,Colletotrichum phormii,,359342,reference genome,fungus
+1452,GCF_021155765.1,Diprion similis,,362088,reference genome,invertebrate
+1453,GCF_029017545.1,Prosopis cineraria,Persian mesquite,364024,reference genome,plant
+1454,GCF_000182925.2,Neurospora crassa OR74A,,367110,reference genome,fungus
+1455,GCF_000185945.1,Cryptococcus gattii WM276,,367775,reference genome,fungus
+1456,GCF_012432095.1,Onychostoma macrolepis,,369639,reference genome,other vertebrate
+1457,GCF_000209125.1,Entamoeba dispar SAW760,,370354,reference genome,protist
+1458,GCF_000330505.1,Entamoeba invadens IP1,,370355,reference genome,protist
+1459,GCF_037038585.1,Patagioenas fasciata,band-tailed pigeon,372321,reference genome,other vertebrate
+1460,GCF_029852145.1,Microplitis mediator,,375433,reference genome,invertebrate
+1461,GCF_902148855.1,Sphaeramia orbicularis,orbiculate cardinalfish,375764,reference genome,other vertebrate
+1462,GCF_022376455.1,Epithele typhae,,378194,reference genome,fungus
+1464,GCF_000956105.1,Propithecus coquereli,Coquerel's sifaka,379532,reference genome,mammal
+1465,GCF_038497915.1,Lipomyces doorenjongii,,383834,reference genome,fungus
+1466,GCF_000340215.1,Pseudocercospora fijiensis CIRAD86,,383855,reference genome,fungus
+1467,GCF_010909765.2,Amblyraja radiata,thorny skate,386614,reference genome,other vertebrate
+1468,GCF_902500255.1,Thalassophryne amazonica,,390379,reference genome,other vertebrate
+1469,GCF_010094035.1,Trematosphaeria pertusa,,390896,reference genome,fungus
+1470,GCF_002288905.1,Enhydra lutris kenyoni,northern sea otter,391180,reference genome,mammal
+1471,GCF_036898095.1,Palaemon carinicauda,Ridgetail prawn,392227,reference genome,invertebrate
+1472,GCF_014825855.1,Bombus pyrosoma,fiery-bodied bumble bee,396416,reference genome,invertebrate
+1473,GCF_029873635.1,Malania oleifera,,397392,reference genome,plant
+1474,GCF_001481775.2,Trichoderma gamsii,,398673,reference genome,fungus
+1475,GCF_000090795.2,Amphimedon queenslandica,,400682,reference genome,invertebrate
+1476,GCF_003073045.1,Pomacea canaliculata,golden apple snail,400727,reference genome,invertebrate
+1477,GCF_000149845.2,Schizosaccharomyces japonicus yFS275,,402676,reference genome,fungus
+1478,GCF_000142945.1,Phytophthora infestans T30-4,potato blight,403677,reference genome,protist
+1479,GCF_033568475.1,Henckelia pumila,dwarf chirita,405737,reference genome,plant
+1480,GCF_034315485.1,Pezoporus occidentalis,night parrot,407982,reference genome,other vertebrate
+1481,GCF_009829125.3,Periophthalmus magnuspinnatus,,409849,reference genome,other vertebrate
+1482,GCF_000949405.1,Vollenhovia emeryi,,411798,reference genome,invertebrate
+1484,GCF_026262505.1,Trichomonas vaginalis G3,,412133,reference genome,protist
+1485,GCF_040956055.1,Brachionichthys hirsutus,spotted handfish,412623,reference genome,other vertebrate
+1486,GCF_000170995.1,Trichoderma virens Gv29-8,,413071,reference genome,fungus
+1487,GCF_025592945.1,Manacus candei,White-collared manakin,415023,reference genome,other vertebrate
+1488,GCF_003945725.1,Corapipo altera,White-ruffed manakin,415028,reference genome,other vertebrate
+1489,GCF_036250125.1,Pseudopipra pipra,white-crowned manakin,415032,reference genome,other vertebrate
+1490,GCF_028974205.1,Penicillium antarcticum,,416450,reference genome,fungus
+1491,GCF_013103735.1,Etheostoma cragini,Arkansas darter,417921,reference genome,other vertebrate
+1492,GCF_003013735.1,Candidozyma pseudohaemuli,,418784,reference genome,fungus
+1493,GCF_009834535.1,Camelus ferus,Wild Bactrian camel,419612,reference genome,mammal
+1494,GCF_024521655.1,Durotheca rogersii,,419775,reference genome,fungus
+1495,GCF_000002845.2,Leishmania braziliensis MHOM/BR/75/M2904,,420245,reference genome,protist
+1496,GCF_021436955.1,Diplodia seriata,,420778,reference genome,fungus
+1497,GCF_000006405.1,Perkinsus marinus ATCC 50983,,423536,reference genome,protist
+1498,GCF_000181695.2,Malassezia globosa CBS 7966,,425265,reference genome,fungus
+1500,GCF_023758075.1,Alternaria novae-zelandiae,,430562,reference genome,fungus
+1501,GCF_000167675.1,Trichoderma reesei QM6a,,431241,reference genome,fungus
+1502,GCF_000002865.3,Monosiga brevicollis MX1,,431895,reference genome,protist
+1503,GCF_004355925.1,Anarrhichthys ocellatus,wolf-eel,433405,reference genome,other vertebrate
+1504,GCF_003711565.1,Takifugu flavidus,yellowbelly pufferfish,433684,reference genome,other vertebrate
+1505,GCF_000002875.2,Leishmania infantum JPCM5,,435258,reference genome,protist
+1506,GCF_000092065.1,Ostreococcus lucimarinus CCE9901,,436017,not reference,protist
+1507,GCF_000150035.1,Vanderwaltozyma polyspora DSM 70294,,436907,reference genome,fungus
+1508,GCF_900634775.1,Gouania willdenowi,blunt-snouted clingfish,441366,reference genome,other vertebrate
+1509,GCF_000006515.1,Cryptosporidium muris RN66,,441375,reference genome,protist
+1510,GCF_000698965.1,Struthio camelus australis,South African ostrich,441894,not reference,other vertebrate
+1511,GCF_021901455.1,Neodiprion lecontei,redheaded pine sawfly,441921,reference genome,invertebrate
+1512,GCF_021155775.2,Neodiprion pinetum,white pine sawfly,441929,reference genome,invertebrate
+1513,GCF_000003125.1,Talaromyces stipitatus ATCC 10500,,441959,reference genome,fungus
+1515,GCF_027579695.1,Neoarius graeffei,lesser salmon catfish,443677,reference genome,other vertebrate
+1516,GCF_046630095.1,Trachinotus anak,oyster pompano,443729,reference genome,other vertebrate
+1517,GCF_000150115.1,Histoplasma capsulatum G186AR,,447093,reference genome,fungus
+1518,GCF_902806735.1,Myodes glareolus,Bank vole,447135,reference genome,mammal
+1519,GCF_014905685.2,Nematolebias whitei,Rio pearlfish,451745,reference genome,other vertebrate
+1521,GCF_020171115.1,Neogale vison,American mink,452646,reference genome,mammal
+1522,GCF_001412515.2,Diachasma alloeum,,454923,reference genome,invertebrate
+1523,GCF_001594065.2,Cyphomyrmex costatus,,456900,reference genome,invertebrate
+1524,GCF_016906535.1,Rhizoctonia solani,,456999,reference genome,fungus
+1525,GCF_013401445.1,Tripterygium wilfordii,lei gong teng,458696,reference genome,plant
+1526,GCF_001664045.1,Ogataea polymorpha,,460523,reference genome,fungus
+1527,GCF_029931775.1,Euleptes europaea,European leaf-toed gecko,460621,reference genome,other vertebrate
+1528,GCF_013357705.1,Chelonus insularis,,460826,reference genome,invertebrate
+1529,GCF_000142905.1,Thecamonas trahens ATCC 50062,,461836,reference genome,protist
+1530,GCF_000018645.1,Hemiselmis andersenii,,464988,not reference,protist
+1531,GCF_036172545.1,Culicoides brevitarsis,,469753,reference genome,invertebrate
+1532,GCF_010093815.1,Pseudovirgaria hyperparasitica,,470096,reference genome,fungus
+1533,GCF_001594075.2,Trachymyrmex cornetzi,,471704,reference genome,invertebrate
+1534,GCF_036169615.1,Heliangelus exortis,tourmaline sunangel,472823,reference genome,other vertebrate
+1535,GCF_012274295.1,Osmia lignaria,orchard mason bee,473952,reference genome,invertebrate
+1536,GCF_011800055.1,Colletotrichum gloeosporioides,,474922,reference genome,fungus
+1537,GCF_022539395.1,Myiozetetes cayanensis,rusty-margined flycatcher,478635,reference genome,other vertebrate
+1538,GCF_016920845.1,Gasterosteus aculeatus aculeatus,three-spined stickleback,481459,reference genome,other vertebrate
+1539,GCF_000209485.1,Enterocytozoon bieneusi H348,,481877,not reference,fungus
+1540,GCF_028583425.1,Eublepharis macularius,leopard gecko,481883,reference genome,other vertebrate
+1541,GCF_000696425.1,Galeopterus variegatus,Sunda flying lemur,482537,reference genome,mammal
+1542,GCF_002600585.1,Cystoisospora suis,,483139,reference genome,protist
+1543,GCF_000150505.1,Schizosaccharomyces octosporus yFS286,,483514,reference genome,fungus
+1544,GCF_000165395.2,Babesia bovis T2Bo,,484906,reference genome,protist
+1545,GCF_000143565.1,Laccaria bicolor S238N-H82,,486041,reference genome,fungus
+1546,GCF_010583005.1,Odontomachus brunneus,,486640,reference genome,invertebrate
+1547,GCF_015220805.1,Pogoniulus pusillus,Red-fronted tinkerbird,488313,reference genome,other vertebrate
+1548,GCF_045791955.1,Oncorhynchus clarkii lewisi,westslope cutthroat trout,490388,reference genome,other vertebrate
+1549,GCF_004785775.1,Grammomys surdaster,African woodland thicket rat,491861,reference genome,mammal
+1550,GCF_018345385.1,Vulpes lagopus,Arctic fox,494514,reference genome,mammal
+1551,GCF_028390025.1,Pseudophryne corroboree,corroboree frog,495146,reference genome,other vertebrate
+1552,GCF_023343755.2,Candida oxycetoniae,,497107,reference genome,fungus
+1553,GCF_024610255.1,Candida jiufengensis,,497108,reference genome,fungus
+1554,GCF_024610245.1,Candida pseudojiufengensis,,497109,reference genome,fungus
+1555,GCF_003013715.1,Candidozyma auris,,498019,reference genome,fungus
+1556,GCF_028640845.1,Ahaetulla prasina,Asian vine snake,499056,reference genome,other vertebrate
+1557,GCF_013076305.1,Rhopilema esculentum,flame jellyfish,499914,reference genome,invertebrate
+1558,GCF_013426205.1,Metarhizium brunneum,,500148,reference genome,fungus
+1560,GCF_000150705.2,Paracoccidioides lutzii Pb01,,502779,reference genome,fungus
+1561,GCF_000150735.1,Paracoccidioides brasiliensis Pb18,,502780,reference genome,fungus
+1562,GCF_902150015.1,Tyto alba alba,barn owl,507980,not reference,other vertebrate
+1563,GCF_963584025.1,Labrus mixtus,cuckoo wrasse,508554,reference genome,other vertebrate
+1564,GCF_000006565.2,Toxoplasma gondii ME49,,508771,reference genome,protist
+1565,GCF_031769215.1,Ylistrum balloti,Ballot's saucer scallop,509963,reference genome,invertebrate
+1566,GCF_000184455.2,Aspergillus oryzae RIB40,,510516,reference genome,fungus
+1567,GCF_000213175.1,Neurospora tetrasperma FGSC 2508,,510951,reference genome,fungus
+1568,GCF_000226545.1,Podospora anserina S mat+,,515849,reference genome,fungus
+1569,GCF_009792415.1,Cryptosporidium ryanae,,515981,reference genome,protist
+1570,GCF_001483705.2,Eufriesea mexicana,,516756,reference genome,invertebrate
+1571,GCF_001594045.1,Atta colombica,Colombian leafcutter ant,520822,reference genome,invertebrate
+1572,GCF_041222505.1,Epargyreus clarus,silver-spotted skipper,520877,reference genome,invertebrate
+1573,GCF_000150975.2,Nannizzia gypsea CBS 118893,,535722,reference genome,fungus
+1574,GCF_013339745.2,Dermacentor silvarum,,543639,reference genome,invertebrate
+1575,GCF_033978685.3,Nerophis lumbriciformis,worm pipefish,546530,reference genome,other vertebrate
+1576,GCF_000147415.1,Chlorella variabilis,,554065,reference genome,protist
+1577,GCF_000151145.1,Microsporum canis CBS 113480,,554155,reference genome,fungus
+1578,GCF_000150955.2,Phaeodactylum tricornutum CCAP 1055/1,,556484,reference genome,protist
+1579,GCF_000146045.2,Saccharomyces cerevisiae S288C,,559292,reference genome,fungus
+1580,GCF_000142805.1,Lachancea thermotolerans CBS 6340,,559295,reference genome,fungus
+1581,GCF_000003525.1,Blastomyces dermatitidis ER-3,,559297,reference genome,fungus
+1582,GCF_000003855.2,Blastomyces gilchristii SLH14081,,559298,reference genome,fungus
+1583,GCF_000315895.1,Millerozyma farinosa CBS 7064,,559304,not reference,fungus
+1584,GCF_000151425.1,Trichophyton rubrum CBS 118892,,559305,reference genome,fungus
+1585,GCF_014066315.1,Letharia lupina,wolf lichen,560253,reference genome,fungus
+1586,GCF_011392965.1,Frieseomelitta varia,yellow marmalade bee,561572,reference genome,invertebrate
+1587,GCF_019202705.1,[Candida] subhashii,,561895,reference genome,fungus
+1589,GCF_000732125.1,Scedosporium apiospermum,,563466,reference genome,fungus
+1590,GCF_007827085.1,Peromyscus californicus insignis,California deermouse,564181,reference genome,mammal
+1591,GCF_035658355.1,Kwoniella shivajii,,564305,reference genome,fungus
+1592,GCF_000151265.4,Micromonas pusilla CCMP1545,,564608,reference genome,protist
+1593,GCF_023758015.1,Alternaria viburni,,566460,reference genome,fungus
+1594,GCF_000835495.1,Cladophialophora immunda,,569365,reference genome,fungus
+1595,GCF_000208865.1,Neospora caninum Liverpool,,572307,reference genome,protist
+1596,GCF_000226095.1,Thermothelomyces thermophilus ATCC 42464,,573729,reference genome,fungus
+1597,GCF_000026945.1,Candida dubliniensis CD36,,573826,reference genome,fungus
+1598,GCF_000258705.1,Coccomyxa subellipsoidea C-169,,574566,reference genome,protist
+1599,GCF_035927965.1,Recurvomyces mirabilis,,574656,reference genome,fungus
+1600,GCF_010093595.1,Mytilinidion resinicola,,574789,reference genome,fungus
+1601,GCF_030028045.1,Hippopotamus amphibius kiboko,East African hippopotamus,575201,reference genome,mammal
+1602,GCF_000226115.1,Thermothielavioides terrestris NRRL 8126,,578455,reference genome,fungus
+1603,GCF_000271645.1,Tremella mesenterica DSM 1558,yellow brain,578456,reference genome,fungus
+1604,GCF_000143185.2,Schizophyllum commune H4-8,splitgill,578458,reference genome,fungus
+1605,GCF_001329695.1,Rhodotorula graminis WP1,,578459,reference genome,fungus
+1607,GCF_902150065.1,Myripristis murdjan,pinecone soldierfish,586833,reference genome,other vertebrate
+1608,GCF_026210795.1,Rhizophagus irregularis,,588596,reference genome,fungus
+1609,GCF_033458365.1,Neurospora hispaniola,,588809,reference genome,fungus
+1611,GCF_002776525.5,Piliocolobus tephrosceles,Ugandan red Colobus,591936,reference genome,mammal
+1612,GCF_042370955.1,Sodiomyces alcalophilus JCM 7366,,591952,reference genome,fungus
+1613,GCF_036669935.1,Montipora foliosa,,591990,reference genome,invertebrate
+1614,GCF_000151315.2,Capsaspora owczarzaki ATCC 30864,,595528,reference genome,protist
+1615,GCF_038021145.1,Phyllosticta citriasiana,,595635,reference genome,fungus
+1616,GCF_001263275.1,Habropoda laboriosa,southeastern blueberry bee,597456,reference genome,invertebrate
+1617,GCF_000313525.1,Fibroporia radiculosa,,599839,reference genome,fungus
+1618,GCF_001313825.1,Dinoponera quadriceps,,609295,reference genome,invertebrate
+1619,GCF_003227715.2,Harpegnathos saltator,Jerdon's jumping ant,610380,reference genome,invertebrate
+1620,GCF_005281655.2,Nylanderia fulva,Rasberry crazy ant,613905,reference genome,invertebrate
+1621,GCF_030449975.1,Polyergus mexicanus,,615972,reference genome,invertebrate
+1622,GCF_000223485.1,Spathaspora passalidarum NRRL Y-27907,,619300,reference genome,fungus
+1623,GCF_000027005.1,Komagataella phaffii GS115,,644223,reference genome,fungus
+1624,GCF_000145635.1,Gaeumannomyces tritici R3-111a-1,,644352,reference genome,fungus
+1625,GCF_037179485.1,Ochlerotatus camptorhynchus,southern saltmarsh mosquito,644619,reference genome,invertebrate
+1626,GCF_000182565.1,Spizellomyces punctatus DAOM BR117,,645134,reference genome,fungus
+1627,GCF_001602025.1,Plasmodium gaboni,,647221,reference genome,protist
+1628,GCF_003945595.2,Pipra filicauda,Wire-tailed manakin,649802,reference genome,other vertebrate
+1629,GCF_000300595.1,Phanerochaete carnosa HHB-10118-sp,,650164,reference genome,fungus
+1630,GCF_000004155.1,Schizosaccharomyces cryophilus OY26,,653667,reference genome,fungus
+1631,GCF_000280675.1,Beauveria bassiana ARSEF 2860,,655819,reference genome,fungus
+1633,GCF_000187425.2,Metarhizium robertsii ARSEF 23,,655844,reference genome,fungus
+1634,GCF_000143105.1,Grosmannia clavigera kw1407,,655863,reference genome,fungus
+1635,GCF_001641265.1,Pseudogymnoascus destructans,,655981,reference genome,fungus
+1637,GCF_013085055.1,Fusarium oxysporum Fo47,,660027,reference genome,fungus
+1639,GCF_000151355.1,Fusarium vanettenii 77-13-4,,660122,reference genome,fungus
+1640,GCF_011745365.1,Cryphonectria parasitica EP155,chestnut blight,660469,reference genome,fungus
+1641,GCF_000151505.1,Trichophyton verrucosum HKI 0517,,663202,reference genome,fungus
+1642,GCF_000151125.1,Trichophyton benhamiae CBS 112371,,663331,reference genome,fungus
+1644,GCF_000146945.2,Sclerotinia sclerotiorum 1980 UF-70,,665079,reference genome,fungus
+1645,GCF_000338995.1,Bipolaris sorokiniana ND90Pr,,665912,reference genome,fungus
+1646,GCF_001186125.1,Sphaeroforma arctica JP610,,667725,reference genome,protist
+1647,GCF_000004825.1,Heterostelium album PN500,,670386,reference genome,protist
+1648,GCF_000344685.1,Gloeophyllum trabeum ATCC 11539,,670483,reference genome,fungus
+1649,GCF_002117355.1,Postia placenta MAD-698-R-SB12,,670580,reference genome,fungus
+1650,GCF_000359705.1,Exserohilum turcica Et28A,,671987,reference genome,fungus
+1651,GCF_010093535.1,Lindgomyces ingoldianus,,673940,reference genome,fungus
+1652,GCF_037157495.1,Lathamus discolor,Swift parrot,678569,reference genome,other vertebrate
+1654,GCF_032362555.1,Amyelois transitella,navel orangeworm,680683,reference genome,invertebrate
+1655,GCF_030913465.1,Colletotrichum navitas,,681940,reference genome,fungus
+1656,GCF_001661255.1,Wickerhamomyces anomalus NRRL Y-366-8,,683960,reference genome,fungus
+1657,GCF_000203795.2,Batrachochytrium dendrobatidis JAM81,,684364,reference genome,fungus
+1658,GCF_014905175.1,Aphidius gifuensis,,684658,reference genome,invertebrate
+1659,GCF_009764475.1,Pristis pectinata,smalltooth sawfish,685728,reference genome,other vertebrate
+1660,GCF_030625045.1,Achroia grisella,lesser wax moth,688607,reference genome,invertebrate
+1661,GCF_029851405.1,Lichtheimia ornata,,688661,reference genome,fungus
+1662,GCF_009771025.1,Colletotrichum fructicola,,690256,not reference,fungus
+1663,GCF_013390195.1,Colletotrichum siamense,,690259,reference genome,fungus
+1664,GCF_001890905.1,Aspergillus aculeatus ATCC 16872,,690307,reference genome,fungus
+1665,GCF_000388065.1,Fonticula alba,,691883,reference genome,protist
+1666,GCF_000320565.1,Sphaerulina musiva SO2202,,692275,reference genome,fungus
+1667,GCF_024500275.1,Phycodurus eques,leafy seadragon,693459,reference genome,other vertebrate
+1668,GCF_000271605.1,Fomitiporia mediterranea MF3/22,,694068,reference genome,fungus
+1669,GCF_001661265.1,Saitoella complicata NRRL Y-17804,,698492,reference genome,fungus
+1670,GCF_022836535.1,Colletotrichum spaethianum,,700344,reference genome,fungus
+1671,GCF_035048745.1,Mucor velutinosus,,708070,reference genome,fungus
+1672,GCF_027942845.1,Colletotrichum fioriniae,,710243,reference genome,fungus
+1673,GCF_022059095.1,Trypanosoma melophagium,,715481,reference genome,protist
+1674,GCF_000338955.1,Baudoinia panamericana UAMH 10762,,717646,reference genome,fungus
+1675,GCF_000271585.1,Trametes versicolor FP-101664 SS1,turkeytail,717944,reference genome,fungus
+1676,GCF_000265015.1,Auricularia subglabra TFB-10046 SS5,,717982,not reference,fungus
+1677,GCF_000264905.1,Stereum hirsutum FP-91666 SS1,false turkey tail,721885,reference genome,fungus
+1678,GCF_963921235.1,Mobula hypostoma,lesser devil ray,723540,reference genome,other vertebrate
+1679,GCF_000275845.1,Dichomitus squalens LYAD-421 SS1,,732165,reference genome,fungus
+1680,GCF_000264995.1,Punctularia strigosozonata HHB-11173 SS5,purple fuzz,741275,reference genome,fungus
+1681,GCF_000271625.1,Coniophora puteana RWD-64-598 SS2,,741705,reference genome,fungus
+1682,GCF_002803265.2,Melanaphis sacchari,sugarcane aphid,742174,reference genome,invertebrate
+1683,GCF_001465965.1,Polistes dominula,European paper wasp,743375,reference genome,invertebrate
+1685,GCF_000320585.1,Heterobasidion irregulare TC 32-1,,747525,reference genome,fungus
+1686,GCF_000204055.1,Melampsora larici-populina 98AG31,,747676,reference genome,fungus
+1687,GCF_019321695.1,Diaporthe batatas,,748121,reference genome,fungus
+1688,GCF_020726555.1,Boeremia exigua,,749465,reference genome,fungus
+1689,GCF_040937935.1,Hyperolius riggenbachi,Riggenbach's reed frog,752182,reference genome,other vertebrate
+1690,GCF_000225545.1,Orbilia oligospora ATCC 24927,,756982,reference genome,fungus
+1691,GCF_000221225.1,Thermochaetoides thermophila DSM 1495,,759272,reference genome,fungus
+1692,GCF_001672515.1,Colletotrichum higginsianum IMI 349063,,759273,reference genome,fungus
+1693,GCF_000247585.1,Phytophthora nicotianae INRA-310,black shank,761204,reference genome,protist
+1694,GCF_001661235.1,Pichia membranifaciens NRRL Y-2026,,763406,reference genome,fungus
+1695,GCF_001638985.1,Phycomyces blakesleeanus NRRL 1555(-),,763407,reference genome,fungus
+1696,GCF_000708205.1,Mixia osmundae IAM 14324,,764103,reference genome,fungus
+1697,GCF_001889945.1,Aspergillus brasiliensis CBS 101740,,767769,reference genome,fungus
+1699,GCF_001640025.1,Sugiyamaella lignohabitans,,796027,reference genome,fungus
+1700,GCF_001646965.1,Fonsecaea nubica,,856822,reference genome,fungus
+1701,GCF_001865345.1,Cryptosporidium ubiquitum,,857276,reference genome,protist
+1702,GCF_003019875.1,Amorphotheca resinae ATCC 22711,,857342,reference genome,fungus
+1703,GCF_000230625.1,Exophiala dermatitidis NIH/UT8656,,858893,reference genome,fungus
+1704,GCF_041146395.1,Eulemur rufifrons,Bennett's brown lemur,859984,reference genome,mammal
+1705,GCF_024137725.1,Prorops nasuta,,863751,reference genome,invertebrate
+1706,GCF_000740895.1,Theileria orientalis strain Shintoku,,869250,reference genome,protist
+1707,GCF_019207475.1,Ogataea angusta,,870730,reference genome,fungus
+1708,GCF_000187245.1,Ogataea parapolymorpha DL-1,,871575,reference genome,fungus
+1709,GCF_000146465.1,Encephalitozoon intestinalis ATCC 50506,,876142,reference genome,fungus
+1710,GCF_025399875.1,Dalotia coriaria,greenhouse rove beetle,877792,reference genome,invertebrate
+1711,GCF_008065305.1,Cutaneotrichosporon oleaginosum,,879819,reference genome,fungus
+1712,GCF_000250985.1,Nematocida parisii ERTm1,,881290,reference genome,fungus
+1713,GCF_027244095.1,Hemicordylus capensis,graceful crag lizard,884348,reference genome,other vertebrate
+1714,GCF_012274545.1,Fukomys damarensis,Damara mole-rat,885580,reference genome,mammal
+1715,GCF_033815535.1,Pezoporus flaviventris,western ground parrot,889875,reference genome,other vertebrate
+1717,GCF_001605985.2,Dendrobium catenatum,,906689,reference genome,plant
+1718,GCF_000277815.2,Encephalitozoon hellem ATCC 50504,,907965,reference genome,fungus
+1719,GCF_041956535.1,Calcarisporiella thermophila,,911321,reference genome,fungus
+1720,GCF_000234665.1,Leishmania mexicana MHOM/GT/2001/U1103,,929439,reference genome,protist
+1721,GCF_000523435.1,Bipolaris zeicola 26-R-13,,930089,reference genome,fungus
+1722,GCF_000523455.1,Bipolaris oryzae ATCC 44560,,930090,reference genome,fungus
+1723,GCF_000527765.1,Bipolaris victoriae FI3,,930091,reference genome,fungus
+1724,GCF_030463535.1,Salminus brasiliensis,dorado,930266,reference genome,other vertebrate
+1725,GCF_000235365.1,Eremothecium cymbalariae DBVPG#7215,,931890,reference genome,fungus
+1726,GCF_000738735.6,Corvus cornix cornix,hooded crow,932674,reference genome,other vertebrate
+1727,GCF_021028975.2,Sphaerodactylus townsendi,Townsend's dwarf sphaero,933632,reference genome,other vertebrate
+1728,GCF_024489055.1,Chanodichthys erythropterus,predatory carp,933992,reference genome,other vertebrate
+1729,GCF_013123115.1,Colletes gigas,,935657,reference genome,invertebrate
+1730,GCF_024613125.1,Pisolithus orientalis,,936130,reference genome,fungus
+1731,GCF_017976425.1,Toxotes jaculatrix,banded archerfish,941984,reference genome,other vertebrate
+1732,GCF_000188695.1,Salpingoeca rosetta,,946362,reference genome,protist
+1733,GCF_000414095.1,Morus notabilis,,981085,reference genome,plant
+1734,GCF_000225605.1,Cordyceps militaris CM01,,983644,reference genome,fungus
+1735,GCF_001661405.1,Cyberlindnera jadinii NRRL Y-1542,,983966,reference genome,fungus
+1736,GCF_001661395.1,Hyphopichia burtonii NRRL Y-1933,,984485,reference genome,fungus
+1737,GCF_001661335.1,Babjeviella inositovora NRRL Y-12698,,984486,reference genome,fungus
+1738,GCF_001661415.1,Suhomyces tanzawaensis NRRL Y-17324,,984487,reference genome,fungus
+1740,GCF_038025025.1,Phyllosticta citribraziliensis,,989973,reference genome,fungus
+1741,GCF_024868665.1,Triplophysa rosa,,992332,reference genome,other vertebrate
+1742,GCF_000231115.1,Vittaforma corneae ATCC 50505,,993615,reference genome,fungus
+1743,GCF_040115645.1,Euwallacea fornicatus,polyphagous shot-hole borer,995702,reference genome,invertebrate
+1744,GCF_028828465.1,Penicillium psychrosexuale,,1002107,reference genome,fungus
+1745,GCF_027791375.1,Indicator indicator,greater honeyguide,1002788,reference genome,other vertebrate
+1746,GCF_001417885.1,Kluyveromyces marxianus DMKU3-1042,,1003335,reference genome,fungus
+1747,GCF_000622305.1,Nannospalax galili,Upper Galilee mountains blind mole rat,1026970,reference genome,mammal
+1748,GCF_000303195.2,Fusarium pseudograminearum CS3096,,1028729,reference genome,fungus
+1749,GCF_023078275.1,Leguminivora glycinivorella,soybean pod borer,1035111,reference genome,invertebrate
+1750,GCF_000711695.1,Tilletiaria anomala UBC 951,,1037660,reference genome,fungus
+1751,GCF_018152115.1,Drosophila rhopaloa,,1041015,reference genome,invertebrate
+1752,GCF_000313485.1,Wickerhamomyces ciferrii,,1041607,reference genome,fungus
+1753,GCF_019915245.1,Fusarium musae,,1042133,reference genome,fungus
+1754,GCF_026213295.1,Gadus chalcogrammus,walleye pollock,1042646,reference genome,other vertebrate
+1755,GCF_000721785.1,Aureobasidium pullulans EXF-150,,1043002,reference genome,fungus
+1756,GCF_000721775.1,Aureobasidium melanogenum CBS 110374,,1043003,reference genome,fungus
+1757,GCF_000721755.1,Aureobasidium subglaciale EXF-2481,,1043005,reference genome,fungus
+1758,GCF_903992535.2,Arvicola amphibius,Eurasian water vole,1047088,reference genome,mammal
+1759,GCF_003724135.2,Verticillium nonalfalfae,,1051616,reference genome,fungus
+1760,GCF_011745625.1,Cladosporium halotolerans,,1052096,reference genome,fungus
+1761,GCF_016861625.1,Aspergillus luchuensis,,1069201,reference genome,fungus
+1762,GCF_000349005.2,Pneumocystis murina B123,,1069680,reference genome,fungus
+1763,GCF_023601865.1,Aspergillus affinis,,1070780,reference genome,fungus
+1764,GCF_000227115.2,Naumovozyma dairenensis CBS 421,,1071378,reference genome,fungus
+1765,GCF_000315915.1,Henningerozyma blattae CBS 6284,,1071380,reference genome,fungus
+1766,GCF_000236905.1,Tetrapisispora phaffii CBS 4417,,1071381,reference genome,fungus
+1767,GCF_000304475.1,Kazachstania africana CBS 2517,,1071382,reference genome,fungus
+1768,GCF_000348985.1,Huiozyma naganishii CBS 8797,,1071383,reference genome,fungus
+1769,GCF_001890725.1,Aspergillus wentii DTO 134E9,,1073089,reference genome,fungus
+1770,GCF_000257125.1,Entamoeba nuttalli P19,,1076696,reference genome,protist
+1771,GCF_036850825.1,Scheffersomyces amazonensis,,1078765,reference genome,fungus
+1772,GCF_021365365.1,Ilyonectria robusta,,1079257,reference genome,fungus
+1773,GCF_028827665.1,Penicillium hispanicum,,1080232,reference genome,fungus
+1774,GCF_010093935.1,Zasmidium cellare ATCC 36951,cellar mold,1080233,reference genome,fungus
+1775,GCF_001298625.1,Saccharomyces eubayanus,,1080349,reference genome,fungus
+1776,GCF_000804445.1,Metarhizium album ARSEF 1941,,1081103,reference genome,fungus
+1777,GCF_001636725.1,Cordyceps fumosorosea ARSEF 2679,,1081104,reference genome,fungus
+1778,GCF_021464435.1,Cataglyphis hispanica,,1086592,reference genome,invertebrate
+1779,GCF_000260195.1,Fusarium odoratissimum NRRL 54006,,1089451,reference genome,fungus
+1780,GCF_000240725.1,Nannochloropsis gaditana CCMP526,,1093141,reference genome,protist
+1781,GCF_030411735.1,Phialemonium atrogriseum,,1093897,reference genome,fungus
+1782,GCF_004353045.1,Thyridium curvatum,,1093900,reference genome,fungus
+1783,GCF_015832195.1,Motacilla alba alba,white wagtail,1094192,reference genome,other vertebrate
+1784,GCF_012550715.1,Geosmithia morbida,,1094350,reference genome,fungus
+1785,GCF_011947395.1,Colletotrichum karsti,,1095194,reference genome,fungus
+1786,GCF_002865645.1,Hyaloscypha bicolor E,,1095630,reference genome,fungus
+1787,GCF_910591565.1,Cydia splendana,chestnut tortrix,1100963,reference genome,invertebrate
+1788,GCF_947568885.1,Cydia strobilella,spruce seed moth,1100964,reference genome,invertebrate
+1789,GCF_028828025.1,Penicillium rubens,,1108849,reference genome,fungus
+1790,GCF_000409485.1,Glarea lozoyensis ATCC 20868,,1116229,reference genome,fungus
+1791,GCF_000321355.1,Plasmodium cynomolgi strain B,,1120755,reference genome,protist
+1792,GCF_038497785.1,Limtongia smithiae,,1125753,reference genome,fungus
+1793,GCF_026122565.2,Emydura macquarii macquarii,Murray River turtle,1129001,reference genome,other vertebrate
+1794,GCF_000320785.1,Rhodotorula toruloides NP11,,1130832,reference genome,fungus
+1795,GCF_028827165.1,Penicillium cosmopolitanum,,1131564,reference genome,fungus
+1796,GCF_028826775.1,Penicillium argentinense,,1131581,reference genome,fungus
+1797,GCF_021365285.1,Talaromyces proteolyticus,,1131652,reference genome,fungus
+1798,GCF_028827265.1,Penicillium atrosanguineum,,1132637,reference genome,fungus
+1799,GCF_000691945.2,Babesia microti strain RI,,1133968,reference genome,protist
+1800,GCF_000315875.1,Candida orthopsilosis Co 90-125,,1136231,reference genome,fungus
+1801,GCF_002105095.1,Pseudomassariella vexata,,1141098,reference genome,fungus
+1802,GCF_903798145.1,Danio aesculapii,panther danio,1142201,reference genome,other vertebrate
+1803,GCF_001839685.1,Tritrichomonas foetus,,1144522,reference genome,protist
+1804,GCF_000281045.1,Saprolegnia diclina VS20,,1156394,reference genome,protist
+1805,GCF_045866475.1,Madurella fahalii,,1157608,reference genome,fungus
+1806,GCF_000687475.1,Ustilaginoidea virens,,1159556,reference genome,fungus
+1807,GCF_026250575.1,Diorhabda carinulata,northern tamarisk beetle,1163345,reference genome,invertebrate
+1808,GCF_026230105.1,Diorhabda sublineata,subtropical tamarisk beetle,1163346,reference genome,invertebrate
+1809,GCF_028828045.1,Penicillium odoratum,,1167516,reference genome,fungus
+1810,GCF_000281105.1,Coniosporium apollinis CBS 100218,,1168221,reference genome,fungus
+1812,GCF_033439665.1,Chaetomium strumarium,,1170767,reference genome,fungus
+1813,GCF_003444635.1,Morchella importuna,,1174673,reference genome,fungus
+1814,GCF_020137385.1,Morchella sextelata,,1174677,reference genome,fungus
+1815,GCF_010093885.1,Aplosporella prunicola CBS 121167,,1176127,reference genome,fungus
+1816,GCF_000280035.1,Encephalitozoon romaleae SJ-2008,,1178016,reference genome,fungus
+1817,GCF_000585535.1,Cladophialophora psammophila CBS 110553,,1182543,reference genome,fungus
+1818,GCF_000585515.1,Cladophialophora yegresii CBS 114405,,1182544,reference genome,fungus
+1819,GCF_000709125.1,Exophiala aquamarina CBS 119918,,1182545,reference genome,fungus
+1820,GCF_013036055.1,Alternaria burnsii,,1187904,reference genome,fungus
+1821,GCF_023758085.1,Alternaria hordeiaustralica,,1187925,reference genome,fungus
+1822,GCF_024043165.1,Alternaria incomplexa,,1187928,reference genome,fungus
+1823,GCF_024291825.1,Alternaria postmessia,,1187938,reference genome,fungus
+1824,GCF_020736505.1,Alternaria rosae,,1187941,reference genome,fungus
+1825,GCF_023758065.1,Alternaria ventricosa,,1187951,reference genome,fungus
+1826,GCF_963924245.1,Chroicocephalus ridibundus,black-headed gull,1192867,reference genome,other vertebrate
+1827,GCF_001896365.1,Talaromyces amestolkiae,,1196081,reference genome,fungus
+1828,GCF_009650955.1,Corvus moneduloides,New Caledonian crow,1196302,reference genome,other vertebrate
+1829,GCF_024610275.1,Candida theae,,1198502,reference genome,fungus
+1830,GCF_009762535.1,Notolabrus celidotus,New Zealand spotty,1203425,reference genome,other vertebrate
+1831,GCF_030867565.1,Colletotrichum costaricense,,1209916,reference genome,fungus
+1832,GCF_030913485.1,Colletotrichum godetiae,,1209918,reference genome,fungus
+1833,GCF_001831195.1,Colletotrichum orchidophilum,,1209926,reference genome,fungus
+1834,GCF_011075155.1,Colletotrichum scovillei,,1209932,reference genome,fungus
+1835,GCF_030869305.1,Colletotrichum tamarilloi,,1209934,reference genome,fungus
+1837,GCF_026229845.1,Diaporthe amygdali,,1214568,reference genome,fungus
+1838,GCF_013390185.1,Colletotrichum aenigma,,1215731,reference genome,fungus
+1839,GCF_003426965.1,Aspergillus tanneri,,1220188,reference genome,fungus
+1840,GCF_016861865.1,Aspergillus puulaauensis,,1220207,reference genome,fungus
+1841,GCF_000365145.1,Cyphellophora europaea CBS 101466,,1220924,reference genome,fungus
+1842,GCF_900067095.1,Fusarium proliferatum ET1,,1227346,reference genome,fungus
+1843,GCF_000516985.1,Pestalotiopsis fici W106-1,,1229662,reference genome,fungus
+1844,GCF_000349305.1,Malassezia sympodialis ATCC 42132,,1230383,reference genome,fungus
+1845,GCF_000298275.1,Orycteropus afer afer,aardvark,1230840,reference genome,mammal
+1846,GCF_002926085.2,Candidozyma duobushaemuli,,1231522,reference genome,fungus
+1847,GCF_019059575.1,Amphibalanus amphitrite,,1232801,reference genome,invertebrate
+1848,GCF_022655615.1,Tachysurus fulvidraco,yellow catfish,1234273,reference genome,other vertebrate
+1849,GCF_000524495.1,Plasmodium inui San Antonio 1,,1237626,reference genome,protist
+1850,GCF_022965805.1,Primulina eburnea,,1245227,reference genome,plant
+1851,GCF_000938715.1,Lachancea lanzarotensis,,1245769,reference genome,fungus
+1852,GCF_017639745.1,Melanotaenia boesemani,Boeseman's rainbowfish,1250792,reference genome,other vertebrate
+1853,GCF_000464535.1,Endocarpon pusillum Z07020,,1263415,reference genome,fungus
+1854,GCF_036426115.1,Kwoniella botswanensis,,1268659,reference genome,fungus
+1856,GCF_000814945.1,Metarhizium majus ARSEF 297,,1276143,not reference,fungus
+1857,GCF_000417875.1,Pseudozyma flocculosa PF-1,,1277687,reference genome,fungus
+1858,GCF_900079805.1,Fusarium fujikuroi IMI 58289,,1279085,reference genome,fungus
+1859,GCF_003144205.1,Meira miltonrushii,,1280837,reference genome,fungus
+1860,GCF_000392275.1,Phaeoacremonium minimum UCRPA7,,1286976,reference genome,fungus
+1861,GCF_000385595.1,Neofusicoccum parvum UCRNP2,,1287680,not reference,fungus
+1862,GCF_000349385.1,Eutypa lata UCREL1,,1287681,not reference,fungus
+1863,GCF_000591075.1,Eurytemora carolleeae,,1294199,reference genome,invertebrate
+1864,GCF_001720155.1,Cryptococcus wingfieldii CBS 7118,,1295528,reference genome,fungus
+1865,GCF_001720195.1,Cryptococcus depauperatus CBS 7841,,1295531,reference genome,fungus
+1866,GCF_001720205.1,Cryptococcus amylolentus CBS 6039,,1295533,reference genome,fungus
+1867,GCF_036810415.1,Kwoniella dendrophila CBS 6074,,1295534,reference genome,fungus
+1868,GCF_000512605.2,Kwoniella pini CBS 10737,,1296096,reference genome,fungus
+1869,GCF_000512585.2,Kwoniella bestiolae CBS 10118,,1296100,reference genome,fungus
+1870,GCF_000835755.1,Cryptococcus tetragattii IND107,,1296105,reference genome,fungus
+1871,GCF_000836335.1,Cryptococcus bacillisporus CA1280,,1296109,reference genome,fungus
+1872,GCF_000512565.2,Kwoniella dejecticola CBS 10117,,1296121,reference genome,fungus
+1873,GCF_000507465.2,Kwoniella mangroviensis CBS 8507,,1296122,reference genome,fungus
+1874,GCF_000400465.1,Wallemia ichthyophaga EXF-994,,1299270,reference genome,fungus
+1875,GCF_036884685.1,Scheffersomyces xylosifermentans,,1304137,reference genome,fungus
+1876,GCF_000403515.1,Pseudozyma hubeiensis SY62,,1305764,reference genome,fungus
+1877,GCF_025399195.1,Umbelopsis ramanniana AG,,1314678,reference genome,fungus
+1878,GCF_003711515.1,Sodiomyces alkalinus F11,,1314773,reference genome,fungus
+1879,GCF_001632365.1,Laetiporus sulphureus 93-53,chicken of the woods,1314785,reference genome,fungus
+1880,GCF_028828155.1,Penicillium subrubescens,,1316194,reference genome,fungus
+1881,GCF_007821495.1,Lachnellula hyalina,,1316788,reference genome,fungus
+1882,GCF_028827825.1,Penicillium malachiteum,,1324776,reference genome,fungus
+1883,GCF_025433545.1,Fusarium keratoplasticum,,1328300,reference genome,fungus
+1884,GCF_003813185.1,Lentinus tigrinus ALCF2SS1-7,,1328758,reference genome,fungus
+1885,GCF_001619985.1,Xylona heveae TC161,,1328760,reference genome,fungus
+1886,GCF_038497685.1,Kockiozyma suomiensis,,1337062,reference genome,fungus
+1887,GCF_038363865.1,Apiospora hydei,,1337664,reference genome,fungus
+1888,GCF_038363985.1,Apiospora kogelbergensis,,1337665,reference genome,fungus
+1889,GCF_002708625.1,Rhizopus microsporus ATCC 52813,,1340429,reference genome,fungus
+1890,GCF_003344945.1,Aspergillus welwitschiae,,1341132,reference genome,fungus
+1891,GCF_028827695.1,Penicillium maclennaniae,,1343394,reference genome,fungus
+1892,GCF_036971445.1,Narcine bancroftii,Caribbean electric ray,1343680,reference genome,other vertebrate
+1893,GCF_001661345.1,Ascoidea rubescens DSM 1968,,1344418,reference genome,fungus
+1894,GCF_000803265.1,Ordospora colligata OC4,,1354746,reference genome,fungus
+1895,GCF_000497045.1,Kalmanozyma brasiliensis GHG001,,1365824,reference genome,fungus
+1896,GCF_001651985.1,Fonsecaea erecta,,1367422,reference genome,fungus
+1897,GCF_020536065.1,Ogataea philodendri,,1378263,reference genome,fungus
+1898,GCF_001653235.2,Pochonia chlamydosporia 170,,1380566,reference genome,fungus
+1899,GCF_000488995.1,Moniliophthora roreri MCA 2997,,1381753,not reference,fungus
+1900,GCF_000576695.1,Kuraishia capsulata CBS 1993,,1382522,reference genome,fungus
+1901,GCF_022830035.1,Ophidiomyces ophidiicola,,1387563,reference genome,fungus
+1902,GCF_000600275.1,Aspergillus ruber CBS 135680,,1388766,reference genome,fungus
+1903,GCF_010015815.1,Dothidotthia symphoricarpi CBS 119687,,1392245,reference genome,fungus
+1904,GCF_002847485.1,Aspergillus campestris IBT 28561,,1392248,reference genome,fungus
+1905,GCF_002849105.1,Aspergillus steynii IBT 23096,,1392250,reference genome,fungus
+1906,GCF_002847465.1,Aspergillus novofumigatus IBT 16806,,1392255,reference genome,fungus
+1907,GCF_002846915.1,Aspergillus ochraceoroseus IBT 24754,,1392256,reference genome,fungus
+1908,GCF_025526975.1,Fimicolochytrium jonesii,,1396493,reference genome,fungus
+1909,GCF_039999085.1,Cystobasidium minutum MCA 4210,,1397322,reference genome,fungus
+1910,GCF_000961545.1,Sporothrix schenckii 1099-18,,1397361,reference genome,fungus
+1911,GCF_000820605.1,Sporothrix brasiliensis 5110,,1398154,reference genome,fungus
+1912,GCF_001477535.1,Pneumocystis jirovecii RU7,,1408657,reference genome,fungus
+1913,GCF_001477545.1,Pneumocystis carinii B80,,1408658,reference genome,fungus
+1914,GCF_000787575.1,Acytostelium subglobosum LB1,,1410327,reference genome,protist
+1915,GCF_901765095.1,Microcaecilia unicolor,,1415580,reference genome,other vertebrate
+1916,GCF_036810445.1,Kwoniella europaea PYCC6329,,1423913,reference genome,fungus
+1917,GCF_907164935.1,Osmia bicornis bicornis,red mason bee,1437191,reference genome,invertebrate
+1918,GCF_001907595.1,Talaromyces atroroseus,,1441469,reference genome,fungus
+1919,GCF_000836435.1,Fonsecaea multimorphosa CBS 102226,,1442371,reference genome,fungus
+1921,GCF_003184625.1,Aspergillus neoniger CBS 115656,,1448310,reference genome,fungus
+1922,GCF_003184925.1,Aspergillus vadensis CBS 113365,,1448311,reference genome,fungus
+1923,GCF_003184755.1,Aspergillus piperis CBS 112811,,1448313,reference genome,fungus
+1924,GCF_003184535.1,Aspergillus eucalypticola CBS 122712,,1448314,reference genome,fungus
+1925,GCF_003184745.1,Aspergillus uvarum CBS 121591,,1448315,reference genome,fungus
+1926,GCF_003184845.1,Aspergillus ibericus CBS 121593,,1448316,reference genome,fungus
+1927,GCF_003184835.1,Aspergillus costaricaensis CBS 115574,,1448317,reference genome,fungus
+1928,GCF_003184765.1,Aspergillus aculeatinus CBS 121060,,1448322,reference genome,fungus
+1930,GCF_003184525.1,Aspergillus sclerotioniger CBS 115572,,1450535,reference genome,fungus
+1931,GCF_019112545.1,Guyanagaster necrorhizus MCA 3950,,1450536,reference genome,fungus
+1932,GCF_003184865.1,Aspergillus homomorphus CBS 101889,,1450537,reference genome,fungus
+1933,GCF_003184585.1,Aspergillus saccharolyticus JOP 1030-1,,1450539,reference genome,fungus
+1934,GCF_963556715.1,Cydia fagiglandana,beech moth,1458189,reference genome,invertebrate
+1935,GCF_001642045.1,Paraphaeosphaeria sporulosa,,1460663,reference genome,fungus
+1936,GCF_014898435.1,Botrytis sinoallii,,1463999,reference genome,fungus
+1937,GCF_003589595.1,Hyposmocoma kahamanoa,,1477025,reference genome,invertebrate
+1938,GCF_000760515.2,Mitosporidium daphniae,,1485682,reference genome,fungus
+1939,GCF_014743375.2,Drosophila subpulchrella,,1486046,reference genome,invertebrate
+1940,GCF_012295235.1,Primulina huaijiensis,,1492673,reference genome,plant
+1941,GCF_943734695.1,Anopheles maculipalpis,,1496333,reference genome,invertebrate
+1942,GCF_009193645.1,Aspergillus pseudonomiae,,1506151,reference genome,fungus
+1943,GCF_028826965.1,Penicillium alfredii,,1506179,reference genome,fungus
+1944,GCF_001204775.2,Aspergillus nomiae NRRL 13137,,1509407,reference genome,fungus
+1945,GCF_018340605.1,Aspergillus pseudoviridinutans,,1517512,reference genome,fungus
+1946,GCF_943734685.1,Anopheles coluzzii,,1518534,reference genome,invertebrate
+1947,GCF_943734725.1,Anopheles marshallii,,1521116,reference genome,invertebrate
+1948,GCF_003144195.1,Ceraceosorus guamensis,,1522189,reference genome,fungus
+1949,GCF_011630105.1,Anneissia japonica,,1529436,reference genome,invertebrate
+1950,GCF_000342415.1,Theileria equi strain WA,,1537102,reference genome,protist
+1951,GCF_038497645.1,Lipomyces chichibuensis,,1546026,reference genome,fungus
+1952,GCF_028827895.1,Penicillium longicatenatum,,1561947,reference genome,fungus
+1953,GCF_028828015.1,Penicillium pulvis,,1562058,reference genome,fungus
+1954,GCF_028828195.1,Penicillium verhagenii,,1562060,reference genome,fungus
+1955,GCF_013396195.1,Fusarium tjaetaba,,1567544,reference genome,fungus
+1956,GCF_003144245.1,Jaminaea rosea,,1569628,reference genome,fungus
+1957,GCF_019320065.1,Cervus canadensis,elk,1574408,reference genome,mammal
+1958,GCF_004337985.1,Pyricularia pennisetigena,,1578925,reference genome,fungus
+1959,GCF_017916325.1,Leishmania martiniquensis,,1580590,reference genome,protist
+1960,GCF_015846415.1,Triplophysa dalaica,,1582913,reference genome,other vertebrate
+1961,GCF_018831695.1,Puntigrus tetrazona,Sumatra barb,1606681,reference genome,other vertebrate
+1962,GCF_001515605.1,Sinocyclocheilus anshuiensis,,1608454,reference genome,other vertebrate
+1963,GCF_014898765.1,Puma yagouaroundi,jaguarundi,1608482,reference genome,mammal
+1964,GCF_036327395.1,Knufia obscura,,1635080,reference genome,fungus
+1965,GCF_039105145.1,Kwoniella newhampshirensis,,1651941,reference genome,fungus
+1966,GCF_022829205.1,Neoarthrinium moseri,,1658444,reference genome,fungus
+1967,GCF_001299255.1,Cyphellophora attinorum,,1664694,reference genome,fungus
+1968,GCF_030869225.1,Colletotrichum abscissum,,1671311,reference genome,fungus
+1969,GCF_048594095.1,Paramormyrops kingsleyae,,1676925,reference genome,other vertebrate
+1970,GCF_020744255.1,Microdochium trichocladiopsis,,1682393,reference genome,fungus
+1971,GCF_003144135.1,Pseudomicrostroma glucosiphilum,,1684307,reference genome,fungus
+1972,GCF_028296485.1,Oppia nitens,,1686743,reference genome,invertebrate
+1973,GCF_036872675.1,Lithohypha guttulata,,1690604,reference genome,fungus
+1974,GCF_035927105.1,Exophiala bonariae,,1690606,reference genome,fungus
+1975,GCF_035928015.1,Saxophila tyrrhenica,,1690608,reference genome,fungus
+1976,GCF_003031525.2,Neophocaena asiaeorientalis asiaeorientalis,Yangtze finless porpoise,1706337,reference genome,mammal
+1977,GCF_008629635.2,Kwoniella shandongensis,,1734106,reference genome,fungus
+1978,GCF_016097555.1,Gigantopelta aegis,,1735272,reference genome,invertebrate
+1979,GCF_039881205.1,Euwallacea similis,,1736056,reference genome,invertebrate
+1980,GCF_015039405.1,Cantharellus anzutake,Japanese golden chanterelle,1750568,reference genome,fungus
+1981,GCF_024628925.1,Candida margitis,,1775924,reference genome,fungus
+1982,GCF_963989305.1,Lodderomyces beijingensis,,1775926,reference genome,fungus
+1983,GCF_036884675.1,Scheffersomyces coipomensis,,1788519,reference genome,fungus
+1984,GCF_028829455.1,Penicillium robsamsonii,,1792511,reference genome,fungus
+1985,GCF_001642395.1,Nematocida displodere,,1805483,reference genome,fungus
+1986,GCF_006535985.1,Synchytrium microbalum,,1806994,reference genome,fungus
+1987,GCF_003369625.1,Aspergillus mulundensis,,1810919,reference genome,fungus
+1988,GCF_007399415.2,Gopherus evgoodei,Goodes thornscrub tortoise,1825980,reference genome,other vertebrate
+1989,GCF_001773325.1,Penicillium arizonense,,1835702,reference genome,fungus
+1990,GCF_026319265.1,Colletotrichum chrysophilum,,1836956,reference genome,fungus
+1991,GCF_002814215.2,Seriola lalandi dorsalis,yellowtail amberjack,1841481,reference genome,other vertebrate
+1992,GCF_028828085.1,Penicillium nucicola,,1850975,reference genome,fungus
+1993,GCF_033439085.1,Chaetomium fimeti,,1854472,reference genome,fungus
+1994,GCF_020726465.1,Chaetomium tenue,,1854479,reference genome,fungus
+1995,GCF_000292625.1,Dacryopinax primogenitus,,1858805,reference genome,fungus
+1996,GCF_036417295.1,Cryptococcus decagattii,,1859122,reference genome,fungus
+1997,GCF_000164805.1,Carlito syrichta,Philippine tarsier,1868482,reference genome,mammal
+1998,GCF_948474715.1,Cydia amplana,rusty oak moth,1869771,reference genome,invertebrate
+1999,GCF_028829775.1,Penicillium samsonianum,,1882272,reference genome,fungus
+2000,GCF_021234165.1,Pteronotus mesoamericanus,Mesoamerican common mustached bat,1884717,reference genome,mammal
+2001,GCF_028828495.1,Penicillium riverlandense,,1903569,reference genome,fungus
+2002,GCF_016758775.1,Suillus clintonianus,Greville's bolete,1904413,reference genome,fungus
+2003,GCF_016758755.1,Suillus discolor,,1912936,reference genome,fungus
+2004,GCF_016647785.1,Suillus fuscotomentosus,poor man's slippery jack,1912939,reference genome,fungus
+2005,GCF_024244095.1,Nematocida homosporus,,1912981,reference genome,fungus
+2006,GCF_021653875.1,Nematocida major,,1912982,reference genome,fungus
+2007,GCF_024244105.1,Nematocida minor,,1912983,reference genome,fungus
+2008,GCF_000738915.1,Nematocida ausubeli,,1913371,reference genome,fungus
+2009,GCF_030867605.1,Colletotrichum paranaense,,1914294,reference genome,fungus
+2010,GCF_035770615.1,Melospiza melodia melodia,song sparrow,1914991,reference genome,other vertebrate
+2011,GCF_022496945.1,Annulohypoxylon maeteangense,,1927788,reference genome,fungus
+2012,GCF_030435595.1,Desarmillaria tabescens,,1929756,reference genome,fungus
+2013,GCF_027946475.1,Didymosphaeria variabile,,1932322,reference genome,fungus
+2014,GCF_033296635.1,Dichotomopilus funicola,,1934379,reference genome,fungus
+2015,GCF_019207285.1,Ogataea haglerorum,,1937702,reference genome,fungus
+2016,GCF_030549165.1,Lasiosphaeria miniovina,,1954250,reference genome,fungus
+2017,GCF_013461495.1,Botrytis fragariae,,1964551,reference genome,fungus
+2018,GCF_030028105.1,Mobula birostris,giant manta,1983395,reference genome,other vertebrate
+2019,GCF_003672135.1,Ooceraea biroi,clonal raider ant,2015173,reference genome,invertebrate
+2020,GCF_044167205.1,Ceratocystis lukuohia,,2019550,reference genome,fungus
+2021,GCF_029542925.1,Malassezia vespertilionis,,2020962,reference genome,fungus
+2022,GCF_023864345.2,Schistocerca serialis cubense,Cuban bird grasshopper,2023355,reference genome,invertebrate
+2023,GCF_028502605.1,Trichoderma breve,,2034170,reference genome,fungus
+2024,GCF_001643675.1,Monocercomonoides exilis,,2049356,reference genome,protist
+2025,GCF_029220125.1,Pseudoliparis swirei,Mariana snailfish,2059687,reference genome,other vertebrate
+2026,GCF_022605165.1,Purpureocillium takamizusanense,,2060973,reference genome,fungus
+2027,GCF_033297395.1,Canariomyces notabilis,,2074819,reference genome,fungus
+2028,GCF_031216515.1,Neocloeon triangulifer,,2078957,reference genome,invertebrate
+2029,GCF_035222275.1,Podospora bellae-mahoneyi,,2093777,reference genome,fungus
+2030,GCF_035222375.1,Podospora pseudocomata,,2093779,reference genome,fungus
+2031,GCF_035222475.1,Podospora pseudopauciseta,,2093780,reference genome,fungus
+2032,GCF_028827025.1,Penicillium cataractarum,,2100454,reference genome,fungus
+2033,GCF_014461135.1,Mycena indigotica,,2126181,reference genome,fungus
+2034,GCF_028009165.1,Akanthomyces muscarius,,2231603,reference genome,fungus
+2035,GCF_004785595.1,Juglans microcarpa x Juglans regia,,2249226,reference genome,plant
+2036,GCF_017916335.1,Leishmania orientalis,,2249476,reference genome,protist
+2037,GCF_030014385.1,Trichomycterus rosablanca,,2290929,reference genome,other vertebrate
+2038,GCF_029203305.1,Yamadazyma tenuis,,2315449,reference genome,fungus
+2039,GCF_003710045.2,Nomia melanderi,Alkali bee,2448451,reference genome,invertebrate
+2040,GCF_014898535.1,Botrytis deweyae,,2478750,reference genome,fungus
+2041,GCF_022695815.1,Exophiala viscosa,,2486360,reference genome,fungus
+2042,GCF_004027225.2,Strigops habroptila,Kakapo,2489341,reference genome,other vertebrate
+2043,GCF_030247195.1,Topomyia yanbarensis,,2498891,reference genome,invertebrate
+2044,GCF_029603195.1,Condylostylus longicornis,,2530218,reference genome,invertebrate
+2045,GCF_027921745.1,Schizosaccharomyces osmophilus,,2545709,reference genome,fungus
+2046,GCF_029633865.1,Lampris incognitus,smalleye Pacific opah,2546036,reference genome,other vertebrate
+2047,GCF_033297405.1,Parathielavia appendiculata,,2587402,reference genome,fungus
+2048,GCF_002925995.2,Terrapene triunguis,Three-toed box turtle,2587831,reference genome,other vertebrate
+2049,GCF_963576615.1,Watersipora subatra,,2589382,reference genome,invertebrate
+2050,GCF_902498895.1,Magnusiomyces paraingens,,2606893,reference genome,fungus
+2051,GCF_006345805.1,Octopus sinensis,East Asian common octopus,2607531,reference genome,invertebrate
+2052,GCF_035222485.1,Podospora pseudoanserina,,2609844,reference genome,fungus
+2053,GCF_019669845.1,Emericellopsis atlantica,,2614577,reference genome,fungus
+2054,GCF_001417965.1,Exaiptasia diaphana,pale anemone,2652724,reference genome,invertebrate
+2055,GCF_003357145.1,Venustampulla echinocandica,,2656787,reference genome,fungus
+2056,GCF_020744385.1,Fusarium flagelliforme,,2675880,reference genome,fungus
+2057,GCF_022114955.1,Emericellopsis cladophorae,,2686198,reference genome,fungus
+2058,GCF_036417845.1,Apteryx mantelli,North Island brown kiwi,2696672,reference genome,other vertebrate
+2059,GCF_048418815.1,Hemitrygon akajei,red stingray,2704970,reference genome,other vertebrate
+2060,GCF_011952275.1,Bombus vancouverensis nearcticus,Vancouver Island bumblebee,2705178,reference genome,invertebrate
+2061,GCF_001604975.1,Cebus imitator,Panamanian white-faced capuchin,2715852,reference genome,mammal
+2062,GCF_019456465.1,Bacidia gigantensis,,2732470,reference genome,fungus
+2063,GCF_028023285.1,Balaenoptera ricei,Rice's whale,2746895,reference genome,mammal
+2064,GCF_002105105.1,Protomyces lactucae-debilis,,2754530,reference genome,fungus
+2065,GCF_036711695.1,Zophobas morio,superworm,2755281,reference genome,invertebrate
+2066,GCF_017918235.1,Porcisia hertigi,,2761500,reference genome,protist
+2067,GCF_041146345.1,Neodothiora populina,,2781224,reference genome,fungus
+2068,GCF_025612915.1,Magallana angulata,Portuguese oyster,2784310,reference genome,invertebrate
+2069,GCF_902806685.2,Maniola hyperantus,ringlet,2795564,reference genome,invertebrate
+2070,GCF_010883055.1,Belonocnema kinseyi,,2817044,reference genome,invertebrate
+2071,GCF_028827545.1,Penicillium diatomitis,,2819901,reference genome,fungus
+2072,GCF_026151205.1,Bolinopsis microptera,,2820187,reference genome,invertebrate
+2073,GCF_027579445.1,Ammospiza nelsoni,Nelson's sparrow,2857394,reference genome,other vertebrate
+2074,GCF_027887145.1,Ammospiza caudacuta,saltmarsh sparrow,2857398,reference genome,other vertebrate
+2075,GCF_021018895.1,Seriola aureovittata,,2871759,reference genome,other vertebrate
+2076,GCF_021155785.1,Neodiprion fabricii,,2872261,reference genome,invertebrate
+2077,GCF_038363925.1,Apiospora phragmitis,,2905665,reference genome,fungus
+2078,GCF_022605725.1,Anthonomus grandis grandis,boll weevil,2921223,reference genome,invertebrate
+2079,GCF_029582105.1,Oenanthe melanoleuca,eastern black-eared wheatear,2939378,reference genome,other vertebrate
+2080,GCF_019649055.1,Paramacrobiotus metropolitanus,,2943436,reference genome,invertebrate
+2081,GCF_021901495.1,Neodiprion virginianus,,2961670,reference genome,invertebrate
+2082,GCF_025583915.1,Anolis sagrei ordinatus,brown anole,2962859,not reference,other vertebrate
+2083,GCF_027887155.1,Malaclemys terrapin pileata,Mississippi diamondback terrapin,2991368,reference genome,other vertebrate
+2084,GCF_029890125.1,Rhinichthys klamathensis goyatoka,western speckled dace,3034132,reference genome,other vertebrate
+2085,GCF_021821965.1,Ordospora pajunii,,3039483,reference genome,fungus
+2086,GCF_028583685.1,Petaurus breviceps papuanus,sugar glider,3040969,reference genome,mammal
+2087,GCF_030684315.1,Stegostoma tigrinum,zebra shark,3053191,reference genome,other vertebrate
+2088,GCF_029407905.1,Bubalus kerabau,carabao,3119969,reference genome,mammal
+2089,GCF_042242105.1,Pempheris klunzingeri,rough bullseye,3127111,reference genome,other vertebrate
+2090,GCF_003676395.1,Sagmatias obliquidens,Pacific white-sided dolphin,3371155,reference genome,mammal
+2091,GCF_047495875.1,Pithys albifrons albifrons,white-plumed antbird,3385563,reference genome,other vertebrate
